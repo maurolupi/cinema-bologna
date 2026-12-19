@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cinema Bologna</title>
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Cinema BO">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#111318">
+<style>
+  :root{--bg:#111318;--card:#1b1e26;--line:#2a2e39;--txt:#eef0f5;--mut:#9aa1b2;--acc:#ffb703;--acc2:#2d3342}
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  html,body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.35 -apple-system,system-ui,"Segoe UI",sans-serif}
+  header{position:sticky;top:0;z-index:5;background:var(--bg);padding:calc(env(safe-area-inset-top) + 10px) 14px 8px;border-bottom:1px solid var(--line)}
+  h1{font-size:20px;margin:0 0 8px;display:flex;justify-content:space-between;align-items:baseline}
+  h1 small{font-size:12px;color:var(--mut);font-weight:400}
+  .row{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+  .row::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--txt);border-radius:14px;padding:7px 12px;font-size:14px;text-align:center}
+  .chip.on{background:var(--acc);border-color:var(--acc);color:#111}
+  .day{min-width:54px;padding:6px 8px}
+  .day b{display:block;font-size:17px;line-height:1.1}
+  .day span{font-size:11px;text-transform:uppercase;opacity:.8}
+  .cin .chip{font-size:13px;padding:5px 10px}
+  main{padding:10px 14px calc(env(safe-area-inset-bottom) + 30px)}
+  .film{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px}
+  .film h2{font-size:17px;margin:0 0 2px;line-height:1.25}
+  .film h2 a{color:inherit;text-decoration:none}
+  .meta{color:var(--mut);font-size:13px;margin-bottom:8px}
+  .vos{display:inline-block;background:var(--acc2);color:var(--acc);border-radius:6px;padding:1px 6px;font-size:11px;font-weight:700;margin-left:6px;vertical-align:2px}
+  .sala{margin-top:6px;display:flex;gap:6px 8px;flex-wrap:wrap;align-items:center}
+  .sala .n{flex:0 0 100%;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+  .t{display:inline-block;background:var(--acc2);color:var(--txt);text-decoration:none;border-radius:9px;padding:7px 11px;font-weight:600;font-variant-numeric:tabular-nums}
+  .t.past{opacity:.35}
+  .scheda{display:inline-block;margin-top:8px;font-size:13px;color:var(--acc);text-decoration:none}
+  .empty,.err{color:var(--mut);text-align:center;padding:30px 10px}
+  .warn{background:#3a2a10;border:1px solid #6b4a12;color:#ffd58a;border-radius:10px;padding:8px 10px;font-size:13px;margin-bottom:10px}
+  button.chip{font:inherit;font-size:14px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Cinema Bologna <small id="agg"></small></h1>
+  <div class="row" id="days"></div>
+  <div class="row cin" id="cins"></div>
+</header>
+<main id="main"><div class="empty">Carico…</div></main>
+<script>
+const GG=["dom","lun","mar","mer","gio","ven","sab"];
+let DATA=null, giorno=null, filtroCin=new Set(); // filtro vuoto = tutte le sale
+
+const $=id=>document.getElementById(id);
+const dayKey=s=>s.slice(0,10);
+const hhmm=s=>s.slice(11,16);
+const oggi=()=>{const d=new Date();return new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Rome"}).format(d)};
+const nowRome=()=>new Intl.DateTimeFormat("sv-SE",{timeZone:"Europe/Rome",hour:"2-digit",minute:"2-digit"}).format(new Date());
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function safeUrl(u){return /^https?:\/\//i.test(u||"")?u:"#"}
+
+async function load(){
+  try{
+    const r=await fetch("data.json?"+Date.now(),{cache:"no-store"});
+    if(!r.ok) throw new Error(r.status);
+    DATA=await r.json();
+    try{localStorage.setItem("cb-data",JSON.stringify(DATA))}catch(e){}
+  }catch(e){
+    try{DATA=JSON.parse(localStorage.getItem("cb-data"))}catch(_){}
+    if(!DATA){$("main").innerHTML='<div class="err">Impossibile caricare gli orari.</div>';return}
+  }
+  init();
+}
+
+function giorni(){
+  const out=[],start=new Date(DATA.da+"T12:00:00");
+  for(let i=0;i<7;i++){const d=new Date(start);d.setDate(start.getDate()+i);
+    out.push({k:new Intl.DateTimeFormat("sv-SE").format(d),w:GG[d.getDay()],n:d.getDate()})}
+  return out;
+}
+
+function init(){
+  const g=giorni();
+  const t=oggi();
+  if(!giorno||!g.some(x=>x.k===giorno)) giorno=g.some(x=>x.k===t)?t:g[0].k;
+  const a=new Date(DATA.aggiornato);
+  $("agg").textContent="agg. "+a.toLocaleString("it-IT",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"Europe/Rome"});
+  $("days").innerHTML=g.map(x=>`<button class="chip day ${x.k===giorno?"on":""}" data-k="${x.k}"><span>${x.w}</span><b>${x.n}</b></button>`).join("");
+  const sale=[...new Set(DATA.spettacoli.map(s=>s.cinema))].sort();
+  $("cins").innerHTML=`<button class="chip ${filtroCin.size?"":"on"}" data-c="">Tutte</button>`+
+    sale.map(c=>`<button class="chip ${filtroCin.has(c)?"on":""}" data-c="${esc(c)}">${esc(c)}</button>`).join("");
+  render();
+}
+
+function render(){
+  const adesso=nowRome(), isOggi=giorno===oggi();
+  const lista=DATA.spettacoli.filter(s=>dayKey(s.inizio)===giorno&&(!filtroCin.size||filtroCin.has(s.cinema)));
+  let html="";
+  if(DATA.errori&&DATA.errori.length) html+=`<div class="warn">Alcune fonti non sono state lette: ${esc(DATA.errori.join(" · "))}</div>`;
+  if(!lista.length){
+    html+=`<div class="empty">Nessuna proiezione trovata per questo giorno.<br><small>Alcuni cinema pubblicano la programmazione solo pochi giorni in anticipo.</small></div>`;
+    $("main").innerHTML=html;return;
+  }
+  // raggruppa per film (titolo normalizzato), poi per sala
+  const film=new Map();
+  for(const s of lista){
+    const k=s.titolo.toLowerCase();
+    if(!film.has(k)) film.set(k,{titolo:s.titolo,regia:s.regia,vos:s.vos,scheda:s.scheda,sale:new Map()});
+    const f=film.get(k);
+    if(!f.sale.has(s.cinema)) f.sale.set(s.cinema,[]);
+    f.sale.get(s.cinema).push(s);
+  }
+  const ordine=[...film.values()].sort((a,b)=>a.titolo.localeCompare(b.titolo,"it"));
+  for(const f of ordine){
+    html+=`<div class="film"><h2><a href="${esc(safeUrl(f.scheda))}" target="_blank" rel="noopener">${esc(f.titolo)}</a>${f.vos?'<span class="vos">VOS</span>':""}</h2>`;
+    if(f.regia) html+=`<div class="meta">di ${esc(f.regia)}</div>`;
+    for(const [c,ss] of f.sale){
+      html+=`<div class="sala"><div class="n">${esc(c)}</div>`;
+      for(const s of ss.sort((a,b)=>a.inizio.localeCompare(b.inizio))){
+        const past=isOggi&&hhmm(s.inizio)<adesso;
+        html+=`<a class="t ${past?"past":""}" href="${esc(safeUrl(s.biglietti))}" target="_blank" rel="noopener">${hhmm(s.inizio)}</a>`;
+      }
+      html+=`</div>`;
+    }
+    html+=`<a class="scheda" href="${esc(safeUrl(f.scheda))}" target="_blank" rel="noopener">Scheda completa ›</a></div>`;
+  }
+  $("main").innerHTML=html;
+}
+
+document.addEventListener("click",e=>{
+  const d=e.target.closest("[data-k]"); if(d){giorno=d.dataset.k;init();window.scrollTo(0,0);return}
+  const c=e.target.closest("[data-c]"); if(c){
+    const v=c.dataset.c; if(!v) filtroCin.clear(); else filtroCin.has(v)?filtroCin.delete(v):filtroCin.add(v);
+    init();
+  }
+});
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)load()});
+if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(()=>{});
+load();
+</script>
+</body>
+</html>
