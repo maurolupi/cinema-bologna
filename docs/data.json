@@ -1,90 +1,9 @@
 {
- "aggiornato": "2026-12-20T11:43+01:00",
+ "aggiornato": "2026-12-20T16:46+01:00",
  "da": "2026-12-20",
  "a": "2026-12-26",
  "errori": [],
  "spettacoli": [
-  {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "HEXE - IL REGNO DELLE STREGHE",
-   "regia": "F. Veerasunthorn, J. Hand",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/133665",
-   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/133665/9a621f84-f553-4b66-9e9a-36fe04941ef1#theater-init",
-   "inizio": "2026-12-20T14:45+01:00"
-  },
-  {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "AVENGERS: DOOMSDAY",
-   "regia": "Joe Russo, Anthony Russo",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/117165",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/117165/d73065fa-de96-49dc-893d-30b7809f0217#theater-init",
-   "inizio": "2026-12-20T14:45+01:00"
-  },
-  {
-   "cinema": "Pop Up Jolly 4K",
-   "titolo": "DUNE – PARTE TRE",
-   "regia": "Denis Villeneuve",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/138945",
-   "biglietti": "https://jolly.popupcinema.18tickets.it/film/138945/38e30bab-c8e9-4428-9cb2-db70ace1accd#theater-init",
-   "inizio": "2026-12-20T15:00+01:00"
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Un talento per il crimine",
-   "regia": "Anton Corbijn",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/880844#sala",
-   "inizio": "2026-12-20T15:10+01:00"
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Dune - Parte III",
-   "regia": "Denis Villeneuve",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/880820#sala",
-   "inizio": "2026-12-20T15:15+01:00"
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Succederà questa notte",
-   "regia": "Nanni Moretti",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880791#sala",
-   "inizio": "2026-12-20T15:15+01:00"
-  },
-  {
-   "cinema": "Europa",
-   "titolo": "È andata così",
-   "regia": "Gianni Zanasi",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/e-andata-cosi-2/",
-   "biglietti": "https://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880736#sala",
-   "inizio": "2026-12-20T16:00+01:00"
-  },
-  {
-   "cinema": "Modernissimo",
-   "titolo": "LE AVVENTURE DI BIANCA E BERNIE (THE RESCUERS)",
-   "regia": "Wolfgang Reitherman, John Lounsbery, Art Stevens",
-   "vos": false,
-   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/111984",
-   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/111984/3182f768-5fa7-41aa-bf5a-985214f895a1#theater-init",
-   "inizio": "2026-12-20T16:00+01:00"
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "I Swear – È più forte di me",
-   "regia": "Kirk Jones",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880869#sala",
-   "inizio": "2026-12-20T16:00+01:00"
-  },
   {
    "cinema": "Pop Up Arlecchino",
    "titolo": "CLUB KID - ORIGINAL VERSION",
