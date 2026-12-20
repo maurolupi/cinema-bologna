@@ -1,54 +1,9 @@
 {
- "aggiornato": "2026-12-20T05:50+01:00",
+ "aggiornato": "2026-12-20T11:43+01:00",
  "da": "2026-12-20",
  "a": "2026-12-26",
  "errori": [],
  "spettacoli": [
-  {
-   "cinema": "Odeon",
-   "titolo": "Il caso Marie-Claire",
-   "regia": "Lauriane Escaffre, Yvonnick Muller",
-   "vos": true,
-   "scheda": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/il-caso-marie-claire_2026/877281#sala",
-   "inizio": "2026-12-20T10:00+01:00"
-  },
-  {
-   "cinema": "Modernissimo",
-   "titolo": "INTRIGO INTERNAZIONALE",
-   "regia": "Alfred Hitchcock",
-   "vos": false,
-   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/11092",
-   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/11092/36444650-d981-4767-be97-b6fd9fc7ce30#theater-init",
-   "inizio": "2026-12-20T10:30+01:00"
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Wildwood - I segreti del bosco proibito",
-   "regia": "Travis Knight",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/wildwood-i-segreti-del-bosco-proibito/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/wildwood-i-segreti-del-bosco-proibito_2026/828007#sala",
-   "inizio": "2026-12-20T10:30+01:00"
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Festa in casa Muppet",
-   "regia": "Brian Henson",
-   "vos": true,
-   "scheda": "https://www.circuitocinemabologna.it/film/__trashed-2/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/festa-in-casa-muppet-the-muppet-christmas-_1993/884776#sala",
-   "inizio": "2026-12-20T11:00+01:00"
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Festa in casa Muppet",
-   "regia": "Brian Henson",
-   "vos": true,
-   "scheda": "https://www.circuitocinemabologna.it/film/__trashed-2/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/festa-in-casa-muppet-the-muppet-christmas-_1993/880615#sala",
-   "inizio": "2026-12-20T11:00+01:00"
-  },
   {
    "cinema": "Pop Up Arlecchino",
    "titolo": "HEXE - IL REGNO DELLE STREGHE",
