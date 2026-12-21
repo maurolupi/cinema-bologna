@@ -1,198 +1,9 @@
 {
- "aggiornato": "2026-12-20T16:46+01:00",
- "da": "2026-12-20",
- "a": "2026-12-26",
+ "aggiornato": "2026-12-21T06:09+01:00",
+ "da": "2026-12-21",
+ "a": "2026-12-27",
  "errori": [],
  "spettacoli": [
-  {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "CLUB KID - ORIGINAL VERSION",
-   "regia": "Jordan Firstman",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/134392",
-   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/134392/79999f53-399d-4cc7-b69f-fc2d4556a0f2#theater-init",
-   "inizio": "2026-12-20T16:45+01:00"
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Un talento per il crimine",
-   "regia": "Anton Corbijn",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/880845#sala",
-   "inizio": "2026-12-20T17:15+01:00"
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Succederà questa notte",
-   "regia": "Nanni Moretti",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880792#sala",
-   "inizio": "2026-12-20T17:20+01:00"
-  },
-  {
-   "cinema": "Modernissimo",
-   "titolo": "NOSTALGHIA",
-   "regia": "Andrej Tarkovskij",
-   "vos": false,
-   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/6043",
-   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/6043/262463df-d131-4e25-8aa9-98e80ceb8d53#theater-init",
-   "inizio": "2026-12-20T17:30+01:00"
-  },
-  {
-   "cinema": "Pop Up Jolly 4K",
-   "titolo": "DUNE – PARTE TRE",
-   "regia": "Denis Villeneuve",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/138945",
-   "biglietti": "https://jolly.popupcinema.18tickets.it/film/138945/7fbb9bca-92c3-437c-b5f6-d3ab7fc19de6#theater-init",
-   "inizio": "2026-12-20T18:00+01:00"
-  },
-  {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
-   "regia": "Joe Russo, Anthony Russo",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/117198",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/c65704b4-39bd-4ab9-9903-71a91098196f#theater-init",
-   "inizio": "2026-12-20T18:00+01:00"
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Dune - Parte III",
-   "regia": "Denis Villeneuve",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/880821#sala",
-   "inizio": "2026-12-20T18:15+01:00"
-  },
-  {
-   "cinema": "Europa",
-   "titolo": "È andata così",
-   "regia": "Gianni Zanasi",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/e-andata-cosi-2/",
-   "biglietti": "https://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880737#sala",
-   "inizio": "2026-12-20T18:30+01:00"
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "I Swear – È più forte di me",
-   "regia": "Kirk Jones",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880870#sala",
-   "inizio": "2026-12-20T18:30+01:00"
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Un talento per il crimine",
-   "regia": "Anton Corbijn",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/880846#sala",
-   "inizio": "2026-12-20T19:20+01:00"
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Succederà questa notte",
-   "regia": "Nanni Moretti",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880793#sala",
-   "inizio": "2026-12-20T19:25+01:00"
-  },
-  {
-   "cinema": "Modernissimo",
-   "titolo": "APRILE",
-   "regia": "Nanni Moretti",
-   "vos": false,
-   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/112148",
-   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/112148/93354135-2aa4-4fdd-8c7b-2177a0fac75f#theater-init",
-   "inizio": "2026-12-20T20:00+01:00"
-  },
-  {
-   "cinema": "Europa",
-   "titolo": "È andata così",
-   "regia": "Gianni Zanasi",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/e-andata-cosi-2/",
-   "biglietti": "https://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880738#sala",
-   "inizio": "2026-12-20T21:00+01:00"
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "I Swear – È più forte di me",
-   "regia": "Kirk Jones",
-   "vos": true,
-   "scheda": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me-v-o/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-259cd92f-2a0f-4de0-b529-65a865cae510/880880#sala",
-   "inizio": "2026-12-20T21:00+01:00"
-  },
-  {
-   "cinema": "Pop Up Jolly 4K",
-   "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
-   "regia": "Denis Villeneuve",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/138946",
-   "biglietti": "https://jolly.popupcinema.18tickets.it/film/138946/b7b23e8b-69f3-41e7-9095-6a0601a6f3e7#theater-init",
-   "inizio": "2026-12-20T21:00+01:00"
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Dune - Parte III",
-   "regia": "Denis Villeneuve",
-   "vos": true,
-   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre-v-o/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-c1868e3e-44b6-4cef-9dd5-6e387c85302e/880829#sala",
-   "inizio": "2026-12-20T21:15+01:00"
-  },
-  {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
-   "regia": "Joe Russo, Anthony Russo",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/117198",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/c3835944-ba62-4197-ad8e-14475550a9be#theater-init",
-   "inizio": "2026-12-20T21:15+01:00"
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Un talento per il crimine",
-   "regia": "Anton Corbijn",
-   "vos": true,
-   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026-1af83ff8-675e-418e-a090-06b1ba1965fa/880857#sala",
-   "inizio": "2026-12-20T21:25+01:00"
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Succederà questa notte",
-   "regia": "Nanni Moretti",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880794#sala",
-   "inizio": "2026-12-20T21:30+01:00"
-  },
-  {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "CLUB KID - ORIGINAL VERSION",
-   "regia": "Jordan Firstman",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/134392",
-   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/134392/fc1a6076-ed67-4dfc-b7b8-d71fc49341a6#theater-init",
-   "inizio": "2026-12-20T21:30+01:00"
-  },
-  {
-   "cinema": "Modernissimo",
-   "titolo": "ECCO L'IMPERO DEI SENSI (L'EMPIRE DES SENS) (RIED.)",
-   "regia": "Nagisa ōshima",
-   "vos": false,
-   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/8575",
-   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/8575/7eedd183-5b90-4251-9b31-de179da17ff9#theater-init",
-   "inizio": "2026-12-20T22:15+01:00"
-  },
   {
    "cinema": "Pop Up Medica 4K",
    "titolo": "IL SUONO DI UNA CADUTA (SOUND OF FALLING)",
@@ -1398,6 +1209,123 @@
    "scheda": "https://popupcinema.18tickets.it/film/95550",
    "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/95550/535aa9cb-748a-4ca7-a80e-f4e3899e893b#theater-init",
    "inizio": "2026-12-26T22:15+01:00"
+  },
+  {
+   "cinema": "Pop Up Medica 4K",
+   "titolo": "AVENGERS: DOOMSDAY",
+   "regia": "Joe Russo, Anthony Russo",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/117165",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/117165/fbe881c3-674c-4090-accb-822162cb60e7#theater-init",
+   "inizio": "2026-12-27T10:00+01:00"
+  },
+  {
+   "cinema": "Modernissimo",
+   "titolo": "NOTTING HILL",
+   "regia": "Roger Michell",
+   "vos": false,
+   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/112285",
+   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/112285/9235dbf7-383d-4364-9a13-44a262b5b81c#theater-init",
+   "inizio": "2026-12-27T10:30+01:00"
+  },
+  {
+   "cinema": "Pop Up Medica 4K",
+   "titolo": "AVENGERS: DOOMSDAY",
+   "regia": "Joe Russo, Anthony Russo",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/117165",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/117165/ce21cfa4-13e1-43c7-a635-9ac8495d5982#theater-init",
+   "inizio": "2026-12-27T14:45+01:00"
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "DUNE – PARTE TRE",
+   "regia": "Denis Villeneuve",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/138945",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/138945/33062cf4-8aa5-47d9-8d3d-32a1ee8fa6f1#theater-init",
+   "inizio": "2026-12-27T15:00+01:00"
+  },
+  {
+   "cinema": "Modernissimo",
+   "titolo": "IL GATTO COL CAPPELLO (THE CAT IN THE HAT)",
+   "regia": "Erica Rivinoja, Alessandro Carloni",
+   "vos": false,
+   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/112286",
+   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/112286/aa47e2ab-ec3b-453a-990b-9f3f8beb6c82#theater-init",
+   "inizio": "2026-12-27T16:00+01:00"
+  },
+  {
+   "cinema": "Modernissimo",
+   "titolo": "CASABLANCA (RIED.)",
+   "regia": "Michael Curtiz",
+   "vos": false,
+   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/15280",
+   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/15280/61dbc2b1-7f05-43e5-84b0-b595a7eb4228#theater-init",
+   "inizio": "2026-12-27T18:00+01:00"
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "DUNE – PARTE TRE",
+   "regia": "Denis Villeneuve",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/138945",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/138945/e34ffc4b-2c90-4815-beba-d4c89c44b410#theater-init",
+   "inizio": "2026-12-27T18:00+01:00"
+  },
+  {
+   "cinema": "Pop Up Medica 4K",
+   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
+   "regia": "Joe Russo, Anthony Russo",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/117198",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/b2df51f3-0348-49f0-8b0c-0ae9dd6271b4#theater-init",
+   "inizio": "2026-12-27T18:00+01:00"
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "YOU CAN SEE EVERYTHING - ORIGINAL VERSION",
+   "regia": "Nathan Fielder, Lance Oppenheim",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/124326",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/124326/9f0fdd35-3c06-4e20-9af7-aa398231c4f9#theater-init",
+   "inizio": "2026-12-27T19:20+01:00"
+  },
+  {
+   "cinema": "Modernissimo",
+   "titolo": "LOOK BACK - V. O.",
+   "regia": "Hirokazu Koreeda",
+   "vos": false,
+   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/105713",
+   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/105713/e4b65208-0caf-4107-8697-2c2e69430167#theater-init",
+   "inizio": "2026-12-27T20:00+01:00"
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
+   "regia": "Denis Villeneuve",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/138946",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/138946/a620f255-ac60-4b58-a6d5-4194b9b140b3#theater-init",
+   "inizio": "2026-12-27T21:00+01:00"
+  },
+  {
+   "cinema": "Pop Up Medica 4K",
+   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
+   "regia": "Joe Russo, Anthony Russo",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/117198",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/b90a8c91-81d7-422b-9cd3-39592619ea12#theater-init",
+   "inizio": "2026-12-27T21:15+01:00"
+  },
+  {
+   "cinema": "Modernissimo",
+   "titolo": "THE ROCKY HORROR PICTURE SHOW (ED. SPEC.)",
+   "regia": "Jim Sharman",
+   "vos": false,
+   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/15065",
+   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/15065/4cffbace-253d-4753-91b1-ce9642178c89#theater-init",
+   "inizio": "2026-12-27T22:00+01:00"
   }
  ]
 }
