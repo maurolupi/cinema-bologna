@@ -1,5 +1,5 @@
 // Cache minima: l'interfaccia funziona anche offline; gli orari si prendono dalla rete se possibile.
-const CACHE = "cinema-bo-v1";
+const CACHE = "cinema-bo-v2";
 const SHELL = ["./", "index.html", "manifest.json", "icon-180.png", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", e => {

@@ -9,6 +9,7 @@ Fonti:
 import json
 import re
 import sys
+import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -130,6 +131,69 @@ def parse_circuito(html, filtro):
     return out
 
 
+def sintesi(testo, massimo=230):
+    """Accorcia la trama: prime frasi intere fino a ~230 caratteri (nessuna riscrittura)."""
+    testo = pulisci(testo)
+    if len(testo) <= massimo:
+        return testo
+    frasi = re.split(r"(?<=[.!?…])\s+", testo)
+    out = ""
+    for f in frasi:
+        if out and len(out) + 1 + len(f) > massimo:
+            break
+        out = f if not out else out + " " + f
+    if len(out) > massimo + 40:  # prima frase lunghissima: taglia a fine parola
+        out = out[: massimo].rsplit(" ", 1)[0].rstrip(",;:") + "…"
+    return out
+
+
+def parse_scheda(html):
+    """Estrae genere, durata e trama da una scheda (18tickets o circuitocinemabologna.it)."""
+    soup = BeautifulSoup(html, "lxml")
+    genere = trama = ""
+    # 18tickets: <p class="movie__option"><strong>Genere:</strong> ...</p> e <div id="plotPanel">
+    for p in soup.select("p.movie__option"):
+        s = pulisci(p.get_text())
+        if s.startswith("Genere:"):
+            genere = s[len("Genere:"):].strip()
+            break
+    pannello = soup.select_one("#plotPanel")
+    if pannello:
+        trama = pulisci(pannello.get_text())
+    # circuitocinemabologna.it
+    if not genere:
+        g = soup.select_one(".info-box--item.genere .content")
+        if g:
+            genere = pulisci(g.get_text())
+    if not trama:
+        d = soup.select_one("p.item-desc")
+        if d:
+            trama = pulisci(d.get_text())
+    m = re.search(r"Durata:\s*(\d{2,3})\s*min", soup.get_text(" "))
+    return {"genere": genere, "durata": int(m.group(1)) if m else None, "trama": sintesi(trama)}
+
+
+def arricchisci(spettacoli, vecchi):
+    """Aggiunge genere/durata/trama a ogni spettacolo, leggendo ogni scheda una sola volta."""
+    cache = {}
+    for s in vecchi:  # riusa quanto già trovato nelle esecuzioni precedenti
+        if s.get("scheda") and (s.get("genere") or s.get("trama")):
+            cache[s["scheda"]] = {k: s.get(k) for k in ("genere", "durata", "trama")}
+    for url in sorted({s["scheda"] for s in spettacoli if s.get("scheda")}):
+        if url in cache:
+            continue
+        try:
+            cache[url] = parse_scheda(get(url))
+            time.sleep(0.5)
+        except Exception as e:
+            print(f"scheda non letta {url}: {e}", file=sys.stderr)
+    for s in spettacoli:
+        d = cache.get(s.get("scheda"), {})
+        s["genere"] = d.get("genere") or ""
+        s["durata"] = d.get("durata")
+        s["trama"] = d.get("trama") or ""
+
+
 FONTI = [
     ("Pop Up Cinema", "https://popupcinema.18tickets.it/", lambda h: parse_18tickets(h, CINEMA_POPUP)),
     ("Modernissimo", "https://modernissimo.cinetecabologna.18tickets.it/",
@@ -159,6 +223,14 @@ def main():
     if not spettacoli and OUT.exists():
         print("Nessun dato nuovo: mantengo il file precedente", file=sys.stderr)
         return 1
+
+    vecchi = []
+    if OUT.exists():
+        try:
+            vecchi = json.loads(OUT.read_text(encoding="utf-8")).get("spettacoli", [])
+        except (json.JSONDecodeError, OSError):
+            pass
+    arricchisci(spettacoli, vecchi)
 
     dati = {
         "aggiornato": datetime.now(ROME).isoformat(timespec="minutes"),

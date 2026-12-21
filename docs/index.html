@@ -32,6 +32,8 @@
   .film h2 a{color:inherit;text-decoration:none}
   .meta{color:var(--mut);font-size:13px;margin-bottom:8px}
   .vos{display:inline-block;background:var(--acc2);color:var(--acc);border-radius:6px;padding:1px 6px;font-size:11px;font-weight:700;margin-left:6px;vertical-align:2px}
+  .desc{margin:0 0 8px;font-size:14px;line-height:1.4;color:#d4d8e2}
+  .desc b{color:var(--txt)}
   .sala{margin-top:6px;display:flex;gap:6px 8px;flex-wrap:wrap;align-items:center}
   .sala .n{flex:0 0 100%;font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
   .t{display:inline-block;background:var(--acc2);color:var(--txt);text-decoration:none;border-radius:9px;padding:7px 11px;font-weight:600;font-variant-numeric:tabular-nums}
@@ -107,7 +109,7 @@ function render(){
   const film=new Map();
   for(const s of lista){
     const k=s.titolo.toLowerCase();
-    if(!film.has(k)) film.set(k,{titolo:s.titolo,regia:s.regia,vos:s.vos,scheda:s.scheda,sale:new Map()});
+    if(!film.has(k)) film.set(k,{titolo:s.titolo,regia:s.regia,vos:s.vos,scheda:s.scheda,genere:s.genere,durata:s.durata,trama:s.trama,sale:new Map()});
     const f=film.get(k);
     if(!f.sale.has(s.cinema)) f.sale.set(s.cinema,[]);
     f.sale.get(s.cinema).push(s);
@@ -115,7 +117,9 @@ function render(){
   const ordine=[...film.values()].sort((a,b)=>a.titolo.localeCompare(b.titolo,"it"));
   for(const f of ordine){
     html+=`<div class="film"><h2><a href="${esc(safeUrl(f.scheda))}" target="_blank" rel="noopener">${esc(f.titolo)}</a>${f.vos?'<span class="vos">VOS</span>':""}</h2>`;
-    if(f.regia) html+=`<div class="meta">di ${esc(f.regia)}</div>`;
+    const meta=[f.regia?"di "+f.regia:"",f.durata?f.durata+" min":""].filter(Boolean).join(" · ");
+    if(meta) html+=`<div class="meta">${esc(meta)}</div>`;
+    if(f.genere||f.trama) html+=`<p class="desc">${f.genere?`<b>${esc(f.genere)}.</b> `:""}${esc(f.trama)}</p>`;
     for(const [c,ss] of f.sale){
       html+=`<div class="sala"><div class="n">${esc(c)}</div>`;
       for(const s of ss.sort((a,b)=>a.inizio.localeCompare(b.inizio))){
