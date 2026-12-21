@@ -1,27 +1,9 @@
 {
- "aggiornato": "2026-12-21T16:57+01:00",
+ "aggiornato": "2026-12-21T17:39+01:00",
  "da": "2026-12-21",
  "a": "2026-12-27",
  "errori": [],
  "spettacoli": [
-  {
-   "cinema": "Odeon",
-   "titolo": "Un talento per il crimine",
-   "regia": "Anton Corbijn",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/880848#sala",
-   "inizio": "2026-12-21T17:15+01:00"
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Succederà questa notte",
-   "regia": "Nanni Moretti",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880796#sala",
-   "inizio": "2026-12-21T17:20+01:00"
-  },
   {
    "cinema": "Modernissimo",
    "titolo": "UN PESCE DI NOME WANDA",
@@ -29,7 +11,10 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/16176",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/16176/805d0df2-8413-4715-ace2-96aea17aa534#theater-init",
-   "inizio": "2026-12-21T18:00+01:00"
+   "inizio": "2026-12-21T18:00+01:00",
+   "genere": "Commedia, Crime",
+   "durata": 108,
+   "trama": "Nella Londra thatcheriana, intorno alla refurtiva di una rapina si scatena una spietata sarabanda anglo-americana."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -38,7 +23,10 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/138946",
    "biglietti": "https://jolly.popupcinema.18tickets.it/film/138946/4fe2af91-f5bf-48e5-9f79-fa19acbcdd84#theater-init",
-   "inizio": "2026-12-21T18:00+01:00"
+   "inizio": "2026-12-21T18:00+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -47,7 +35,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/117165",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/117165/1e38b21b-c1c0-4b25-acf2-65a4d015578b#theater-init",
-   "inizio": "2026-12-21T18:00+01:00"
+   "inizio": "2026-12-21T18:00+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
   },
   {
    "cinema": "Odeon",
@@ -56,7 +47,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/880823#sala",
-   "inizio": "2026-12-21T18:15+01:00"
+   "inizio": "2026-12-21T18:15+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
   },
   {
    "cinema": "Europa",
@@ -65,7 +59,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/e-andata-cosi-2/",
    "biglietti": "https://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880740#sala",
-   "inizio": "2026-12-21T18:30+01:00"
+   "inizio": "2026-12-21T18:30+01:00",
+   "genere": "Commedia",
+   "durata": 120,
+   "trama": "Cecilia si trova costretta suo malgrado a convivere in un casolare sperduto in campagna con i tre uomini più importanti della sua vita."
   },
   {
    "cinema": "Odeon",
@@ -74,7 +71,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880872#sala",
-   "inizio": "2026-12-21T18:30+01:00"
+   "inizio": "2026-12-21T18:30+01:00",
+   "genere": "Biografico",
+   "durata": 121,
+   "trama": "Tratto dalla vita straordinaria del noto attivista per la sindrome di Tourette John Davidson, il suo percorso da adolescente incompreso, nella Gran Bretagna degli anni Ottanta fino a diventare oggi, un importante portavoce per la…"
   },
   {
    "cinema": "Odeon",
@@ -83,7 +83,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/880849#sala",
-   "inizio": "2026-12-21T19:20+01:00"
+   "inizio": "2026-12-21T19:20+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
   },
   {
    "cinema": "Odeon",
@@ -92,7 +95,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880797#sala",
-   "inizio": "2026-12-21T19:25+01:00"
+   "inizio": "2026-12-21T19:25+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Modernissimo",
@@ -101,7 +107,10 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/8210",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/8210/631645d5-d84a-44ca-85ee-143ec011c0c0#theater-init",
-   "inizio": "2026-12-21T20:00+01:00"
+   "inizio": "2026-12-21T20:00+01:00",
+   "genere": "",
+   "durata": null,
+   "trama": ""
   },
   {
    "cinema": "Europa",
@@ -110,7 +119,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/e-andata-cosi-2/",
    "biglietti": "https://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880741#sala",
-   "inizio": "2026-12-21T21:00+01:00"
+   "inizio": "2026-12-21T21:00+01:00",
+   "genere": "Commedia",
+   "durata": 120,
+   "trama": "Cecilia si trova costretta suo malgrado a convivere in un casolare sperduto in campagna con i tre uomini più importanti della sua vita."
   },
   {
    "cinema": "Odeon",
@@ -119,7 +131,10 @@
    "vos": true,
    "scheda": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me-v-o/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-259cd92f-2a0f-4de0-b529-65a865cae510/880881#sala",
-   "inizio": "2026-12-21T21:00+01:00"
+   "inizio": "2026-12-21T21:00+01:00",
+   "genere": "Biografico",
+   "durata": 121,
+   "trama": "Tratto dalla vita straordinaria del noto attivista per la sindrome di Tourette John Davidson, il suo percorso da adolescente incompreso, nella Gran Bretagna degli anni Ottanta fino a diventare oggi, un importante portavoce per la…"
   },
   {
    "cinema": "Pop Up Arlecchino",
@@ -128,7 +143,10 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/134392",
    "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/134392/b695629b-7c2e-40c9-8c1d-57f14fad3e71#theater-init",
-   "inizio": "2026-12-21T21:00+01:00"
+   "inizio": "2026-12-21T21:00+01:00",
+   "genere": "Commedia, Dramma",
+   "durata": 126,
+   "trama": "Diretto da Jordan Firstman"
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -137,7 +155,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/138945",
    "biglietti": "https://jolly.popupcinema.18tickets.it/film/138945/9a162688-e2bb-474e-876c-b9d589f6c56b#theater-init",
-   "inizio": "2026-12-21T21:00+01:00"
+   "inizio": "2026-12-21T21:00+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
   },
   {
    "cinema": "Odeon",
@@ -146,7 +167,10 @@
    "vos": true,
    "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre-v-o/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-c1868e3e-44b6-4cef-9dd5-6e387c85302e/880830#sala",
-   "inizio": "2026-12-21T21:15+01:00"
+   "inizio": "2026-12-21T21:15+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -155,7 +179,10 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/117198",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/ecff09b5-ab87-4971-9d48-709d7868fff3#theater-init",
-   "inizio": "2026-12-21T21:15+01:00"
+   "inizio": "2026-12-21T21:15+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
   },
   {
    "cinema": "Odeon",
@@ -164,7 +191,10 @@
    "vos": true,
    "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026-1af83ff8-675e-418e-a090-06b1ba1965fa/880858#sala",
-   "inizio": "2026-12-21T21:25+01:00"
+   "inizio": "2026-12-21T21:25+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
   },
   {
    "cinema": "Odeon",
@@ -173,7 +203,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880798#sala",
-   "inizio": "2026-12-21T21:30+01:00"
+   "inizio": "2026-12-21T21:30+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Modernissimo",
@@ -182,7 +215,10 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/112247",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/112247/5dad6598-c97c-4408-a836-72f058ad8c79#theater-init",
-   "inizio": "2026-12-21T22:00+01:00"
+   "inizio": "2026-12-21T22:00+01:00",
+   "genere": "Horror, Mistero",
+   "durata": 89,
+   "trama": "Quattro amici appena diplomati partono per un giro in auto a tarda notte, sperando di godersi un’ultima serata insieme prima che le loro vie si dividano, ma si ritrovano intrappolati in una misteriosa strada senza fine…"
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -191,7 +227,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/22912",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/22912/eafa3c24-bc18-456b-b4f9-55ba84b144e9#theater-init",
-   "inizio": "2026-12-22T10:00+01:00"
+   "inizio": "2026-12-22T10:00+01:00",
+   "genere": "Dramma",
+   "durata": 84,
+   "trama": "È un rapporto di affetto sincero e potente, quello tra Cléo, sei anni, e la sua tata Gloria, un legame del tutto simile a quello che lega madre e figlia."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -200,7 +239,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/55686",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/55686/4399450d-827c-42dc-a6f7-b9bb81e90293#theater-init",
-   "inizio": "2026-12-22T11:45+01:00"
+   "inizio": "2026-12-22T11:45+01:00",
+   "genere": "",
+   "durata": null,
+   "trama": ""
   },
   {
    "cinema": "Modernissimo",
@@ -209,7 +251,10 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/8212",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/8212/bdf5d240-55ee-4992-941d-a2757f0a2087#theater-init",
-   "inizio": "2026-12-22T13:00+01:00"
+   "inizio": "2026-12-22T13:00+01:00",
+   "genere": "",
+   "durata": null,
+   "trama": ""
   },
   {
    "cinema": "Pop Up Arlecchino",
@@ -218,7 +263,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/133665",
    "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/133665/f347ac71-da94-4ede-b3fd-78ba2f7d99aa#theater-init",
-   "inizio": "2026-12-22T14:45+01:00"
+   "inizio": "2026-12-22T14:45+01:00",
+   "genere": "Animazione, Avventura, Famiglia, Fantasy",
+   "durata": 93,
+   "trama": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -227,7 +275,10 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/117198",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/d3c99c8f-2ea7-404c-b86a-25caf1abfd94#theater-init",
-   "inizio": "2026-12-22T14:45+01:00"
+   "inizio": "2026-12-22T14:45+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -236,7 +287,10 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/138946",
    "biglietti": "https://jolly.popupcinema.18tickets.it/film/138946/15260f71-18c8-4b31-a009-5cb842064de3#theater-init",
-   "inizio": "2026-12-22T15:00+01:00"
+   "inizio": "2026-12-22T15:00+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
   },
   {
    "cinema": "Odeon",
@@ -245,7 +299,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/880850#sala",
-   "inizio": "2026-12-22T15:10+01:00"
+   "inizio": "2026-12-22T15:10+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
   },
   {
    "cinema": "Odeon",
@@ -254,7 +311,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/880824#sala",
-   "inizio": "2026-12-22T15:15+01:00"
+   "inizio": "2026-12-22T15:15+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
   },
   {
    "cinema": "Odeon",
@@ -263,7 +323,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880799#sala",
-   "inizio": "2026-12-22T15:15+01:00"
+   "inizio": "2026-12-22T15:15+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Europa",
@@ -272,7 +335,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/e-andata-cosi-2/",
    "biglietti": "https://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880742#sala",
-   "inizio": "2026-12-22T16:00+01:00"
+   "inizio": "2026-12-22T16:00+01:00",
+   "genere": "Commedia",
+   "durata": 120,
+   "trama": "Cecilia si trova costretta suo malgrado a convivere in un casolare sperduto in campagna con i tre uomini più importanti della sua vita."
   },
   {
    "cinema": "Modernissimo",
@@ -281,7 +347,10 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/112248",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/112248/a3d3ca13-1a97-41f4-ba1e-c50e82339e1d#theater-init",
-   "inizio": "2026-12-22T16:00+01:00"
+   "inizio": "2026-12-22T16:00+01:00",
+   "genere": "Romance, Dramma",
+   "durata": 118,
+   "trama": "Nel film più cechoviano di Wajda, Wiktor, veterano ormai disilluso, torna nella casa di campagna dove trascorreva le vacanze da giovane, accanto all’abitazione di cinque sorelle che aveva corteggiato prima di partire per il fronte durante la Prima guerra mondiale."
   },
   {
    "cinema": "Odeon",
@@ -290,7 +359,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880873#sala",
-   "inizio": "2026-12-22T16:00+01:00"
+   "inizio": "2026-12-22T16:00+01:00",
+   "genere": "Biografico",
+   "durata": 121,
+   "trama": "Tratto dalla vita straordinaria del noto attivista per la sindrome di Tourette John Davidson, il suo percorso da adolescente incompreso, nella Gran Bretagna degli anni Ottanta fino a diventare oggi, un importante portavoce per la…"
   },
   {
    "cinema": "Pop Up Arlecchino",
@@ -299,7 +371,10 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/117199",
    "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/117199/048bdd5d-e4b6-4426-8b73-dea11e06ab31#theater-init",
-   "inizio": "2026-12-22T17:00+01:00"
+   "inizio": "2026-12-22T17:00+01:00",
+   "genere": "Thriller, Dramma",
+   "durata": 110,
+   "trama": "Nel 2006 il giornalista Chris Hansen si prepara a fare la storia della televisione con To Catch a Predator, il controverso format che, attraverso operazioni sotto copertura e telecamere nascoste, smaschera in diretta tv predatori sessuali colti sul fatto."
   },
   {
    "cinema": "Odeon",
@@ -308,7 +383,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/880851#sala",
-   "inizio": "2026-12-22T17:15+01:00"
+   "inizio": "2026-12-22T17:15+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
   },
   {
    "cinema": "Odeon",
@@ -317,7 +395,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880800#sala",
-   "inizio": "2026-12-22T17:20+01:00"
+   "inizio": "2026-12-22T17:20+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -326,7 +407,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/138945",
    "biglietti": "https://jolly.popupcinema.18tickets.it/film/138945/aa235a88-4df8-416a-a845-b7cc83b2373c#theater-init",
-   "inizio": "2026-12-22T18:00+01:00"
+   "inizio": "2026-12-22T18:00+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -335,7 +419,10 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/117198",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/71fb8db3-280f-41af-a0d7-2c83cede7f4c#theater-init",
-   "inizio": "2026-12-22T18:00+01:00"
+   "inizio": "2026-12-22T18:00+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
   },
   {
    "cinema": "Odeon",
@@ -344,7 +431,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/880825#sala",
-   "inizio": "2026-12-22T18:15+01:00"
+   "inizio": "2026-12-22T18:15+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
   },
   {
    "cinema": "Europa",
@@ -353,7 +443,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/e-andata-cosi-2/",
    "biglietti": "https://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880743#sala",
-   "inizio": "2026-12-22T18:30+01:00"
+   "inizio": "2026-12-22T18:30+01:00",
+   "genere": "Commedia",
+   "durata": 120,
+   "trama": "Cecilia si trova costretta suo malgrado a convivere in un casolare sperduto in campagna con i tre uomini più importanti della sua vita."
   },
   {
    "cinema": "Modernissimo",
@@ -362,7 +455,10 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/5477",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/5477/e7d2761f-046c-4026-8e12-81d9630108ab#theater-init",
-   "inizio": "2026-12-22T18:30+01:00"
+   "inizio": "2026-12-22T18:30+01:00",
+   "genere": "",
+   "durata": null,
+   "trama": ""
   },
   {
    "cinema": "Odeon",
@@ -371,7 +467,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880874#sala",
-   "inizio": "2026-12-22T18:30+01:00"
+   "inizio": "2026-12-22T18:30+01:00",
+   "genere": "Biografico",
+   "durata": 121,
+   "trama": "Tratto dalla vita straordinaria del noto attivista per la sindrome di Tourette John Davidson, il suo percorso da adolescente incompreso, nella Gran Bretagna degli anni Ottanta fino a diventare oggi, un importante portavoce per la…"
   },
   {
    "cinema": "Pop Up Arlecchino",
@@ -380,7 +479,10 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/134392",
    "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/134392/7f6ac6db-95bc-457d-8ab4-7b5be3d2cdbf#theater-init",
-   "inizio": "2026-12-22T19:10+01:00"
+   "inizio": "2026-12-22T19:10+01:00",
+   "genere": "Commedia, Dramma",
+   "durata": 126,
+   "trama": "Diretto da Jordan Firstman"
   },
   {
    "cinema": "Odeon",
@@ -389,7 +491,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/880852#sala",
-   "inizio": "2026-12-22T19:20+01:00"
+   "inizio": "2026-12-22T19:20+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
   },
   {
    "cinema": "Odeon",
@@ -398,7 +503,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880801#sala",
-   "inizio": "2026-12-22T19:25+01:00"
+   "inizio": "2026-12-22T19:25+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Europa",
@@ -407,7 +515,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/e-andata-cosi-2/",
    "biglietti": "https://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880744#sala",
-   "inizio": "2026-12-22T21:00+01:00"
+   "inizio": "2026-12-22T21:00+01:00",
+   "genere": "Commedia",
+   "durata": 120,
+   "trama": "Cecilia si trova costretta suo malgrado a convivere in un casolare sperduto in campagna con i tre uomini più importanti della sua vita."
   },
   {
    "cinema": "Odeon",
@@ -416,7 +527,10 @@
    "vos": true,
    "scheda": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me-v-o/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-259cd92f-2a0f-4de0-b529-65a865cae510/880882#sala",
-   "inizio": "2026-12-22T21:00+01:00"
+   "inizio": "2026-12-22T21:00+01:00",
+   "genere": "Biografico",
+   "durata": 121,
+   "trama": "Tratto dalla vita straordinaria del noto attivista per la sindrome di Tourette John Davidson, il suo percorso da adolescente incompreso, nella Gran Bretagna degli anni Ottanta fino a diventare oggi, un importante portavoce per la…"
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -425,7 +539,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/138945",
    "biglietti": "https://jolly.popupcinema.18tickets.it/film/138945/40e26a67-9a9e-4c96-a73a-b4f5e9f1821e#theater-init",
-   "inizio": "2026-12-22T21:00+01:00"
+   "inizio": "2026-12-22T21:00+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
   },
   {
    "cinema": "Odeon",
@@ -434,7 +551,10 @@
    "vos": true,
    "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre-v-o/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-c1868e3e-44b6-4cef-9dd5-6e387c85302e/880831#sala",
-   "inizio": "2026-12-22T21:15+01:00"
+   "inizio": "2026-12-22T21:15+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -443,7 +563,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/117165",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/117165/336033f8-487f-4d4f-bc22-73bbcd06f4ae#theater-init",
-   "inizio": "2026-12-22T21:15+01:00"
+   "inizio": "2026-12-22T21:15+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
   },
   {
    "cinema": "Odeon",
@@ -452,7 +575,10 @@
    "vos": true,
    "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026-1af83ff8-675e-418e-a090-06b1ba1965fa/880859#sala",
-   "inizio": "2026-12-22T21:25+01:00"
+   "inizio": "2026-12-22T21:25+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
   },
   {
    "cinema": "Modernissimo",
@@ -461,7 +587,10 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/15265",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/15265/453a1082-b864-4bd4-8e23-73f34c57985d#theater-init",
-   "inizio": "2026-12-22T21:30+01:00"
+   "inizio": "2026-12-22T21:30+01:00",
+   "genere": "Mistero, Dramma",
+   "durata": 119,
+   "trama": "\"Nasce il cinema moderno: in due ore Welles stravolge struttura narrativa, tempi del racconto, tecniche di ripresa e montaggio."
   },
   {
    "cinema": "Odeon",
@@ -470,7 +599,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880802#sala",
-   "inizio": "2026-12-22T21:30+01:00"
+   "inizio": "2026-12-22T21:30+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Pop Up Arlecchino",
@@ -479,7 +611,10 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/140991",
    "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/140991/8f0a7842-39e3-46d6-b5e8-8465c17d38e8#theater-init",
-   "inizio": "2026-12-22T21:30+01:00"
+   "inizio": "2026-12-22T21:30+01:00",
+   "genere": "Horror",
+   "durata": 83,
+   "trama": "È la vigilia di Natale e Tori vuole solo ubriacarsi e fare festa, ma quando un Babbo Natale robotico in un negozio di giocattoli vicino va in tilt e inizia una dilagante follia omicida attraverso la sua piccola città, è costretta a combattere per la sopravvivenza."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -488,7 +623,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/55686",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/55686/b30cf23a-7ee2-4ada-a5ff-fca2fa1740f3#theater-init",
-   "inizio": "2026-12-23T10:00+01:00"
+   "inizio": "2026-12-23T10:00+01:00",
+   "genere": "",
+   "durata": null,
+   "trama": ""
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -497,7 +635,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/22912",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/22912/94da1a16-336e-43b9-9876-0970b0c79c1c#theater-init",
-   "inizio": "2026-12-23T12:50+01:00"
+   "inizio": "2026-12-23T12:50+01:00",
+   "genere": "Dramma",
+   "durata": 84,
+   "trama": "È un rapporto di affetto sincero e potente, quello tra Cléo, sei anni, e la sua tata Gloria, un legame del tutto simile a quello che lega madre e figlia."
   },
   {
    "cinema": "Pop Up Arlecchino",
@@ -506,7 +647,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/133665",
    "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/133665/bc84a2d9-40c1-40e5-abfb-207ea30f3514#theater-init",
-   "inizio": "2026-12-23T14:45+01:00"
+   "inizio": "2026-12-23T14:45+01:00",
+   "genere": "Animazione, Avventura, Famiglia, Fantasy",
+   "durata": 93,
+   "trama": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -515,7 +659,10 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/117198",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/bafce9a8-7e5c-4050-861b-7e8308216bca#theater-init",
-   "inizio": "2026-12-23T14:45+01:00"
+   "inizio": "2026-12-23T14:45+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -524,7 +671,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/138945",
    "biglietti": "https://jolly.popupcinema.18tickets.it/film/138945/eae34a8c-a4e6-4dd7-853b-cb3b0e830ade#theater-init",
-   "inizio": "2026-12-23T15:00+01:00"
+   "inizio": "2026-12-23T15:00+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
   },
   {
    "cinema": "Odeon",
@@ -533,7 +683,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/880853#sala",
-   "inizio": "2026-12-23T15:10+01:00"
+   "inizio": "2026-12-23T15:10+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
   },
   {
    "cinema": "Odeon",
@@ -542,7 +695,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/880826#sala",
-   "inizio": "2026-12-23T15:15+01:00"
+   "inizio": "2026-12-23T15:15+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
   },
   {
    "cinema": "Odeon",
@@ -551,7 +707,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880803#sala",
-   "inizio": "2026-12-23T15:15+01:00"
+   "inizio": "2026-12-23T15:15+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Europa",
@@ -560,7 +719,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/e-andata-cosi-2/",
    "biglietti": "https://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880745#sala",
-   "inizio": "2026-12-23T16:00+01:00"
+   "inizio": "2026-12-23T16:00+01:00",
+   "genere": "Commedia",
+   "durata": 120,
+   "trama": "Cecilia si trova costretta suo malgrado a convivere in un casolare sperduto in campagna con i tre uomini più importanti della sua vita."
   },
   {
    "cinema": "Modernissimo",
@@ -569,7 +731,10 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/112610",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/112610/376a4fd8-2121-4b29-8bfc-ae4f7b6c95a5#theater-init",
-   "inizio": "2026-12-23T16:00+01:00"
+   "inizio": "2026-12-23T16:00+01:00",
+   "genere": "Documentario",
+   "durata": 115,
+   "trama": "“Nel 1994 ho pubblicato un libro intitolatoVarda par Agnès. Venticinque anni dopo, lo stesso titolo viene dato al mio film [...]. Il progetto è lo stesso: fornire le chiavi della mia opera."
   },
   {
    "cinema": "Odeon",
@@ -578,7 +743,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880875#sala",
-   "inizio": "2026-12-23T16:00+01:00"
+   "inizio": "2026-12-23T16:00+01:00",
+   "genere": "Biografico",
+   "durata": 121,
+   "trama": "Tratto dalla vita straordinaria del noto attivista per la sindrome di Tourette John Davidson, il suo percorso da adolescente incompreso, nella Gran Bretagna degli anni Ottanta fino a diventare oggi, un importante portavoce per la…"
   },
   {
    "cinema": "Pop Up Arlecchino",
@@ -587,7 +755,10 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/134392",
    "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/134392/6be970a9-532f-4009-a73d-77e60b61e2ff#theater-init",
-   "inizio": "2026-12-23T16:45+01:00"
+   "inizio": "2026-12-23T16:45+01:00",
+   "genere": "Commedia, Dramma",
+   "durata": 126,
+   "trama": "Diretto da Jordan Firstman"
   },
   {
    "cinema": "Odeon",
@@ -596,7 +767,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/880854#sala",
-   "inizio": "2026-12-23T17:15+01:00"
+   "inizio": "2026-12-23T17:15+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
   },
   {
    "cinema": "Odeon",
@@ -605,7 +779,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880804#sala",
-   "inizio": "2026-12-23T17:20+01:00"
+   "inizio": "2026-12-23T17:20+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -614,7 +791,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/138945",
    "biglietti": "https://jolly.popupcinema.18tickets.it/film/138945/cc072464-49ed-42ea-bc12-554059581f9d#theater-init",
-   "inizio": "2026-12-23T18:00+01:00"
+   "inizio": "2026-12-23T18:00+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -623,7 +803,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/117165",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/117165/214527d9-dca4-434d-8873-b7c2d1138bee#theater-init",
-   "inizio": "2026-12-23T18:00+01:00"
+   "inizio": "2026-12-23T18:00+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
   },
   {
    "cinema": "Modernissimo",
@@ -632,7 +815,10 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/19778",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/19778/1a5b818b-c6fc-4f20-a742-1a878831855e#theater-init",
-   "inizio": "2026-12-23T18:15+01:00"
+   "inizio": "2026-12-23T18:15+01:00",
+   "genere": "",
+   "durata": null,
+   "trama": ""
   },
   {
    "cinema": "Odeon",
@@ -641,7 +827,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/880827#sala",
-   "inizio": "2026-12-23T18:15+01:00"
+   "inizio": "2026-12-23T18:15+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
   },
   {
    "cinema": "Europa",
@@ -650,7 +839,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/e-andata-cosi-2/",
    "biglietti": "https://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880746#sala",
-   "inizio": "2026-12-23T18:30+01:00"
+   "inizio": "2026-12-23T18:30+01:00",
+   "genere": "Commedia",
+   "durata": 120,
+   "trama": "Cecilia si trova costretta suo malgrado a convivere in un casolare sperduto in campagna con i tre uomini più importanti della sua vita."
   },
   {
    "cinema": "Odeon",
@@ -659,7 +851,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880876#sala",
-   "inizio": "2026-12-23T18:30+01:00"
+   "inizio": "2026-12-23T18:30+01:00",
+   "genere": "Biografico",
+   "durata": 121,
+   "trama": "Tratto dalla vita straordinaria del noto attivista per la sindrome di Tourette John Davidson, il suo percorso da adolescente incompreso, nella Gran Bretagna degli anni Ottanta fino a diventare oggi, un importante portavoce per la…"
   },
   {
    "cinema": "Odeon",
@@ -668,7 +863,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/880855#sala",
-   "inizio": "2026-12-23T19:20+01:00"
+   "inizio": "2026-12-23T19:20+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
   },
   {
    "cinema": "Pop Up Arlecchino",
@@ -677,7 +875,10 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/65323",
    "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/65323/2e70523a-e139-4c49-99fc-58c439b95981#theater-init",
-   "inizio": "2026-12-23T19:20+01:00"
+   "inizio": "2026-12-23T19:20+01:00",
+   "genere": "",
+   "durata": null,
+   "trama": ""
   },
   {
    "cinema": "Odeon",
@@ -686,7 +887,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880805#sala",
-   "inizio": "2026-12-23T19:25+01:00"
+   "inizio": "2026-12-23T19:25+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Modernissimo",
@@ -695,7 +899,10 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/6330",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/6330/ad916ac2-431a-4422-92d3-fe4d08697567#theater-init",
-   "inizio": "2026-12-23T20:30+01:00"
+   "inizio": "2026-12-23T20:30+01:00",
+   "genere": "",
+   "durata": null,
+   "trama": ""
   },
   {
    "cinema": "Europa",
@@ -704,7 +911,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/e-andata-cosi-2/",
    "biglietti": "https://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880747#sala",
-   "inizio": "2026-12-23T21:00+01:00"
+   "inizio": "2026-12-23T21:00+01:00",
+   "genere": "Commedia",
+   "durata": 120,
+   "trama": "Cecilia si trova costretta suo malgrado a convivere in un casolare sperduto in campagna con i tre uomini più importanti della sua vita."
   },
   {
    "cinema": "Odeon",
@@ -713,7 +923,10 @@
    "vos": true,
    "scheda": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me-v-o/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-259cd92f-2a0f-4de0-b529-65a865cae510/880883#sala",
-   "inizio": "2026-12-23T21:00+01:00"
+   "inizio": "2026-12-23T21:00+01:00",
+   "genere": "Biografico",
+   "durata": 121,
+   "trama": "Tratto dalla vita straordinaria del noto attivista per la sindrome di Tourette John Davidson, il suo percorso da adolescente incompreso, nella Gran Bretagna degli anni Ottanta fino a diventare oggi, un importante portavoce per la…"
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -722,7 +935,10 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/138946",
    "biglietti": "https://jolly.popupcinema.18tickets.it/film/138946/d323d848-98f2-4747-bed8-e69468f83243#theater-init",
-   "inizio": "2026-12-23T21:00+01:00"
+   "inizio": "2026-12-23T21:00+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
   },
   {
    "cinema": "Odeon",
@@ -731,7 +947,10 @@
    "vos": true,
    "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre-v-o/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-c1868e3e-44b6-4cef-9dd5-6e387c85302e/880832#sala",
-   "inizio": "2026-12-23T21:15+01:00"
+   "inizio": "2026-12-23T21:15+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -740,7 +959,10 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/117198",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/da2548e4-34cd-47ee-aea2-db75ed011aa4#theater-init",
-   "inizio": "2026-12-23T21:15+01:00"
+   "inizio": "2026-12-23T21:15+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
   },
   {
    "cinema": "Odeon",
@@ -749,7 +971,10 @@
    "vos": true,
    "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026-1af83ff8-675e-418e-a090-06b1ba1965fa/880860#sala",
-   "inizio": "2026-12-23T21:25+01:00"
+   "inizio": "2026-12-23T21:25+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
   },
   {
    "cinema": "Odeon",
@@ -758,7 +983,10 @@
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
    "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880806#sala",
-   "inizio": "2026-12-23T21:30+01:00"
+   "inizio": "2026-12-23T21:30+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Pop Up Arlecchino",
@@ -767,7 +995,10 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/131058",
    "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/131058/a5f6c629-26ef-4f2e-a7b7-c57d5926f0a4#theater-init",
-   "inizio": "2026-12-23T21:30+01:00"
+   "inizio": "2026-12-23T21:30+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 158,
+   "trama": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -776,7 +1007,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/6591",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/6591/d4725b62-c0fd-47b5-9cb4-3db4d945acc9#theater-init",
-   "inizio": "2026-12-24T10:00+01:00"
+   "inizio": "2026-12-24T10:00+01:00",
+   "genere": "",
+   "durata": null,
+   "trama": ""
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -785,7 +1019,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/23057",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/23057/e279a10a-bfa4-4ca3-8b35-7c72f7c3620e#theater-init",
-   "inizio": "2026-12-24T11:55+01:00"
+   "inizio": "2026-12-24T11:55+01:00",
+   "genere": "",
+   "durata": null,
+   "trama": ""
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -794,7 +1031,10 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/117198",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/ade7bf88-922c-4554-af34-06092531e484#theater-init",
-   "inizio": "2026-12-24T14:45+01:00"
+   "inizio": "2026-12-24T14:45+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -803,7 +1043,34 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/138946",
    "biglietti": "https://jolly.popupcinema.18tickets.it/film/138946/7c359897-8fda-48de-82cf-9adf195a5859#theater-init",
-   "inizio": "2026-12-24T15:00+01:00"
+   "inizio": "2026-12-24T15:00+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Dune - Parte III",
+   "regia": "Denis Villeneuve",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/885282#sala",
+   "inizio": "2026-12-24T15:15+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885254#sala",
+   "inizio": "2026-12-24T15:15+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Modernissimo",
@@ -812,7 +1079,10 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/112249",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/112249/52a7a796-5cb2-4bc8-aa8a-81411bd8495d#theater-init",
-   "inizio": "2026-12-24T15:30+01:00"
+   "inizio": "2026-12-24T15:30+01:00",
+   "genere": "Dramma",
+   "durata": 93,
+   "trama": "Un maturo giornalista di sinistra, dopo il fallimento di un matrimonio e di una relazione con una giovanissima, ripercorre criticamente tutte le fasi della sua esistenza."
   },
   {
    "cinema": "Modernissimo",
@@ -821,7 +1091,22 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/16502",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/16502/7ed8cb7c-8a39-4e60-829c-7adac9fe1ebe#theater-init",
-   "inizio": "2026-12-24T17:15+01:00"
+   "inizio": "2026-12-24T17:15+01:00",
+   "genere": "Dramma",
+   "durata": 113,
+   "trama": "“Caro Visconti, vidi Bellissima il 5 gennaio e subito ti telefonai per congratularmi con te e con i tuoi collaboratori. Continuai a telefonarti i giorni seguenti, invano."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885255#sala",
+   "inizio": "2026-12-24T17:20+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -830,7 +1115,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/138945",
    "biglietti": "https://jolly.popupcinema.18tickets.it/film/138945/dd763b8e-431c-4168-9c5d-91242c511998#theater-init",
-   "inizio": "2026-12-24T18:00+01:00"
+   "inizio": "2026-12-24T18:00+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -839,7 +1127,22 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/117198",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/b2868e5a-9733-49c6-9bc0-709f0caa38fc#theater-init",
-   "inizio": "2026-12-24T18:00+01:00"
+   "inizio": "2026-12-24T18:00+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Dune - Parte III",
+   "regia": "Denis Villeneuve",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/885283#sala",
+   "inizio": "2026-12-24T18:15+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
   },
   {
    "cinema": "Pop Up Arlecchino",
@@ -848,7 +1151,22 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/104592",
    "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/104592/91b6b8c6-f1cc-461d-a944-3ec3ac78fd0d#theater-init",
-   "inizio": "2026-12-24T19:20+01:00"
+   "inizio": "2026-12-24T19:20+01:00",
+   "genere": "Commedia, Dramma, Romance",
+   "durata": 107,
+   "trama": "Il matrimonio di Joe e Angela è ormai logorato dalla routine, ma quando invitano a cena i loro enigmatici vicini di casa, una coppia affascinante e spregiudicata, la serata – e la loro relazione – prenderà una piega inaspettata."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885256#sala",
+   "inizio": "2026-12-24T19:25+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Modernissimo",
@@ -857,7 +1175,10 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/112280",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/112280/16e97c73-9d0b-46ad-8a2e-01d7f9f5a39b#theater-init",
-   "inizio": "2026-12-24T19:30+01:00"
+   "inizio": "2026-12-24T19:30+01:00",
+   "genere": "Thriller, Dramma",
+   "durata": 115,
+   "trama": "La trama ruota attorno a una donna che si presenta all’improvviso a casa di sua figlia per raccontarle la verità sulla loro famiglia, segnata da un patto stretto molti anni prima con un’estranea."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -866,7 +1187,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/138945",
    "biglietti": "https://jolly.popupcinema.18tickets.it/film/138945/86959454-449f-4c61-b4f9-610f737d4d82#theater-init",
-   "inizio": "2026-12-24T21:00+01:00"
+   "inizio": "2026-12-24T21:00+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -875,7 +1199,22 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/117165",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/117165/afbdd7b5-8411-4ab6-b335-098246826197#theater-init",
-   "inizio": "2026-12-24T21:15+01:00"
+   "inizio": "2026-12-24T21:15+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885257#sala",
+   "inizio": "2026-12-24T21:30+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Modernissimo",
@@ -884,7 +1223,10 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/6528",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/6528/baba3770-bfff-43e7-b514-8b892f86aa84#theater-init",
-   "inizio": "2026-12-24T21:45+01:00"
+   "inizio": "2026-12-24T21:45+01:00",
+   "genere": "",
+   "durata": null,
+   "trama": ""
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -893,7 +1235,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/23057",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/23057/c357bc7b-9e67-49f4-9c5e-ec50f68c010e#theater-init",
-   "inizio": "2026-12-25T10:00+01:00"
+   "inizio": "2026-12-25T10:00+01:00",
+   "genere": "",
+   "durata": null,
+   "trama": ""
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -902,7 +1247,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/6591",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/6591/4da89af2-9d70-4ff8-a662-499b4684b0a8#theater-init",
-   "inizio": "2026-12-25T12:05+01:00"
+   "inizio": "2026-12-25T12:05+01:00",
+   "genere": "",
+   "durata": null,
+   "trama": ""
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -911,7 +1259,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/117165",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/117165/366e30a5-fbb4-4b7f-8f5f-33316cc2ca80#theater-init",
-   "inizio": "2026-12-25T14:45+01:00"
+   "inizio": "2026-12-25T14:45+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -920,7 +1271,22 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/138945",
    "biglietti": "https://jolly.popupcinema.18tickets.it/film/138945/512dee2a-1eed-47b7-9dc8-aad88781bc4e#theater-init",
-   "inizio": "2026-12-25T15:00+01:00"
+   "inizio": "2026-12-25T15:00+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885258#sala",
+   "inizio": "2026-12-25T15:15+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Modernissimo",
@@ -929,7 +1295,22 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/15283",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/15283/3850a2ea-7c22-47e3-abb2-2ec4574ae32e#theater-init",
-   "inizio": "2026-12-25T16:00+01:00"
+   "inizio": "2026-12-25T16:00+01:00",
+   "genere": "Animazione, Avventura, Famiglia, Fantasy",
+   "durata": 95,
+   "trama": "Il regno di Arendelle è immerso in un perenne inverno a causa di un incantesimo. Unica in grado di spezzare il maleficio, Elsa, primogenita della famiglia reale, fugge per timore dei propri poteri magici."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885259#sala",
+   "inizio": "2026-12-25T17:20+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Modernissimo",
@@ -938,7 +1319,10 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/23341",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/23341/51340b96-416e-45f7-bc01-8f33205b9d64#theater-init",
-   "inizio": "2026-12-25T18:00+01:00"
+   "inizio": "2026-12-25T18:00+01:00",
+   "genere": "",
+   "durata": null,
+   "trama": ""
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -947,7 +1331,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/138945",
    "biglietti": "https://jolly.popupcinema.18tickets.it/film/138945/932bfcea-6a62-40b1-800a-bd6669632627#theater-init",
-   "inizio": "2026-12-25T18:00+01:00"
+   "inizio": "2026-12-25T18:00+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -956,7 +1343,22 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/117198",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/54e40e13-27c9-4315-88c2-9d2414181573#theater-init",
-   "inizio": "2026-12-25T18:00+01:00"
+   "inizio": "2026-12-25T18:00+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885260#sala",
+   "inizio": "2026-12-25T19:25+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Modernissimo",
@@ -965,7 +1367,10 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/112281",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/112281/f9d54154-e780-44af-9e4a-6147fc8031cd#theater-init",
-   "inizio": "2026-12-25T20:00+01:00"
+   "inizio": "2026-12-25T20:00+01:00",
+   "genere": "Commedia, Dramma",
+   "durata": 102,
+   "trama": "La Chiesa di Roma elegge un nuovo pontefice che, però, teme di non sentirsi all'altezza del ruolo. Un noto psicanalista viene quindi reclutato per comprendere il disagio dell'uomo ed aiutarlo."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -974,7 +1379,10 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/138946",
    "biglietti": "https://jolly.popupcinema.18tickets.it/film/138946/cfa77523-5fb3-476b-a1eb-93b4bbea7c89#theater-init",
-   "inizio": "2026-12-25T21:00+01:00"
+   "inizio": "2026-12-25T21:00+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -983,7 +1391,22 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/117198",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/49845afd-b5a9-497d-9675-dacafbeef428#theater-init",
-   "inizio": "2026-12-25T21:15+01:00"
+   "inizio": "2026-12-25T21:15+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885261#sala",
+   "inizio": "2026-12-25T21:30+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Modernissimo",
@@ -992,7 +1415,10 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/15042",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/15042/b30b798e-d397-42e2-b05a-2fc2f135fd21#theater-init",
-   "inizio": "2026-12-25T22:00+01:00"
+   "inizio": "2026-12-25T22:00+01:00",
+   "genere": "Commedia, Crime",
+   "durata": 117,
+   "trama": "Il grande Jeffrey ‘Dude’ Lebowski, un reduce di giuste battaglie. Un eroe dei nostri (altri) tempi."
   },
   {
    "cinema": "Pop Up Arlecchino",
@@ -1001,7 +1427,10 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/43279",
    "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/43279/500d9daa-e66a-4028-b982-ec3f7d106a30#theater-init",
-   "inizio": "2026-12-25T22:00+01:00"
+   "inizio": "2026-12-25T22:00+01:00",
+   "genere": "",
+   "durata": null,
+   "trama": ""
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -1010,7 +1439,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/24918",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/24918/357ff93d-43b9-4a64-a62d-449933467023#theater-init",
-   "inizio": "2026-12-26T10:00+01:00"
+   "inizio": "2026-12-26T10:00+01:00",
+   "genere": "",
+   "durata": null,
+   "trama": ""
   },
   {
    "cinema": "Modernissimo",
@@ -1019,7 +1451,10 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/6533",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/6533/a4555e1f-4017-4c9d-ae50-7fd0c04fc5b9#theater-init",
-   "inizio": "2026-12-26T10:30+01:00"
+   "inizio": "2026-12-26T10:30+01:00",
+   "genere": "",
+   "durata": null,
+   "trama": ""
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -1028,7 +1463,10 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/117198",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/d035560c-cfcc-471f-8b6a-20ca485a746e#theater-init",
-   "inizio": "2026-12-26T14:45+01:00"
+   "inizio": "2026-12-26T14:45+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -1037,7 +1475,22 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/138945",
    "biglietti": "https://jolly.popupcinema.18tickets.it/film/138945/41a349fc-f823-4a83-88cf-779c044156b2#theater-init",
-   "inizio": "2026-12-26T15:00+01:00"
+   "inizio": "2026-12-26T15:00+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885262#sala",
+   "inizio": "2026-12-26T15:15+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Modernissimo",
@@ -1046,7 +1499,22 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/15263",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/15263/2a9b4702-dc94-4e50-aea7-e18af061352f#theater-init",
-   "inizio": "2026-12-26T16:00+01:00"
+   "inizio": "2026-12-26T16:00+01:00",
+   "genere": "Animazione, Avventura, Commedia, Famiglia",
+   "durata": 70,
+   "trama": "Un irresistibile classico Disney, per festeggiare il centenario della più iconica casa di produzione di film di animazione del mondo."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885263#sala",
+   "inizio": "2026-12-26T17:20+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Modernissimo",
@@ -1055,7 +1523,10 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/112282",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/112282/c7016159-8f4d-4993-b2b9-0278ce4cd71f#theater-init",
-   "inizio": "2026-12-26T17:45+01:00"
+   "inizio": "2026-12-26T17:45+01:00",
+   "genere": "Avventura, Thriller, Azione",
+   "durata": 118,
+   "trama": "James Bond viene inviato ad Istanbul dal servizio inglese per sottrarre ai russi il 'lector', un decifratore universale che è ambito anche dalla Spectre, una setta che intende dominare il mondo."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -1064,7 +1535,10 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/138946",
    "biglietti": "https://jolly.popupcinema.18tickets.it/film/138946/c69a4beb-b48b-4414-9b6c-3f3974c0586e#theater-init",
-   "inizio": "2026-12-26T18:00+01:00"
+   "inizio": "2026-12-26T18:00+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -1073,7 +1547,22 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/117165",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/117165/5f43b898-1aea-4e53-b544-25918df4b87f#theater-init",
-   "inizio": "2026-12-26T18:00+01:00"
+   "inizio": "2026-12-26T18:00+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885264#sala",
+   "inizio": "2026-12-26T19:25+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Modernissimo",
@@ -1082,7 +1571,10 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/16925",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/16925/ca9579bd-12a4-4387-a202-96bdb386ae6e#theater-init",
-   "inizio": "2026-12-26T20:00+01:00"
+   "inizio": "2026-12-26T20:00+01:00",
+   "genere": "Commedia",
+   "durata": 92,
+   "trama": "Sullo sfondo di una Sheffield in crisi industriale, Robert Carlyle capeggia un manipolo di operai che scelgono lo spogliarello come antidoto alla disoccupazione."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -1091,7 +1583,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/138945",
    "biglietti": "https://jolly.popupcinema.18tickets.it/film/138945/ff492195-84fd-4a82-ab5f-917994574bb0#theater-init",
-   "inizio": "2026-12-26T21:00+01:00"
+   "inizio": "2026-12-26T21:00+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -1100,7 +1595,22 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/117198",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/c7d0d27b-22d2-4511-8914-1929e2ff8e12#theater-init",
-   "inizio": "2026-12-26T21:15+01:00"
+   "inizio": "2026-12-26T21:15+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885265#sala",
+   "inizio": "2026-12-26T21:30+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Modernissimo",
@@ -1109,7 +1619,10 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/112284",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/112284/17630432-1aed-4a95-b5b1-d9b476284daf#theater-init",
-   "inizio": "2026-12-26T21:45+01:00"
+   "inizio": "2026-12-26T21:45+01:00",
+   "genere": "Thriller, Dramma, Crime",
+   "durata": 130,
+   "trama": "Nel cuore delle zone più remote dell'Oklahoma rurale, il carismatico e talentuoso musicista Amziah King guida una strampalata band di bluegrass e gestisce la principale azienda produttrice di miele della zona."
   },
   {
    "cinema": "Pop Up Arlecchino",
@@ -1118,7 +1631,10 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/95550",
    "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/95550/535aa9cb-748a-4ca7-a80e-f4e3899e893b#theater-init",
-   "inizio": "2026-12-26T22:15+01:00"
+   "inizio": "2026-12-26T22:15+01:00",
+   "genere": "",
+   "durata": null,
+   "trama": ""
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -1127,7 +1643,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/117165",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/117165/fbe881c3-674c-4090-accb-822162cb60e7#theater-init",
-   "inizio": "2026-12-27T10:00+01:00"
+   "inizio": "2026-12-27T10:00+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
   },
   {
    "cinema": "Modernissimo",
@@ -1136,7 +1655,10 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/112285",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/112285/9235dbf7-383d-4364-9a13-44a262b5b81c#theater-init",
-   "inizio": "2026-12-27T10:30+01:00"
+   "inizio": "2026-12-27T10:30+01:00",
+   "genere": "Commedia, Romance",
+   "durata": 124,
+   "trama": "William Thacker vive a Londra nel quartiere Notting Hill, in una casa che divide con Spike, un giovane sfaccendato che si muove bene nel disordine e nella confusione."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -1145,7 +1667,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/117165",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/117165/ce21cfa4-13e1-43c7-a635-9ac8495d5982#theater-init",
-   "inizio": "2026-12-27T14:45+01:00"
+   "inizio": "2026-12-27T14:45+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -1154,7 +1679,22 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/138945",
    "biglietti": "https://jolly.popupcinema.18tickets.it/film/138945/33062cf4-8aa5-47d9-8d3d-32a1ee8fa6f1#theater-init",
-   "inizio": "2026-12-27T15:00+01:00"
+   "inizio": "2026-12-27T15:00+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885266#sala",
+   "inizio": "2026-12-27T15:15+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Modernissimo",
@@ -1163,7 +1703,22 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/112286",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/112286/aa47e2ab-ec3b-453a-990b-9f3f8beb6c82#theater-init",
-   "inizio": "2026-12-27T16:00+01:00"
+   "inizio": "2026-12-27T16:00+01:00",
+   "genere": "Animazione, Avventura, Commedia, Famiglia, Fantasy",
+   "durata": 107,
+   "trama": "Scopri Il Gatto col Cappello come non l’hai mai visto prima! Dal meraviglioso e stravagante mondo di Dr."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885267#sala",
+   "inizio": "2026-12-27T17:20+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Modernissimo",
@@ -1172,7 +1727,10 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/15280",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/15280/61dbc2b1-7f05-43e5-84b0-b595a7eb4228#theater-init",
-   "inizio": "2026-12-27T18:00+01:00"
+   "inizio": "2026-12-27T18:00+01:00",
+   "genere": "Romance, Dramma",
+   "durata": 102,
+   "trama": "L’apogeo dell’immaginazione romantica americana, sullo sfondo fantastico d’una guerra vera."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -1181,7 +1739,10 @@
    "vos": false,
    "scheda": "https://popupcinema.18tickets.it/film/138945",
    "biglietti": "https://jolly.popupcinema.18tickets.it/film/138945/e34ffc4b-2c90-4815-beba-d4c89c44b410#theater-init",
-   "inizio": "2026-12-27T18:00+01:00"
+   "inizio": "2026-12-27T18:00+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -1190,7 +1751,10 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/117198",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/b2df51f3-0348-49f0-8b0c-0ae9dd6271b4#theater-init",
-   "inizio": "2026-12-27T18:00+01:00"
+   "inizio": "2026-12-27T18:00+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
   },
   {
    "cinema": "Pop Up Arlecchino",
@@ -1199,7 +1763,22 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/124326",
    "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/124326/9f0fdd35-3c06-4e20-9af7-aa398231c4f9#theater-init",
-   "inizio": "2026-12-27T19:20+01:00"
+   "inizio": "2026-12-27T19:20+01:00",
+   "genere": "",
+   "durata": 174,
+   "trama": "Trentaquattro giorni prima di entrare in carcere per scontare una condanna per frode, Elizabeth Holmes, fondatrice della startup Theranos, invita una troupe a documentare ogni suo movimento."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885268#sala",
+   "inizio": "2026-12-27T19:25+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Modernissimo",
@@ -1208,7 +1787,10 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/105713",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/105713/e4b65208-0caf-4107-8697-2c2e69430167#theater-init",
-   "inizio": "2026-12-27T20:00+01:00"
+   "inizio": "2026-12-27T20:00+01:00",
+   "genere": "Drammatico",
+   "durata": 100,
+   "trama": "Fujino, adolescente determinata e piena di talento, sogna di diventare una mangaka. Kyomoto, schiva e solitaria, vive quasi sempre chiusa nella sua stanza, dedicando ogni istante al disegno."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -1217,7 +1799,10 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/138946",
    "biglietti": "https://jolly.popupcinema.18tickets.it/film/138946/a620f255-ac60-4b58-a6d5-4194b9b140b3#theater-init",
-   "inizio": "2026-12-27T21:00+01:00"
+   "inizio": "2026-12-27T21:00+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -1226,7 +1811,22 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/117198",
    "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/b90a8c91-81d7-422b-9cd3-39592619ea12#theater-init",
-   "inizio": "2026-12-27T21:15+01:00"
+   "inizio": "2026-12-27T21:15+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885269#sala",
+   "inizio": "2026-12-27T21:30+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Modernissimo",
@@ -1235,7 +1835,10 @@
    "vos": false,
    "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/15065",
    "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/15065/4cffbace-253d-4753-91b1-ce9642178c89#theater-init",
-   "inizio": "2026-12-27T22:00+01:00"
+   "inizio": "2026-12-27T22:00+01:00",
+   "genere": "Commedia, Fantascienza, Horror, Fantasy",
+   "durata": 100,
+   "trama": "Una coppia di ingenui fidanzatini finisce nel castello dello bizzarro scienziato Dr. Frank-N-Furter. È l’inizio di un viaggio tra musica, sesso e follia in un cult che sovverte ogni regola con ironia e travolgente libertà."
   }
  ]
 }
