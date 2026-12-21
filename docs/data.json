@@ -1,18 +1,9 @@
 {
- "aggiornato": "2026-12-21T06:09+01:00",
+ "aggiornato": "2026-12-21T12:00+01:00",
  "da": "2026-12-21",
  "a": "2026-12-27",
  "errori": [],
  "spettacoli": [
-  {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "IL SUONO DI UNA CADUTA (SOUND OF FALLING)",
-   "regia": "Mascha Schilinski",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/55686",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/55686/c9da85f2-d680-4df5-80f1-251899f63f7a#theater-init",
-   "inizio": "2026-12-21T10:00+01:00"
-  },
   {
    "cinema": "Pop Up Medica 4K",
    "titolo": "L'ESTATE DI CLEO (AMA GLORIA)",
