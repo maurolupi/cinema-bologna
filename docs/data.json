@@ -1,21 +1,9 @@
 {
- "aggiornato": "2026-12-22T05:59+01:00",
+ "aggiornato": "2026-12-22T11:56+01:00",
  "da": "2026-12-22",
  "a": "2026-12-28",
  "errori": [],
  "spettacoli": [
-  {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "L'ESTATE DI CLEO (AMA GLORIA)",
-   "regia": "Marie Amachoukeli",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/22912",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/22912/eafa3c24-bc18-456b-b4f9-55ba84b144e9#theater-init",
-   "inizio": "2026-12-22T10:00+01:00",
-   "genere": "Dramma",
-   "durata": 84,
-   "trama": "È un rapporto di affetto sincero e potente, quello tra Cléo, sei anni, e la sua tata Gloria, un legame del tutto simile a quello che lega madre e figlia."
-  },
   {
    "cinema": "Pop Up Medica 4K",
    "titolo": "IL SUONO DI UNA CADUTA (SOUND OF FALLING)",
@@ -785,6 +773,18 @@
    "trama": "Ventiquattro anni prima delle vicende di Katniss Everdeen, il giovane Haymitch Abernathy viene scelto come tributo del Distretto 12 per i cinquantesimi Hunger Games, la seconda Edizione della Memoria."
   },
   {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "ORIGINAL VERSION: TONY - DIARIO DI UN GIOVANE CUOCO",
+   "regia": "M. Johnson",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/104559",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/104559/7dd2a11c-943a-4a79-bbf6-0da34e8c8e76#theater-init",
+   "inizio": "2026-12-24T10:00+01:00",
+   "genere": "Drammatico",
+   "durata": 106,
+   "trama": "IL GIOVANE E IRREQUIETO TONY È ANCORA ALLA RICERCA DEL PROPRIO POSTO NEL MONDO QUANDO, NEL CORSO DI UN’ESTATE, ENTRA NEL CAOTICO E ADRENALINICO UNIVERSO DELLE CUCINE DI UN RISTORANTE. QUI INCONTRA UN"
+  },
+  {
    "cinema": "Pop Up Medica 4K",
    "titolo": "QUASI NEMICI - L'IMPORTANTE E' AVERE RAGIONE (LE BRIO)",
    "regia": "Yvan Attal",
@@ -807,6 +807,18 @@
    "genere": "Animazione, Commedia, Famiglia, Dramma",
    "durata": 92,
    "trama": "New York, anni 80, settembre. Dog, cane antropomorfo, vive un'esistenza solitaria, fatta di televisione e cibi preconfezionati."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "CLUB KID - ORIGINAL VERSION",
+   "regia": "Jordan Firstman",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/134392",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/134392/25ec6b9f-e7da-4489-b6f3-4a51b9e14500#theater-init",
+   "inizio": "2026-12-24T14:30+01:00",
+   "genere": "Commedia, Dramma",
+   "durata": 126,
+   "trama": "Diretto da Jordan Firstman"
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -1013,18 +1025,6 @@
    "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
   },
   {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "ORIGINAL VERSION: THE INVITE - IL PIACERE E' TUTTO NOSTRO",
-   "regia": "Olivia Wilde",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/104592",
-   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/104592/91b6b8c6-f1cc-461d-a944-3ec3ac78fd0d#theater-init",
-   "inizio": "2026-12-24T19:20+01:00",
-   "genere": "Commedia, Dramma, Romance",
-   "durata": 107,
-   "trama": "Il matrimonio di Joe e Angela è ormai logorato dalla routine, ma quando invitano a cena i loro enigmatici vicini di casa, una coppia affascinante e spregiudicata, la serata – e la loro relazione – prenderà una piega inaspettata."
-  },
-  {
    "cinema": "Odeon",
    "titolo": "Succederà questa notte",
    "regia": "Nanni Moretti",
@@ -1047,6 +1047,18 @@
    "genere": "Thriller, Dramma",
    "durata": 115,
    "trama": "La trama ruota attorno a una donna che si presenta all’improvviso a casa di sua figlia per raccontarle la verità sulla loro famiglia, segnata da un patto stretto molti anni prima con un’estranea."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "ORIGINAL VERSION: THE INVITE - IL PIACERE E' TUTTO NOSTRO",
+   "regia": "Olivia Wilde",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/104592",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/104592/91b6b8c6-f1cc-461d-a944-3ec3ac78fd0d#theater-init",
+   "inizio": "2026-12-24T19:30+01:00",
+   "genere": "Commedia, Dramma, Romance",
+   "durata": 107,
+   "trama": "Il matrimonio di Joe e Angela è ormai logorato dalla routine, ma quando invitano a cena i loro enigmatici vicini di casa, una coppia affascinante e spregiudicata, la serata – e la loro relazione – prenderà una piega inaspettata."
   },
   {
    "cinema": "Europa",
@@ -1145,6 +1157,18 @@
    "trama": "Quando il gioco si fa duro... Questione di stile."
   },
   {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "CLUB KID - ORIGINAL VERSION",
+   "regia": "Jordan Firstman",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/134392",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/134392/0c496b19-efb1-4b2c-9aed-e78f4cdb1cb0#theater-init",
+   "inizio": "2026-12-24T21:45+01:00",
+   "genere": "Commedia, Dramma",
+   "durata": 126,
+   "trama": "Diretto da Jordan Firstman"
+  },
+  {
    "cinema": "Pop Up Medica 4K",
    "titolo": "IL MIO AMICO ROBOT (ROBOT DREAMS)",
    "regia": "Pablo Berger",
@@ -1167,6 +1191,18 @@
    "genere": "Commedia, Dramma",
    "durata": 95,
    "trama": "Neïla Salah (Camélia Jordana, Premio César 2018 per la miglior nuova promessa femminile) è cresciuta a Créteil, nella multietnica banlieu parigina, e sogna di diventare avvocato."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "JUMANJI: OPEN WORLD",
+   "regia": "Jake Kasdan",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142543",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/142543/ef90ab49-e57f-4a05-b32c-efb1e26207e0#theater-init",
+   "inizio": "2026-12-25T14:30+01:00",
+   "genere": "Avventura, Commedia, Fantasy",
+   "durata": 121,
+   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -1263,6 +1299,30 @@
    "genere": "Animazione, Avventura, Famiglia, Fantasy",
    "durata": 95,
    "trama": "Il regno di Arendelle è immerso in un perenne inverno a causa di un incantesimo. Unica in grado di spezzare il maleficio, Elsa, primogenita della famiglia reale, fugge per timore dei propri poteri magici."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "HEXE - IL REGNO DELLE STREGHE",
+   "regia": "F. Veerasunthorn, J. Hand",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/133665",
+   "biglietti": "https://bristol.popupcinema.18tickets.it/film/133665/fdb1e9f7-99be-40ed-b8e4-b4bed7c5bd5e#theater-init",
+   "inizio": "2026-12-25T17:00+01:00",
+   "genere": "Animazione, Avventura, Famiglia, Fantasy",
+   "durata": 93,
+   "trama": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "JUMANJI: OPEN WORLD",
+   "regia": "Jake Kasdan",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142543",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/142543/78cf0f3d-97ff-44a1-a070-2d02df70efa6#theater-init",
+   "inizio": "2026-12-25T17:00+01:00",
+   "genere": "Avventura, Commedia, Fantasy",
+   "durata": 121,
+   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
   },
   {
    "cinema": "Odeon",
@@ -1409,6 +1469,18 @@
    "trama": "Novembre 1972. Al tribunale di Bobigny, un processo fuori dal comune scuote l’intera Francia. Marie-Claire Chevalier, 16 anni, è accusata di aver abortito illegalmente."
   },
   {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "CLUB KID - ORIGINAL VERSION",
+   "regia": "Jordan Firstman",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/134392",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/134392/ece57b92-0b55-4f5f-b516-ee113459c88a#theater-init",
+   "inizio": "2026-12-25T19:30+01:00",
+   "genere": "Commedia, Dramma",
+   "durata": 126,
+   "trama": "Diretto da Jordan Firstman"
+  },
+  {
    "cinema": "Modernissimo",
    "titolo": "HABEMUS PAPAM",
    "regia": "Nanni Moretti",
@@ -1553,6 +1625,54 @@
    "trama": "Nella più celebrata commedia americana, Jack Lemmon e Tony Curtis, jazzisti senza fortuna in fuga dai gangster, s’infilano in abiti da donna e saltano sul treno per Miami, facendosi passare per Dame del Ritmo."
   },
   {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "YOU CAN SEE EVERYTHING - ORIGINAL VERSION",
+   "regia": "Nathan Fielder, Lance Oppenheim",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/124326",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/124326/39dd74cb-d382-481f-ac10-3cff0110fce7#theater-init",
+   "inizio": "2026-12-26T10:30+01:00",
+   "genere": "",
+   "durata": 174,
+   "trama": "Trentaquattro giorni prima di entrare in carcere per scontare una condanna per frode, Elizabeth Holmes, fondatrice della startup Theranos, invita una troupe a documentare ogni suo movimento."
+  },
+  {
+   "cinema": "Pop Up Medica 4K",
+   "titolo": "ARCO - UN'AMICIZIA PER SALVARE IL FUTURO",
+   "regia": "Ugo Bienvenu",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/61329",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/61329/9c11720f-b393-4a34-92a2-7ebe3c5bc344#theater-init",
+   "inizio": "2026-12-26T11:35+01:00",
+   "genere": "Animazione, Avventura, Fantascienza, Famiglia, Fantasy, Dramma",
+   "durata": 90,
+   "trama": "E se gli arcobaleni fossero in realtà... dei viaggiatori spaziotemporali? Arco ha dieci anni e viene da un lontanissimo futuro."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "JUMANJI: OPEN WORLD - ORIGINAL VERSION",
+   "regia": "Jake Kasdan",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/142575",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/142575/28bd8396-b5b1-4f26-99a0-fb31de84c4ee#theater-init",
+   "inizio": "2026-12-26T14:30+01:00",
+   "genere": "Avventura, Commedia, Fantasy",
+   "durata": 121,
+   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "HEXE - IL REGNO DELLE STREGHE",
+   "regia": "F. Veerasunthorn, J. Hand",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/133665",
+   "biglietti": "https://bristol.popupcinema.18tickets.it/film/133665/0b73abaa-a455-44a2-baeb-155d3146ac3b#theater-init",
+   "inizio": "2026-12-26T14:45+01:00",
+   "genere": "Animazione, Avventura, Famiglia, Fantasy",
+   "durata": 93,
+   "trama": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe."
+  },
+  {
    "cinema": "Pop Up Medica 4K",
    "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
    "regia": "Joe Russo, Anthony Russo",
@@ -1647,6 +1767,18 @@
    "genere": "Animazione, Avventura, Commedia, Famiglia",
    "durata": 70,
    "trama": "Un irresistibile classico Disney, per festeggiare il centenario della più iconica casa di produzione di film di animazione del mondo."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "JUMANJI: OPEN WORLD",
+   "regia": "Jake Kasdan",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142543",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/142543/1c485d92-a3be-4aee-b957-f12c809dbfb7#theater-init",
+   "inizio": "2026-12-26T17:00+01:00",
+   "genere": "Avventura, Commedia, Fantasy",
+   "durata": 121,
+   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
   },
   {
    "cinema": "Odeon",
@@ -1793,6 +1925,18 @@
    "trama": "Novembre 1972. Al tribunale di Bobigny, un processo fuori dal comune scuote l’intera Francia. Marie-Claire Chevalier, 16 anni, è accusata di aver abortito illegalmente."
   },
   {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "CLUB KID - ORIGINAL VERSION",
+   "regia": "Jordan Firstman",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/134392",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/134392/278f0041-c669-42eb-bb85-c6886f5e9aae#theater-init",
+   "inizio": "2026-12-26T19:30+01:00",
+   "genere": "Commedia, Dramma",
+   "durata": 126,
+   "trama": "Diretto da Jordan Firstman"
+  },
+  {
    "cinema": "Modernissimo",
    "titolo": "FULL MONTY - SQUATTRINATI ORGANIZZATI (THE FULL MONTY)",
    "regia": "Peter Cattaneo",
@@ -1907,7 +2051,7 @@
    "vos": true,
    "scheda": "https://popupcinema.18tickets.it/film/95550",
    "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/95550/535aa9cb-748a-4ca7-a80e-f4e3899e893b#theater-init",
-   "inizio": "2026-12-26T22:15+01:00",
+   "inizio": "2026-12-26T22:00+01:00",
    "genere": "Fantascienza, Horror, Mistero",
    "durata": 126,
    "trama": "Se non fai attenzione e superi la barriera della realtà, entrerai nelle backrooms. Se finisci lì dentro, resta vigile, perché i passi che echeggiano in quelle stanze potrebbero non essere solo i tuoi…"
@@ -1935,6 +2079,42 @@
    "genere": "Commedia, Romance",
    "durata": 124,
    "trama": "William Thacker vive a Londra nel quartiere Notting Hill, in una casa che divide con Spike, un giovane sfaccendato che si muove bene nel disordine e nella confusione."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "ORIGINAL VERSION: THE INVITE - IL PIACERE E' TUTTO NOSTRO",
+   "regia": "Olivia Wilde",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/104592",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/104592/debfb930-0f4e-4491-8e69-2872970ebba1#theater-init",
+   "inizio": "2026-12-27T10:30+01:00",
+   "genere": "Commedia, Dramma, Romance",
+   "durata": 107,
+   "trama": "Il matrimonio di Joe e Angela è ormai logorato dalla routine, ma quando invitano a cena i loro enigmatici vicini di casa, una coppia affascinante e spregiudicata, la serata – e la loro relazione – prenderà una piega inaspettata."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "JUMANJI: OPEN WORLD",
+   "regia": "Jake Kasdan",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142543",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/142543/14d2324f-fba6-4b5f-8b9c-4857660e458d#theater-init",
+   "inizio": "2026-12-27T14:30+01:00",
+   "genere": "Avventura, Commedia, Fantasy",
+   "durata": 121,
+   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "HEXE - IL REGNO DELLE STREGHE",
+   "regia": "F. Veerasunthorn, J. Hand",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/133665",
+   "biglietti": "https://bristol.popupcinema.18tickets.it/film/133665/05771c31-f680-4095-87fc-c68ad9af1731#theater-init",
+   "inizio": "2026-12-27T14:45+01:00",
+   "genere": "Animazione, Avventura, Famiglia, Fantasy",
+   "durata": 93,
+   "trama": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -2031,6 +2211,18 @@
    "genere": "Animazione, Avventura, Commedia, Famiglia, Fantasy",
    "durata": 107,
    "trama": "Scopri Il Gatto col Cappello come non l’hai mai visto prima! Dal meraviglioso e stravagante mondo di Dr."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "JUMANJI: OPEN WORLD",
+   "regia": "Jake Kasdan",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142543",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/142543/646ad6a7-b6e6-4034-8fc0-c3e7ec3a1504#theater-init",
+   "inizio": "2026-12-27T17:00+01:00",
+   "genere": "Avventura, Commedia, Fantasy",
+   "durata": 121,
+   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
   },
   {
    "cinema": "Odeon",
@@ -2297,6 +2489,30 @@
    "trama": "Una coppia di ingenui fidanzatini finisce nel castello dello bizzarro scienziato Dr. Frank-N-Furter. È l’inizio di un viaggio tra musica, sesso e follia in un cult che sovverte ogni regola con ironia e travolgente libertà."
   },
   {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "CLUB KID - ORIGINAL VERSION",
+   "regia": "Jordan Firstman",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/134392",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/134392/28945352-61cf-4891-b59a-dc639e32e063#theater-init",
+   "inizio": "2026-12-27T22:45+01:00",
+   "genere": "Commedia, Dramma",
+   "durata": 126,
+   "trama": "Diretto da Jordan Firstman"
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "PRIMETIME - ORIGINAL VERSION",
+   "regia": "Lance Oppenheim",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/117199",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/117199/5cc05b78-81f0-4b98-aad1-2844c8f4a30e#theater-init",
+   "inizio": "2026-12-28T10:00+01:00",
+   "genere": "Thriller, Dramma",
+   "durata": 110,
+   "trama": "Nel 2006 il giornalista Chris Hansen si prepara a fare la storia della televisione con To Catch a Predator, il controverso format che, attraverso operazioni sotto copertura e telecamere nascoste, smaschera in diretta tv predatori sessuali colti sul fatto."
+  },
+  {
    "cinema": "Pop Up Medica 4K",
    "titolo": "ARCO - UN'AMICIZIA PER SALVARE IL FUTURO",
    "regia": "Ugo Bienvenu",
@@ -2319,6 +2535,30 @@
    "genere": "Animazione, Commedia, Famiglia",
    "durata": 73,
    "trama": "Paulette si rende conto di aver punito ingiustamente sua figlia Linda. Per rimediare, promette di cucinarle un pollo con i peperoni, anche se non sa cucinare affatto."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "JUMANJI: OPEN WORLD - ORIGINAL VERSION",
+   "regia": "Jake Kasdan",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/142575",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/142575/f9ac6fde-6472-4bd1-bb7f-a86de339770c#theater-init",
+   "inizio": "2026-12-28T14:30+01:00",
+   "genere": "Avventura, Commedia, Fantasy",
+   "durata": 121,
+   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "HEXE - IL REGNO DELLE STREGHE",
+   "regia": "F. Veerasunthorn, J. Hand",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/133665",
+   "biglietti": "https://bristol.popupcinema.18tickets.it/film/133665/ef1eb6e3-3405-4f74-b90a-c0016d54756f#theater-init",
+   "inizio": "2026-12-28T14:45+01:00",
+   "genere": "Animazione, Avventura, Famiglia, Fantasy",
+   "durata": 93,
+   "trama": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -2415,6 +2655,18 @@
    "genere": "Dramma",
    "durata": 113,
    "trama": "“Caro Visconti, vidi Bellissima il 5 gennaio e subito ti telefonai per congratularmi con te e con i tuoi collaboratori. Continuai a telefonarti i giorni seguenti, invano."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "JUMANJI: OPEN WORLD",
+   "regia": "Jake Kasdan",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142543",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/142543/46e6bb10-fdb8-46f0-99c6-765e3e7005c7#theater-init",
+   "inizio": "2026-12-28T17:00+01:00",
+   "genere": "Avventura, Commedia, Fantasy",
+   "durata": 121,
+   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
   },
   {
    "cinema": "Odeon",
@@ -2561,6 +2813,18 @@
    "trama": "Novembre 1972. Al tribunale di Bobigny, un processo fuori dal comune scuote l’intera Francia. Marie-Claire Chevalier, 16 anni, è accusata di aver abortito illegalmente."
   },
   {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "LA BALLATA DEL RE DELLE API - ORIGINAL VERSION",
+   "regia": "Andrew Patterson",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/131125",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/131125/f76cf40c-377f-44d1-acab-f8bc97964ca9#theater-init",
+   "inizio": "2026-12-28T19:30+01:00",
+   "genere": "Thriller, Dramma, Crime",
+   "durata": 130,
+   "trama": "Nel cuore delle zone più remote dell'Oklahoma rurale, il carismatico e talentuoso musicista Amziah King guida una strampalata band di bluegrass e gestisce la principale azienda produttrice di miele della zona."
+  },
+  {
    "cinema": "Modernissimo",
    "titolo": "IL CAIMANO",
    "regia": "Nanni Moretti",
@@ -2655,6 +2919,18 @@
    "genere": "Commedia",
    "durata": 117,
    "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "CLUB KID - ORIGINAL VERSION",
+   "regia": "Jordan Firstman",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/134392",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/134392/361298f6-771e-41bd-bf3a-af71eed5b596#theater-init",
+   "inizio": "2026-12-28T22:05+01:00",
+   "genere": "Commedia, Dramma",
+   "durata": 126,
+   "trama": "Diretto da Jordan Firstman"
   },
   {
    "cinema": "Modernissimo",
