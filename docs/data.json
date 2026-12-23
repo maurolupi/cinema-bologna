@@ -1,21 +1,9 @@
 {
- "aggiornato": "2026-12-23T06:00+01:00",
+ "aggiornato": "2026-12-23T11:56+01:00",
  "da": "2026-12-23",
  "a": "2026-12-29",
  "errori": [],
  "spettacoli": [
-  {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "IL SUONO DI UNA CADUTA (SOUND OF FALLING)",
-   "regia": "Mascha Schilinski",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/55686",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/55686/b30cf23a-7ee2-4ada-a5ff-fca2fa1740f3#theater-init",
-   "inizio": "2026-12-23T10:00+01:00",
-   "genere": "Dramma",
-   "durata": 149,
-   "trama": "La storia di quattro generazioni di donne di una fattoria nell'Altmark: Alma è una bambina silenziosa che cresce negli anni della grande guerra, testimone inconsapevole di un segreto legato all'amputazione di una gamba di un…"
-  },
   {
    "cinema": "Pop Up Medica 4K",
    "titolo": "L'ESTATE DI CLEO (AMA GLORIA)",
@@ -965,18 +953,6 @@
    "trama": "Stagionata star del muto, Norma Desmond si nutre di gloriosi ricordi e vive isolata nella sua villa."
   },
   {
-   "cinema": "Pop Up Jolly 4K",
-   "titolo": "DUNE – PARTE TRE",
-   "regia": "Denis Villeneuve",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/138945",
-   "biglietti": "https://jolly.popupcinema.18tickets.it/film/138945/932bfcea-6a62-40b1-800a-bd6669632627#theater-init",
-   "inizio": "2026-12-25T18:00+01:00",
-   "genere": "Avventura, Fantascienza",
-   "durata": 140,
-   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
-  },
-  {
    "cinema": "Pop Up Medica 4K",
    "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
    "regia": "Joe Russo, Anthony Russo",
@@ -987,6 +963,18 @@
    "genere": "Avventura, Fantascienza, Azione",
    "durata": 165,
    "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
+   "regia": "Denis Villeneuve",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/138946",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/138946/f5f7386b-7dde-44d5-b6b7-54d529fec7cc#theater-init",
+   "inizio": "2026-12-25T18:01+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
   },
   {
    "cinema": "Odeon",
@@ -1266,12 +1254,12 @@
   },
   {
    "cinema": "Pop Up Jolly 4K",
-   "titolo": "DUNE – PARTE TRE",
+   "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
    "regia": "Denis Villeneuve",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/138945",
-   "biglietti": "https://jolly.popupcinema.18tickets.it/film/138945/41a349fc-f823-4a83-88cf-779c044156b2#theater-init",
-   "inizio": "2026-12-26T15:00+01:00",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/138946",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/138946/6215e4b2-b322-46f3-ba4f-cbd95723c6d7#theater-init",
+   "inizio": "2026-12-26T15:01+01:00",
    "genere": "Avventura, Fantascienza",
    "durata": 140,
    "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
@@ -1650,11 +1638,11 @@
   },
   {
    "cinema": "Pop Up Medica 4K",
-   "titolo": "AVENGERS: DOOMSDAY",
+   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
    "regia": "Joe Russo, Anthony Russo",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/117165",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/117165/fbe881c3-674c-4090-accb-822162cb60e7#theater-init",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/117198",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/7d6b2b1f-c14d-43c0-a14c-5093dfd58776#theater-init",
    "inizio": "2026-12-27T10:00+01:00",
    "genere": "Avventura, Fantascienza, Azione",
    "durata": 165,
