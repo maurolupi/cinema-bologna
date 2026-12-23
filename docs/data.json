@@ -1,129 +1,9 @@
 {
- "aggiornato": "2026-12-23T11:56+01:00",
+ "aggiornato": "2026-12-23T16:57+01:00",
  "da": "2026-12-23",
  "a": "2026-12-29",
  "errori": [],
  "spettacoli": [
-  {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "L'ESTATE DI CLEO (AMA GLORIA)",
-   "regia": "Marie Amachoukeli",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/22912",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/22912/94da1a16-336e-43b9-9876-0970b0c79c1c#theater-init",
-   "inizio": "2026-12-23T12:50+01:00",
-   "genere": "Dramma",
-   "durata": 84,
-   "trama": "È un rapporto di affetto sincero e potente, quello tra Cléo, sei anni, e la sua tata Gloria, un legame del tutto simile a quello che lega madre e figlia."
-  },
-  {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "HEXE - IL REGNO DELLE STREGHE",
-   "regia": "F. Veerasunthorn, J. Hand",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/133665",
-   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/133665/bc84a2d9-40c1-40e5-abfb-207ea30f3514#theater-init",
-   "inizio": "2026-12-23T14:45+01:00",
-   "genere": "Animazione, Avventura, Famiglia, Fantasy",
-   "durata": 93,
-   "trama": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe."
-  },
-  {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
-   "regia": "Joe Russo, Anthony Russo",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/117198",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/bafce9a8-7e5c-4050-861b-7e8308216bca#theater-init",
-   "inizio": "2026-12-23T14:45+01:00",
-   "genere": "Avventura, Fantascienza, Azione",
-   "durata": 165,
-   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
-  },
-  {
-   "cinema": "Pop Up Jolly 4K",
-   "titolo": "DUNE – PARTE TRE",
-   "regia": "Denis Villeneuve",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/138945",
-   "biglietti": "https://jolly.popupcinema.18tickets.it/film/138945/eae34a8c-a4e6-4dd7-853b-cb3b0e830ade#theater-init",
-   "inizio": "2026-12-23T15:00+01:00",
-   "genere": "Avventura, Fantascienza",
-   "durata": 140,
-   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Un talento per il crimine",
-   "regia": "Anton Corbijn",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/880853#sala",
-   "inizio": "2026-12-23T15:10+01:00",
-   "genere": "Thriller",
-   "durata": 106,
-   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Dune - Parte III",
-   "regia": "Denis Villeneuve",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/880826#sala",
-   "inizio": "2026-12-23T15:15+01:00",
-   "genere": "Fantascienza",
-   "durata": 150,
-   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Succederà questa notte",
-   "regia": "Nanni Moretti",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/880803#sala",
-   "inizio": "2026-12-23T15:15+01:00",
-   "genere": "Commedia",
-   "durata": 103,
-   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
-  },
-  {
-   "cinema": "Europa",
-   "titolo": "È andata così",
-   "regia": "Gianni Zanasi",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/e-andata-cosi-2/",
-   "biglietti": "https://europa.ccb.18tickets.it/film/e-andata-cosi-_2026-4a14d884-9574-44b2-8bf4-f3f413dfb9dc/880745#sala",
-   "inizio": "2026-12-23T16:00+01:00",
-   "genere": "Commedia",
-   "durata": 120,
-   "trama": "Cecilia si trova costretta suo malgrado a convivere in un casolare sperduto in campagna con i tre uomini più importanti della sua vita."
-  },
-  {
-   "cinema": "Modernissimo",
-   "titolo": "VARDA BY AGNES (VARDA PAR AGNES)",
-   "regia": "Agnès Varda",
-   "vos": false,
-   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/112610",
-   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/112610/376a4fd8-2121-4b29-8bfc-ae4f7b6c95a5#theater-init",
-   "inizio": "2026-12-23T16:00+01:00",
-   "genere": "Documentario",
-   "durata": 115,
-   "trama": "“Nel 1994 ho pubblicato un libro intitolatoVarda par Agnès. Venticinque anni dopo, lo stesso titolo viene dato al mio film [...]. Il progetto è lo stesso: fornire le chiavi della mia opera."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "I Swear – È più forte di me",
-   "regia": "Kirk Jones",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/i-swear-e-piu-forte-di-me/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/i-swear-e-piu-forte-di-me-v-o-_2026-51461277-b74e-4b25-b0db-4254700e4281/880875#sala",
-   "inizio": "2026-12-23T16:00+01:00",
-   "genere": "Biografico",
-   "durata": 121,
-   "trama": "Tratto dalla vita straordinaria del noto attivista per la sindrome di Tourette John Davidson, il suo percorso da adolescente incompreso, nella Gran Bretagna degli anni Ottanta fino a diventare oggi, un importante portavoce per la…"
-  },
   {
    "cinema": "Pop Up Arlecchino",
    "titolo": "CLUB KID - ORIGINAL VERSION",
@@ -870,18 +750,6 @@
   },
   {
    "cinema": "Pop Up Arlecchino",
-   "titolo": "HEXE - IL REGNO DELLE STREGHE",
-   "regia": "F. Veerasunthorn, J. Hand",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/133665",
-   "biglietti": "https://bristol.popupcinema.18tickets.it/film/133665/fdb1e9f7-99be-40ed-b8e4-b4bed7c5bd5e#theater-init",
-   "inizio": "2026-12-25T17:00+01:00",
-   "genere": "Animazione, Avventura, Famiglia, Fantasy",
-   "durata": 93,
-   "trama": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe."
-  },
-  {
-   "cinema": "Pop Up Arlecchino",
    "titolo": "JUMANJI: OPEN WORLD",
    "regia": "Jake Kasdan",
    "vos": false,
@@ -1227,18 +1095,6 @@
    "genere": "Avventura, Commedia, Fantasy",
    "durata": 121,
    "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
-  },
-  {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "HEXE - IL REGNO DELLE STREGHE",
-   "regia": "F. Veerasunthorn, J. Hand",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/133665",
-   "biglietti": "https://bristol.popupcinema.18tickets.it/film/133665/0b73abaa-a455-44a2-baeb-155d3146ac3b#theater-init",
-   "inizio": "2026-12-26T14:45+01:00",
-   "genere": "Animazione, Avventura, Famiglia, Fantasy",
-   "durata": 93,
-   "trama": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -1685,18 +1541,6 @@
    "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
   },
   {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "HEXE - IL REGNO DELLE STREGHE",
-   "regia": "F. Veerasunthorn, J. Hand",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/133665",
-   "biglietti": "https://bristol.popupcinema.18tickets.it/film/133665/05771c31-f680-4095-87fc-c68ad9af1731#theater-init",
-   "inizio": "2026-12-27T14:45+01:00",
-   "genere": "Animazione, Avventura, Famiglia, Fantasy",
-   "durata": 93,
-   "trama": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe."
-  },
-  {
    "cinema": "Pop Up Medica 4K",
    "titolo": "AVENGERS: DOOMSDAY",
    "regia": "Joe Russo, Anthony Russo",
@@ -2127,18 +1971,6 @@
    "genere": "Avventura, Commedia, Fantasy",
    "durata": 121,
    "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
-  },
-  {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "HEXE - IL REGNO DELLE STREGHE",
-   "regia": "F. Veerasunthorn, J. Hand",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/133665",
-   "biglietti": "https://bristol.popupcinema.18tickets.it/film/133665/ef1eb6e3-3405-4f74-b90a-c0016d54756f#theater-init",
-   "inizio": "2026-12-28T14:45+01:00",
-   "genere": "Animazione, Avventura, Famiglia, Fantasy",
-   "durata": 93,
-   "trama": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -2583,18 +2415,6 @@
    "genere": "Avventura, Commedia, Fantasy",
    "durata": 121,
    "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
-  },
-  {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "HEXE - IL REGNO DELLE STREGHE",
-   "regia": "F. Veerasunthorn, J. Hand",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/133665",
-   "biglietti": "https://bristol.popupcinema.18tickets.it/film/133665/f1c952eb-5a4c-475e-8c3e-ca3732211dbc#theater-init",
-   "inizio": "2026-12-29T14:45+01:00",
-   "genere": "Animazione, Avventura, Famiglia, Fantasy",
-   "durata": 93,
-   "trama": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe."
   },
   {
    "cinema": "Pop Up Medica 4K",
