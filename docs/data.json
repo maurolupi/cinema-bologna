@@ -1,21 +1,9 @@
 {
- "aggiornato": "2026-12-24T06:01+01:00",
+ "aggiornato": "2026-12-24T11:59+01:00",
  "da": "2026-12-24",
  "a": "2026-12-30",
  "errori": [],
  "spettacoli": [
-  {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "QUASI NEMICI - L'IMPORTANTE E' AVERE RAGIONE (LE BRIO)",
-   "regia": "Yvan Attal",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/6591",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/6591/d4725b62-c0fd-47b5-9cb4-3db4d945acc9#theater-init",
-   "inizio": "2026-12-24T10:00+01:00",
-   "genere": "Commedia, Dramma",
-   "durata": 95,
-   "trama": "Neïla Salah (Camélia Jordana, Premio César 2018 per la miglior nuova promessa femminile) è cresciuta a Créteil, nella multietnica banlieu parigina, e sogna di diventare avvocato."
-  },
   {
    "cinema": "Pop Up Medica 4K",
    "titolo": "IL MIO AMICO ROBOT (ROBOT DREAMS)",
