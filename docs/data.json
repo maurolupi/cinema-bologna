@@ -1,45 +1,9 @@
 {
- "aggiornato": "2026-12-26T05:55+01:00",
+ "aggiornato": "2026-12-26T11:43+01:00",
  "da": "2026-12-26",
  "a": "2027-01-01",
  "errori": [],
  "spettacoli": [
-  {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "LINDA E IL POLLO (CHICKEN FOR LINDA!)",
-   "regia": "Chiara Malta, Sébastien Laudenbach",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/24918",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/24918/357ff93d-43b9-4a64-a62d-449933467023#theater-init",
-   "inizio": "2026-12-26T10:00+01:00",
-   "genere": "Animazione, Commedia, Famiglia",
-   "durata": 73,
-   "trama": "Paulette si rende conto di aver punito ingiustamente sua figlia Linda. Per rimediare, promette di cucinarle un pollo con i peperoni, anche se non sa cucinare affatto."
-  },
-  {
-   "cinema": "Modernissimo",
-   "titolo": "A QUALCUNO PIACE CALDO (SOME LIKE IT HOT) (RIED.)",
-   "regia": "Billy Wilder",
-   "vos": false,
-   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/6533",
-   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/6533/a4555e1f-4017-4c9d-ae50-7fd0c04fc5b9#theater-init",
-   "inizio": "2026-12-26T10:30+01:00",
-   "genere": "Commedia, Romance, Musica",
-   "durata": 121,
-   "trama": "Nella più celebrata commedia americana, Jack Lemmon e Tony Curtis, jazzisti senza fortuna in fuga dai gangster, s’infilano in abiti da donna e saltano sul treno per Miami, facendosi passare per Dame del Ritmo."
-  },
-  {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "YOU CAN SEE EVERYTHING - ORIGINAL VERSION",
-   "regia": "Nathan Fielder, Lance Oppenheim",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/124326",
-   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/124326/39dd74cb-d382-481f-ac10-3cff0110fce7#theater-init",
-   "inizio": "2026-12-26T10:30+01:00",
-   "genere": "",
-   "durata": 174,
-   "trama": "Trentaquattro giorni prima di entrare in carcere per scontare una condanna per frode, Elizabeth Holmes, fondatrice della startup Theranos, invita una troupe a documentare ogni suo movimento."
-  },
   {
    "cinema": "Pop Up Medica 4K",
    "titolo": "ARCO - UN'AMICIZIA PER SALVARE IL FUTURO",
