@@ -1,45 +1,9 @@
 {
- "aggiornato": "2026-12-27T05:58+01:00",
+ "aggiornato": "2026-12-27T11:45+01:00",
  "da": "2026-12-27",
  "a": "2027-01-02",
  "errori": [],
  "spettacoli": [
-  {
-   "cinema": "Pop Up Jolly 4K",
-   "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
-   "regia": "Denis Villeneuve",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/138946",
-   "biglietti": "https://jolly.popupcinema.18tickets.it/film/138946/ff3b1abf-8304-4c68-a642-0041a836934c#theater-init",
-   "inizio": "2026-12-27T10:00+01:00",
-   "genere": "Avventura, Fantascienza",
-   "durata": 140,
-   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
-  },
-  {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
-   "regia": "Joe Russo, Anthony Russo",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/117198",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/7d6b2b1f-c14d-43c0-a14c-5093dfd58776#theater-init",
-   "inizio": "2026-12-27T10:00+01:00",
-   "genere": "Avventura, Fantascienza, Azione",
-   "durata": 165,
-   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
-  },
-  {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "ORIGINAL VERSION: THE INVITE - IL PIACERE E' TUTTO NOSTRO",
-   "regia": "Olivia Wilde",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/104592",
-   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/104592/debfb930-0f4e-4491-8e69-2872970ebba1#theater-init",
-   "inizio": "2026-12-27T10:30+01:00",
-   "genere": "Commedia, Dramma, Romance",
-   "durata": 107,
-   "trama": "Il matrimonio di Joe e Angela è ormai logorato dalla routine, ma quando invitano a cena i loro enigmatici vicini di casa, una coppia affascinante e spregiudicata, la serata – e la loro relazione – prenderà una piega inaspettata."
-  },
   {
    "cinema": "Pop Up Arlecchino",
    "titolo": "JUMANJI: OPEN WORLD",
