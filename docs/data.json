@@ -1,33 +1,9 @@
 {
- "aggiornato": "2026-12-28T06:20+01:00",
+ "aggiornato": "2026-12-28T12:02+01:00",
  "da": "2026-12-28",
  "a": "2027-01-03",
  "errori": [],
  "spettacoli": [
-  {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "PRIMETIME - ORIGINAL VERSION",
-   "regia": "Lance Oppenheim",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/117199",
-   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/117199/5cc05b78-81f0-4b98-aad1-2844c8f4a30e#theater-init",
-   "inizio": "2026-12-28T10:00+01:00",
-   "genere": "Thriller, Dramma",
-   "durata": 110,
-   "trama": "Nel 2006 il giornalista Chris Hansen si prepara a fare la storia della televisione con To Catch a Predator, il controverso format che, attraverso operazioni sotto copertura e telecamere nascoste, smaschera in diretta tv predatori sessuali colti sul fatto."
-  },
-  {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "ARCO - UN'AMICIZIA PER SALVARE IL FUTURO",
-   "regia": "Ugo Bienvenu",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/61329",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/61329/9ffaf9af-62e2-4446-9397-cd5d5057193d#theater-init",
-   "inizio": "2026-12-28T10:00+01:00",
-   "genere": "Animazione, Avventura, Fantascienza, Famiglia, Fantasy, Dramma",
-   "durata": 90,
-   "trama": "E se gli arcobaleni fossero in realtà... dei viaggiatori spaziotemporali? Arco ha dieci anni e viene da un lontanissimo futuro."
-  },
   {
    "cinema": "Pop Up Medica 4K",
    "titolo": "LINDA E IL POLLO (CHICKEN FOR LINDA!)",
