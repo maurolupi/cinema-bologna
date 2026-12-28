@@ -1,129 +1,9 @@
 {
- "aggiornato": "2026-12-28T12:02+01:00",
+ "aggiornato": "2026-12-28T16:57+01:00",
  "da": "2026-12-28",
  "a": "2027-01-03",
  "errori": [],
  "spettacoli": [
-  {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "LINDA E IL POLLO (CHICKEN FOR LINDA!)",
-   "regia": "Chiara Malta, Sébastien Laudenbach",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/24918",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/24918/c1350f69-1067-422a-a6ea-575419faee9e#theater-init",
-   "inizio": "2026-12-28T11:50+01:00",
-   "genere": "Animazione, Commedia, Famiglia",
-   "durata": 73,
-   "trama": "Paulette si rende conto di aver punito ingiustamente sua figlia Linda. Per rimediare, promette di cucinarle un pollo con i peperoni, anche se non sa cucinare affatto."
-  },
-  {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "JUMANJI: OPEN WORLD - ORIGINAL VERSION",
-   "regia": "Jake Kasdan",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/142575",
-   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/142575/f9ac6fde-6472-4bd1-bb7f-a86de339770c#theater-init",
-   "inizio": "2026-12-28T14:30+01:00",
-   "genere": "Avventura, Commedia, Fantasy",
-   "durata": 121,
-   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
-  },
-  {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
-   "regia": "Joe Russo, Anthony Russo",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/117198",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/1fdd1ef2-8be8-4ca7-a70e-8218ed119ebf#theater-init",
-   "inizio": "2026-12-28T14:45+01:00",
-   "genere": "Avventura, Fantascienza, Azione",
-   "durata": 165,
-   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
-  },
-  {
-   "cinema": "Pop Up Jolly 4K",
-   "titolo": "DUNE – PARTE TRE",
-   "regia": "Denis Villeneuve",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/138945",
-   "biglietti": "https://jolly.popupcinema.18tickets.it/film/138945/49615daf-a47f-4431-8cb0-5e85d74058b9#theater-init",
-   "inizio": "2026-12-28T15:00+01:00",
-   "genere": "Avventura, Fantascienza",
-   "durata": 140,
-   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Il caso Marie-Claire",
-   "regia": "Lauriane Escaffre, Yvonnick Muller",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/885390#sala",
-   "inizio": "2026-12-28T15:10+01:00",
-   "genere": "Drammatico",
-   "durata": 102,
-   "trama": "Novembre 1972. Al tribunale di Bobigny, un processo fuori dal comune scuote l’intera Francia. Marie-Claire Chevalier, 16 anni, è accusata di aver abortito illegalmente."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Un talento per il crimine",
-   "regia": "Anton Corbijn",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/885365#sala",
-   "inizio": "2026-12-28T15:10+01:00",
-   "genere": "Thriller",
-   "durata": 106,
-   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Dune - Parte III",
-   "regia": "Denis Villeneuve",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/885297#sala",
-   "inizio": "2026-12-28T15:15+01:00",
-   "genere": "Fantascienza",
-   "durata": 150,
-   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Succederà questa notte",
-   "regia": "Nanni Moretti",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885270#sala",
-   "inizio": "2026-12-28T15:15+01:00",
-   "genere": "Commedia",
-   "durata": 103,
-   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
-  },
-  {
-   "cinema": "Europa",
-   "titolo": "Salute!",
-   "regia": "Riccardo Milani",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
-   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/885480#sala",
-   "inizio": "2026-12-28T15:30+01:00",
-   "genere": "Commedia",
-   "durata": 97,
-   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
-  },
-  {
-   "cinema": "Modernissimo",
-   "titolo": "BELLISSIMA",
-   "regia": "Luchino Visconti",
-   "vos": false,
-   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/16502",
-   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/16502/109ce04a-7244-4c24-8c8f-9aed071c61ca#theater-init",
-   "inizio": "2026-12-28T15:30+01:00",
-   "genere": "Dramma",
-   "durata": 113,
-   "trama": "“Caro Visconti, vidi Bellissima il 5 gennaio e subito ti telefonai per congratularmi con te e con i tuoi collaboratori. Continuai a telefonarti i giorni seguenti, invano."
-  },
   {
    "cinema": "Pop Up Arlecchino",
    "titolo": "JUMANJI: OPEN WORLD",
@@ -918,18 +798,6 @@
   },
   {
    "cinema": "Odeon",
-   "titolo": "Il caso Marie-Claire",
-   "regia": "Lauriane Escaffre, Yvonnick Muller",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/885394#sala",
-   "inizio": "2026-12-30T15:10+01:00",
-   "genere": "Drammatico",
-   "durata": 102,
-   "trama": "Novembre 1972. Al tribunale di Bobigny, un processo fuori dal comune scuote l’intera Francia. Marie-Claire Chevalier, 16 anni, è accusata di aver abortito illegalmente."
-  },
-  {
-   "cinema": "Odeon",
    "titolo": "Un talento per il crimine",
    "regia": "Anton Corbijn",
    "vos": false,
@@ -953,18 +821,6 @@
    "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
   },
   {
-   "cinema": "Odeon",
-   "titolo": "Succederà questa notte",
-   "regia": "Nanni Moretti",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885278#sala",
-   "inizio": "2026-12-30T15:15+01:00",
-   "genere": "Commedia",
-   "durata": 103,
-   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
-  },
-  {
    "cinema": "Europa",
    "titolo": "Salute!",
    "regia": "Riccardo Milani",
@@ -977,6 +833,18 @@
    "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
   },
   {
+   "cinema": "Odeon",
+   "titolo": "Wild Horse Nine",
+   "regia": "Martin Mc Donagh",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/wild-horse-nine/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/885401#sala",
+   "inizio": "2026-12-30T15:30+01:00",
+   "genere": "Commedia",
+   "durata": 117,
+   "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
+  },
+  {
    "cinema": "Modernissimo",
    "titolo": "LITTLE MISS SUNSHINE",
    "regia": "Valerie Faris, Jonathan Dayton",
@@ -987,6 +855,18 @@
    "genere": "",
    "durata": 98,
    "trama": "La famiglia Hoover parte per viaggio attraverso la California: il padre Richard, la madre Sheryl e suo fratello, il figlio Dwayne e il nonno affronteranno un viaggio tragicomico in uno scalcinato furgone Volkswagen per portare la…"
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885278#sala",
+   "inizio": "2026-12-30T16:15+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Pop Up Arlecchino",
@@ -1002,18 +882,6 @@
   },
   {
    "cinema": "Odeon",
-   "titolo": "Wild Horse Nine",
-   "regia": "Martin Mc Donagh",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/wild-horse-nine/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/885401#sala",
-   "inizio": "2026-12-30T17:10+01:00",
-   "genere": "Commedia",
-   "durata": 117,
-   "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
-  },
-  {
-   "cinema": "Odeon",
    "titolo": "Un talento per il crimine",
    "regia": "Anton Corbijn",
    "vos": false,
@@ -1023,18 +891,6 @@
    "genere": "Thriller",
    "durata": 106,
    "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Succederà questa notte",
-   "regia": "Nanni Moretti",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885279#sala",
-   "inizio": "2026-12-30T17:20+01:00",
-   "genere": "Commedia",
-   "durata": 103,
-   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Europa",
@@ -1098,6 +954,18 @@
   },
   {
    "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885280#sala",
+   "inizio": "2026-12-30T18:30+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
+  },
+  {
+   "cinema": "Odeon",
    "titolo": "Un talento per il crimine",
    "regia": "Anton Corbijn",
    "vos": false,
@@ -1107,18 +975,6 @@
    "genere": "Thriller",
    "durata": 106,
    "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Succederà questa notte",
-   "regia": "Nanni Moretti",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885280#sala",
-   "inizio": "2026-12-30T19:25+01:00",
-   "genere": "Commedia",
-   "durata": 103,
-   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Europa",
@@ -1131,18 +987,6 @@
    "genere": "Commedia",
    "durata": 97,
    "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Il caso Marie-Claire",
-   "regia": "Lauriane Escaffre, Yvonnick Muller",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/885395#sala",
-   "inizio": "2026-12-30T19:30+01:00",
-   "genere": "Drammatico",
-   "durata": 102,
-   "trama": "Novembre 1972. Al tribunale di Bobigny, un processo fuori dal comune scuote l’intera Francia. Marie-Claire Chevalier, 16 anni, è accusata di aver abortito illegalmente."
   },
   {
    "cinema": "Pop Up Arlecchino",
@@ -1167,6 +1011,18 @@
    "genere": "Commedia, Romance, Dramma",
    "durata": 112,
    "trama": "L'imprenditore Castella ha una vita non particolarmente brillante e la sua è la cultura televisiva che impera nella borghesia dei nostri giorni."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885281#sala",
+   "inizio": "2026-12-30T20:45+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -1230,18 +1086,6 @@
   },
   {
    "cinema": "Odeon",
-   "titolo": "Succederà questa notte",
-   "regia": "Nanni Moretti",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885281#sala",
-   "inizio": "2026-12-30T21:30+01:00",
-   "genere": "Commedia",
-   "durata": 103,
-   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
-  },
-  {
-   "cinema": "Odeon",
    "titolo": "Wild Horse Nine",
    "regia": "Martin Mc Donagh",
    "vos": true,
@@ -1301,6 +1145,30 @@
    "trama": "Samuele, detto Sami, è un giovane rider, che ogni giorno si muove per le strade di Milano con la sua bici. La notte di Capodanno, mentre la città esplode di luci, consegna un enorme ordine di sushi in una lussuosa villa."
   },
   {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "DUNE – PARTE TRE",
+   "regia": "Denis Villeneuve",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/138945",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/138945/c1d5df07-4813-40db-97cb-9b4d4ba05497#theater-init",
+   "inizio": "2026-12-31T15:00+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
+  },
+  {
+   "cinema": "Europa",
+   "titolo": "Salute!",
+   "regia": "Riccardo Milani",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
+   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/888937#sala",
+   "inizio": "2026-12-31T15:30+01:00",
+   "genere": "Commedia",
+   "durata": 97,
+   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
+  },
+  {
    "cinema": "Modernissimo",
    "titolo": "HEXE",
    "regia": "Jason Hand, ฝน วีระสุนทร",
@@ -1311,6 +1179,18 @@
    "genere": "Animazione, Avventura, Famiglia, Fantasy",
    "durata": 103,
    "trama": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe."
+  },
+  {
+   "cinema": "Europa",
+   "titolo": "Salute!",
+   "regia": "Riccardo Milani",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
+   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/888938#sala",
+   "inizio": "2026-12-31T17:30+01:00",
+   "genere": "Commedia",
+   "durata": 97,
+   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
   },
   {
    "cinema": "Modernissimo",
@@ -1325,6 +1205,30 @@
    "trama": "Polifonico racconto morale, riflessione su ebraismo, colpa e memoria nel crepuscolo americano del Novecento."
   },
   {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
+   "regia": "Denis Villeneuve",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/138946",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/138946/e542fd83-7f5e-4c6e-852d-494ecd0d62fd#theater-init",
+   "inizio": "2026-12-31T18:00+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
+  },
+  {
+   "cinema": "Europa",
+   "titolo": "Salute!",
+   "regia": "Riccardo Milani",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
+   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/888939#sala",
+   "inizio": "2026-12-31T19:30+01:00",
+   "genere": "Commedia",
+   "durata": 97,
+   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
+  },
+  {
    "cinema": "Modernissimo",
    "titolo": "L'ESSERE AMATO (EL SER QUERIDO)",
    "regia": "Rodrigo Sorogoyen",
@@ -1335,18 +1239,6 @@
    "genere": "Dramma",
    "durata": 135,
    "trama": "L'acclamato regista Esteban Martínez è una vera e propria leggenda, noto tanto per i suoi capolavori quanto per il suo difficile passato segnato da violenza ed eccessi."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "La Bola Negra",
-   "regia": "Javier Ambrossi, Javier Calvo",
-   "vos": true,
-   "scheda": "https://www.circuitocinemabologna.it/film/la-bola-negra/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/la-bola-negra_2026/884641#sala",
-   "inizio": "2026-12-31T20:45+01:00",
-   "genere": "Drammatico",
-   "durata": 160,
-   "trama": "Tre uomini, tre epoche, tre vite diversamente legate al destino immaginario del seguito di un romanzo incompiuto di Federico García Lorca, fucilato nell'agosto del '36 al debutto della guerra di Spagna."
   },
   {
    "cinema": "Odeon",
@@ -1366,11 +1258,23 @@
    "regia": "Simon Stone",
    "vos": true,
    "scheda": "https://www.circuitocinemabologna.it/film/elsinore/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/elsinore_2026/884640#sala",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/elsinore_2026/888831#sala",
    "inizio": "2026-12-31T21:15+01:00",
    "genere": "Drammatico",
    "durata": 111,
    "trama": "Storia vera, intensa e profondamente toccante di Ian Charleson, uno dei più grandi attori della sua generazione."
+  },
+  {
+   "cinema": "Europa",
+   "titolo": "Salute!",
+   "regia": "Riccardo Milani",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
+   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/888940#sala",
+   "inizio": "2026-12-31T21:30+01:00",
+   "genere": "Commedia",
+   "durata": 97,
+   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -1409,6 +1313,42 @@
    "trama": "Evelyn Wang (Michelle Yeoh) gestisce una piccola lavanderia a gettoni, ha una figlia adolescente che non capisce più, un padre rintronato e un matrimonio alla frutta."
   },
   {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "THE DEBUT - LA GRANDE OCCASIONE - ORIGINAL VERSION",
+   "regia": "Jesse Eisenberg",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/144259",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/144259/8a67bdcd-84cd-4854-963d-61ec6510e85f#theater-init",
+   "inizio": "2027-01-01T10:30+01:00",
+   "genere": "Commedia, Musica, Dramma",
+   "durata": 106,
+   "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "THE DEBUT - LA GRANDE OCCASIONE - ORIGINAL VERSION",
+   "regia": "Jesse Eisenberg",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/144259",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/144259/d277cce8-6b1f-4cf7-a339-4227af4257ae#theater-init",
+   "inizio": "2027-01-01T14:45+01:00",
+   "genere": "Commedia, Musica, Dramma",
+   "durata": 106,
+   "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
+  },
+  {
+   "cinema": "Europa",
+   "titolo": "Salute!",
+   "regia": "Riccardo Milani",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
+   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/888941#sala",
+   "inizio": "2027-01-01T15:30+01:00",
+   "genere": "Commedia",
+   "durata": 97,
+   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
+  },
+  {
    "cinema": "Modernissimo",
    "titolo": "CANTANDO SOTTO LA PIOGGIA (SINGIN' IN THE RAIN) (RIED.)",
    "regia": "Stanley Donen, Gene Kelly",
@@ -1419,6 +1359,42 @@
    "genere": "Commedia, Romance, Musica",
    "durata": 103,
    "trama": "La satira esuberante di una Hollywood travolta dal sonoro, la torrenziale celebrazione dello slancio amoroso, l’energia comica che incrocia e si risolve nella perfetta stilizzazione coreografica."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/888871#sala",
+   "inizio": "2027-01-01T16:15+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "THE DEBUT - LA GRANDE OCCASIONE",
+   "regia": "Jesse Eisenberg",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142542",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/142542/dd816b08-67bb-4522-bb29-904152fb4d09#theater-init",
+   "inizio": "2027-01-01T17:00+01:00",
+   "genere": "Commedia, Musica, Dramma",
+   "durata": 105,
+   "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
+  },
+  {
+   "cinema": "Europa",
+   "titolo": "Salute!",
+   "regia": "Riccardo Milani",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
+   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/888942#sala",
+   "inizio": "2027-01-01T17:30+01:00",
+   "genere": "Commedia",
+   "durata": 97,
+   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
   },
   {
    "cinema": "Modernissimo",
@@ -1433,6 +1409,42 @@
    "trama": "Vent’anni dopo aver raccontato la storia di una fuga dalla provincia nei Vitelloni, Fellini ritorna in quel piccolo mondo, ricostruendo gli ambienti della sua adolescenza a Cinecittà e a Ostia."
   },
   {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/888872#sala",
+   "inizio": "2027-01-01T18:30+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "THE DEBUT - LA GRANDE OCCASIONE - ORIGINAL VERSION",
+   "regia": "Jesse Eisenberg",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/144259",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/144259/61565354-feb0-46f6-8128-58d58fd6f2ec#theater-init",
+   "inizio": "2027-01-01T19:15+01:00",
+   "genere": "Commedia, Musica, Dramma",
+   "durata": 106,
+   "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
+  },
+  {
+   "cinema": "Europa",
+   "titolo": "Salute!",
+   "regia": "Riccardo Milani",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
+   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/888943#sala",
+   "inizio": "2027-01-01T19:30+01:00",
+   "genere": "Commedia",
+   "durata": 97,
+   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
+  },
+  {
    "cinema": "Modernissimo",
    "titolo": "FARGO",
    "regia": "Joel Coen",
@@ -1443,6 +1455,42 @@
    "genere": "Thriller, Dramma, Crime",
    "durata": 97,
    "trama": "Un venditore d’auto prossimo alla bancarotta decide di mettere in scena il rapimento della moglie per chiedere poi il riscatto al danaroso suocero. Sembra un lavoro sporco, ma semplice."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/888873#sala",
+   "inizio": "2027-01-01T20:45+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
+  },
+  {
+   "cinema": "Europa",
+   "titolo": "Salute!",
+   "regia": "Riccardo Milani",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
+   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/888944#sala",
+   "inizio": "2027-01-01T21:30+01:00",
+   "genere": "Commedia",
+   "durata": 97,
+   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "THE DEBUT - LA GRANDE OCCASIONE",
+   "regia": "Jesse Eisenberg",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142542",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/142542/e74eda0e-1352-4d13-96d4-009d6ca589d9#theater-init",
+   "inizio": "2027-01-01T21:30+01:00",
+   "genere": "Commedia, Musica, Dramma",
+   "durata": 105,
+   "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
   },
   {
    "cinema": "Modernissimo",
@@ -1469,6 +1517,42 @@
    "trama": "“Il film è il risultato di tutto ciò che nella mia vita e nel cinema rappresenta Diane Keaton”."
   },
   {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "THE DEBUT - LA GRANDE OCCASIONE",
+   "regia": "Jesse Eisenberg",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142542",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/142542/d663027b-b278-4435-b8ed-9118d394e433#theater-init",
+   "inizio": "2027-01-02T10:30+01:00",
+   "genere": "Commedia, Musica, Dramma",
+   "durata": 105,
+   "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "THE DEBUT - LA GRANDE OCCASIONE",
+   "regia": "Jesse Eisenberg",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142542",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/142542/29726a3f-78b0-4f31-a0eb-98e34063a150#theater-init",
+   "inizio": "2027-01-02T14:45+01:00",
+   "genere": "Commedia, Musica, Dramma",
+   "durata": 105,
+   "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
+  },
+  {
+   "cinema": "Europa",
+   "titolo": "Salute!",
+   "regia": "Riccardo Milani",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
+   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/888945#sala",
+   "inizio": "2027-01-02T15:30+01:00",
+   "genere": "Commedia",
+   "durata": 97,
+   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
+  },
+  {
    "cinema": "Modernissimo",
    "titolo": "CHARLOT SOLDATO / VITA DA CANI",
    "regia": "Charlie Chaplin",
@@ -1479,6 +1563,42 @@
    "genere": "",
    "durata": 69,
    "trama": "CHARLOT SOLDATO (Shoulder Arms, USA/1918) di Charlie Chaplin (44') VITA DA CANI (A Dog’s Life, USA/1918) di Charlie Chaplin (36’) Prima comica a due rulli girata da Chaplin per la Mutual, Vita da cani “era una storia a fondo…"
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/888874#sala",
+   "inizio": "2027-01-02T16:15+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "THE DEBUT - LA GRANDE OCCASIONE - ORIGINAL VERSION",
+   "regia": "Jesse Eisenberg",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/144259",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/144259/617c0701-df7e-45cf-8ba2-4e0b49bd1b7b#theater-init",
+   "inizio": "2027-01-02T17:00+01:00",
+   "genere": "Commedia, Musica, Dramma",
+   "durata": 106,
+   "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
+  },
+  {
+   "cinema": "Europa",
+   "titolo": "Salute!",
+   "regia": "Riccardo Milani",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
+   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/888946#sala",
+   "inizio": "2027-01-02T17:30+01:00",
+   "genere": "Commedia",
+   "durata": 97,
+   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
   },
   {
    "cinema": "Modernissimo",
@@ -1493,6 +1613,42 @@
    "trama": "“E' un po’ difficile per me stabilire il limite di 81⁄2 cioè dove comincia e finisce il fatto personale [...]."
   },
   {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/888875#sala",
+   "inizio": "2027-01-02T18:30+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "THE DEBUT - LA GRANDE OCCASIONE",
+   "regia": "Jesse Eisenberg",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142542",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/142542/0b061a11-ad46-4a86-874b-c9d74c5aeaa7#theater-init",
+   "inizio": "2027-01-02T19:15+01:00",
+   "genere": "Commedia, Musica, Dramma",
+   "durata": 105,
+   "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
+  },
+  {
+   "cinema": "Europa",
+   "titolo": "Salute!",
+   "regia": "Riccardo Milani",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
+   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/888947#sala",
+   "inizio": "2027-01-02T19:30+01:00",
+   "genere": "Commedia",
+   "durata": 97,
+   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
+  },
+  {
    "cinema": "Modernissimo",
    "titolo": "LA POINTE COURTE",
    "regia": "Agnès Varda",
@@ -1503,6 +1659,30 @@
    "genere": "Romance, Dramma",
    "durata": 80,
    "trama": "La Pointe courte è un film miracoloso. Per il fatto che esiste e per il suo stile."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/888876#sala",
+   "inizio": "2027-01-02T20:45+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
+  },
+  {
+   "cinema": "Europa",
+   "titolo": "Salute!",
+   "regia": "Riccardo Milani",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
+   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/888948#sala",
+   "inizio": "2027-01-02T21:30+01:00",
+   "genere": "Commedia",
+   "durata": 97,
+   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
   },
   {
    "cinema": "Modernissimo",
@@ -1517,6 +1697,18 @@
    "trama": "Je so’ pazzo è un ritratto intenso di Pino Daniele, un’anima ribelle nata nei vicoli di Napoli, che ha rivoluzionato la musica italiana fondendo blues, jazz e tradizione partenopea."
   },
   {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "THE DEBUT - LA GRANDE OCCASIONE - ORIGINAL VERSION",
+   "regia": "Jesse Eisenberg",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/144259",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/144259/dbfc8795-0725-4f0e-a465-7c7b5ea5530c#theater-init",
+   "inizio": "2027-01-02T21:30+01:00",
+   "genere": "Commedia, Musica, Dramma",
+   "durata": 106,
+   "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
+  },
+  {
    "cinema": "Modernissimo",
    "titolo": "LA DOLCE VITA (RIED.)",
    "regia": "Federico Fellini",
@@ -1527,6 +1719,42 @@
    "genere": "Commedia, Dramma",
    "durata": 180,
    "trama": "Restaurato da Cineteca di Bologna in associazione con The Film Foundation, CSC – Cineteca Nazionale, Pathé, Fondation Jérôme Seydoux-Pathé, Mediaset e Medusa Film, Paramount Pictures e Cinecittà Luce."
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "THE DEBUT - LA GRANDE OCCASIONE - ORIGINAL VERSION",
+   "regia": "Jesse Eisenberg",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/144259",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/144259/0033d692-6a13-44c6-a669-e3fdf0a9f7a2#theater-init",
+   "inizio": "2027-01-03T10:30+01:00",
+   "genere": "Commedia, Musica, Dramma",
+   "durata": 106,
+   "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "THE DEBUT - LA GRANDE OCCASIONE - ORIGINAL VERSION",
+   "regia": "Jesse Eisenberg",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/144259",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/144259/0ffaf484-ff65-455c-b6e6-e70f9a3ffdfa#theater-init",
+   "inizio": "2027-01-03T14:45+01:00",
+   "genere": "Commedia, Musica, Dramma",
+   "durata": 106,
+   "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
+  },
+  {
+   "cinema": "Europa",
+   "titolo": "Salute!",
+   "regia": "Riccardo Milani",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
+   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/888949#sala",
+   "inizio": "2027-01-03T15:30+01:00",
+   "genere": "Commedia",
+   "durata": 97,
+   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
   },
   {
    "cinema": "Modernissimo",
@@ -1541,6 +1769,30 @@
    "trama": "SUPERVERME (Superworm, GB/2021) di Jac Hamman e Sarah Scrimgeour (25’) PESCIOLINO (Tiddler, GB/2024) di Alex Bain e Andy Martin (23’) Superverme è forte e coraggioso, ma quando viene rapito dal malvagio Mago servirà un piano accorto per farlo uscire dai guai."
   },
   {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/888877#sala",
+   "inizio": "2027-01-03T16:15+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "THE DEBUT - LA GRANDE OCCASIONE",
+   "regia": "Jesse Eisenberg",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142542",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/142542/4606f192-902e-4b96-a5ef-5a0facb84dab#theater-init",
+   "inizio": "2027-01-03T17:00+01:00",
+   "genere": "Commedia, Musica, Dramma",
+   "durata": 105,
+   "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
+  },
+  {
    "cinema": "Modernissimo",
    "titolo": "IPCRESS",
    "regia": "Sidney J. Furie",
@@ -1551,6 +1803,54 @@
    "genere": "Thriller",
    "durata": 109,
    "trama": "A Londra, Harry Palmer, un agente del controspionaggio britannico, il Secret Intelligence Service, riceve l’incarico dal suo superiore, il colonnello Ross, di indagare sulla scomparsa di due scienziati."
+  },
+  {
+   "cinema": "Europa",
+   "titolo": "Salute!",
+   "regia": "Riccardo Milani",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
+   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/888950#sala",
+   "inizio": "2027-01-03T17:30+01:00",
+   "genere": "Commedia",
+   "durata": 97,
+   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/888878#sala",
+   "inizio": "2027-01-03T18:30+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "THE DEBUT - LA GRANDE OCCASIONE",
+   "regia": "Jesse Eisenberg",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142542",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/142542/b008c600-4b80-4eae-b37a-fe18d39e9322#theater-init",
+   "inizio": "2027-01-03T19:15+01:00",
+   "genere": "Commedia, Musica, Dramma",
+   "durata": 105,
+   "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
+  },
+  {
+   "cinema": "Europa",
+   "titolo": "Salute!",
+   "regia": "Riccardo Milani",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
+   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/888951#sala",
+   "inizio": "2027-01-03T19:30+01:00",
+   "genere": "Commedia",
+   "durata": 97,
+   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
   },
   {
    "cinema": "Modernissimo",
@@ -1565,6 +1865,18 @@
    "trama": "Due ore di tempo (quasi) reale per conoscere Cléo, graziosa e capricciosa chanteuse. L’angosciante attesa di un responso medico la apre a una vita più vera."
   },
   {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/888879#sala",
+   "inizio": "2027-01-03T20:45+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
+  },
+  {
    "cinema": "Modernissimo",
    "titolo": "ROCKY (RIED.)",
    "regia": "John G. Avildsen",
@@ -1575,6 +1887,30 @@
    "genere": "Dramma",
    "durata": 119,
    "trama": "“In cameretta, seduti davanti al televisore, guardavamo un sacco di film. Negli anni Ottanta hanno cominciato a emergere i nostri gusti."
+  },
+  {
+   "cinema": "Europa",
+   "titolo": "Salute!",
+   "regia": "Riccardo Milani",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
+   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/888952#sala",
+   "inizio": "2027-01-03T21:30+01:00",
+   "genere": "Commedia",
+   "durata": 97,
+   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "THE DEBUT - LA GRANDE OCCASIONE - ORIGINAL VERSION",
+   "regia": "Jesse Eisenberg",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/144259",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/144259/20968f42-ab1f-4ca6-9a17-574f3eb6fba5#theater-init",
+   "inizio": "2027-01-03T21:30+01:00",
+   "genere": "Commedia, Musica, Dramma",
+   "durata": 106,
+   "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
   }
  ]
 }
