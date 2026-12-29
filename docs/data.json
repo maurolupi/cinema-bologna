@@ -1,129 +1,9 @@
 {
- "aggiornato": "2026-12-29T11:59+01:00",
+ "aggiornato": "2026-12-29T16:57+01:00",
  "da": "2026-12-29",
  "a": "2027-01-04",
  "errori": [],
  "spettacoli": [
-  {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "LA QUERCIA E I SUOI ABITANTI (LA CHENE)",
-   "regia": "Michel Seydoux, Laurent Charbonnier",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/22106",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/22106/57ae90e5-d001-4815-8518-5ffebe381ac8#theater-init",
-   "inizio": "2026-12-29T11:30+01:00",
-   "genere": "Documentario",
-   "durata": 80,
-   "trama": "C’era una volta e c’è tuttora… una grande quercia, vecchia ben 210 anni, diventata pilastro e punto di riferimento per un intero microuniverso di piccoli abitanti."
-  },
-  {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "JUMANJI: OPEN WORLD",
-   "regia": "Jake Kasdan",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/142543",
-   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/142543/c80e7257-e42d-47d6-8327-7d63316eebdc#theater-init",
-   "inizio": "2026-12-29T14:30+01:00",
-   "genere": "Avventura, Commedia, Fantasy",
-   "durata": 121,
-   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
-  },
-  {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
-   "regia": "Joe Russo, Anthony Russo",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/117198",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/c2683560-fba4-42e8-bf87-5a663bfce320#theater-init",
-   "inizio": "2026-12-29T14:45+01:00",
-   "genere": "Avventura, Fantascienza, Azione",
-   "durata": 165,
-   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
-  },
-  {
-   "cinema": "Pop Up Jolly 4K",
-   "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
-   "regia": "Denis Villeneuve",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/138946",
-   "biglietti": "https://jolly.popupcinema.18tickets.it/film/138946/3c5a3e0e-8994-4791-8171-ba39e07cf059#theater-init",
-   "inizio": "2026-12-29T15:00+01:00",
-   "genere": "Avventura, Fantascienza",
-   "durata": 140,
-   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Il caso Marie-Claire",
-   "regia": "Lauriane Escaffre, Yvonnick Muller",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/885392#sala",
-   "inizio": "2026-12-29T15:10+01:00",
-   "genere": "Drammatico",
-   "durata": 102,
-   "trama": "Novembre 1972. Al tribunale di Bobigny, un processo fuori dal comune scuote l’intera Francia. Marie-Claire Chevalier, 16 anni, è accusata di aver abortito illegalmente."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Un talento per il crimine",
-   "regia": "Anton Corbijn",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/885368#sala",
-   "inizio": "2026-12-29T15:10+01:00",
-   "genere": "Thriller",
-   "durata": 106,
-   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Dune - Parte III",
-   "regia": "Denis Villeneuve",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/885300#sala",
-   "inizio": "2026-12-29T15:15+01:00",
-   "genere": "Fantascienza",
-   "durata": 150,
-   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Succederà questa notte",
-   "regia": "Nanni Moretti",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885274#sala",
-   "inizio": "2026-12-29T15:15+01:00",
-   "genere": "Commedia",
-   "durata": 103,
-   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
-  },
-  {
-   "cinema": "Europa",
-   "titolo": "Salute!",
-   "regia": "Riccardo Milani",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
-   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/885484#sala",
-   "inizio": "2026-12-29T15:30+01:00",
-   "genere": "Commedia",
-   "durata": 97,
-   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
-  },
-  {
-   "cinema": "Modernissimo",
-   "titolo": "I LUNGHI GIORNI DELLA VENDETTA",
-   "regia": "Florestano Vancini",
-   "vos": false,
-   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/112289",
-   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/112289/5aa5ab14-5c8c-446a-9c15-89e086ba10f1#theater-init",
-   "inizio": "2026-12-29T15:30+01:00",
-   "genere": "Western, Dramma",
-   "durata": 118,
-   "trama": "Dopo tre anni di lavori forzati in un campo di prigionia, l'ex sceriffo Ted Barnett evade. Ora cerca vendetta."
-  },
   {
    "cinema": "Pop Up Arlecchino",
    "titolo": "JUMANJI: OPEN WORLD",
@@ -798,27 +678,15 @@
   },
   {
    "cinema": "Pop Up Medica 4K",
-   "titolo": "LE OCCASIONI DELL'AMORE (HORS SAISON)",
-   "regia": "Stéphane Brizé",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/27028",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/27028/20fc95e9-5262-4e15-944b-ce8fe1df4023#theater-init",
-   "inizio": "2026-12-31T10:00+01:00",
-   "genere": "Dramma",
-   "durata": 115,
-   "trama": "Mathieu vive a Parigi, Alice in una piccola localita' di mare nella Francia occidentale. Lui e' un famoso attore in procinto di compiere cinquant’anni, lei un’insegnante di piano sulla quarantina."
-  },
-  {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "RIDER",
-   "regia": "Davide Pavanello, Roan Johnson",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/117331",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/117331/2428773b-29ed-4dec-9152-37abb906a380#theater-init",
-   "inizio": "2026-12-31T12:15+01:00",
-   "genere": "Dramma",
-   "durata": 86,
-   "trama": "Samuele, detto Sami, è un giovane rider, che ogni giorno si muove per le strade di Milano con la sua bici. La notte di Capodanno, mentre la città esplode di luci, consegna un enorme ordine di sushi in una lussuosa villa."
+   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
+   "regia": "Joe Russo, Anthony Russo",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/117198",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/ae661311-a7a6-4d98-8b16-ff965bda8ca9#theater-init",
+   "inizio": "2026-12-31T14:30+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -831,18 +699,6 @@
    "genere": "Avventura, Fantascienza",
    "durata": 140,
    "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
-  },
-  {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
-   "regia": "Joe Russo, Anthony Russo",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/117198",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/fd647471-20af-400f-81b3-6d72922506f6#theater-init",
-   "inizio": "2026-12-31T15:00+01:00",
-   "genere": "Avventura, Fantascienza, Azione",
-   "durata": 165,
-   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
   },
   {
    "cinema": "Europa",
@@ -941,6 +797,18 @@
    "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
   },
   {
+   "cinema": "Pop Up Medica 4K",
+   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
+   "regia": "Joe Russo, Anthony Russo",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/117198",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/523cb604-6add-4170-bc30-2a0fdceba7e4#theater-init",
+   "inizio": "2026-12-31T17:30+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
+  },
+  {
    "cinema": "Modernissimo",
    "titolo": "CRIMINI E MISFATTI (CRIMES AND MISDEMEANORS)",
    "regia": "Woody Allen",
@@ -975,18 +843,6 @@
    "genere": "Avventura, Fantascienza",
    "durata": 140,
    "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
-  },
-  {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
-   "regia": "Joe Russo, Anthony Russo",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/117198",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/b8e8c5a5-b83f-4d2f-a7be-fa5c5f92262d#theater-init",
-   "inizio": "2026-12-31T18:00+01:00",
-   "genere": "Avventura, Fantascienza, Azione",
-   "durata": 165,
-   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
   },
   {
    "cinema": "Odeon",
@@ -1061,6 +917,18 @@
    "trama": "L'acclamato regista Esteban Martínez è una vera e propria leggenda, noto tanto per i suoi capolavori quanto per il suo difficile passato segnato da violenza ed eccessi."
   },
   {
+   "cinema": "Pop Up Medica 4K",
+   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
+   "regia": "Joe Russo, Anthony Russo",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/117198",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/e9c0f1bd-2a6b-42ad-8fc0-b15148b97c63#theater-init",
+   "inizio": "2026-12-31T20:30+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
+  },
+  {
    "cinema": "Odeon",
    "titolo": "La Bola Negra",
    "regia": "Javier Ambrossi, Javier Calvo",
@@ -1109,18 +977,6 @@
    "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
   },
   {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
-   "regia": "Joe Russo, Anthony Russo",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/117198",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/0d963a2b-3f80-4b3b-bf3d-acfd9422add5#theater-init",
-   "inizio": "2026-12-31T21:15+01:00",
-   "genere": "Avventura, Fantascienza, Azione",
-   "durata": 165,
-   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
-  },
-  {
    "cinema": "Europa",
    "titolo": "Salute!",
    "regia": "Riccardo Milani",
@@ -1155,30 +1011,6 @@
    "genere": "Storia, Dramma",
    "durata": 128,
    "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
-  },
-  {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "JUMANJI: OPEN WORLD",
-   "regia": "Jake Kasdan",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/142543",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/142543/c0f634ab-6615-43ae-875c-848918efe314#theater-init",
-   "inizio": "2027-01-01T10:30+01:00",
-   "genere": "Avventura, Commedia, Fantasy",
-   "durata": 121,
-   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
-  },
-  {
-   "cinema": "Pop Up Jolly 4K",
-   "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
-   "regia": "Denis Villeneuve",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/138946",
-   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/138946/ab4f9b8d-532b-46d6-8c91-b1e5cf55ab9d#theater-init",
-   "inizio": "2027-01-01T10:30+01:00",
-   "genere": "Avventura, Fantascienza",
-   "durata": 140,
-   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -1575,30 +1407,6 @@
    "genere": "Commedia, Romance, Dramma",
    "durata": 94,
    "trama": "“Il film è il risultato di tutto ciò che nella mia vita e nel cinema rappresenta Diane Keaton”."
-  },
-  {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "ROCKY SONO IO - ORIGINAL VERSION",
-   "regia": "Peter Farrelly",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/144490",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/144490/762fcf65-0f53-45c3-a343-16b54bc0269a#theater-init",
-   "inizio": "2027-01-02T10:30+01:00",
-   "genere": "Storia, Dramma",
-   "durata": 128,
-   "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
-  },
-  {
-   "cinema": "Pop Up Jolly 4K",
-   "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
-   "regia": "Denis Villeneuve",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/138946",
-   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/138946/11b08a7f-1f9b-4cc6-b75a-2e852044aa5d#theater-init",
-   "inizio": "2027-01-02T10:30+01:00",
-   "genere": "Avventura, Fantascienza",
-   "durata": 140,
-   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -2007,18 +1815,6 @@
    "genere": "Avventura, Commedia, Fantasy",
    "durata": 121,
    "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
-  },
-  {
-   "cinema": "Pop Up Jolly 4K",
-   "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
-   "regia": "Denis Villeneuve",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/138946",
-   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/138946/52eb4a01-59e7-4449-b2cc-9d18dc399b1c#theater-init",
-   "inizio": "2027-01-03T10:30+01:00",
-   "genere": "Avventura, Fantascienza",
-   "durata": 140,
-   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -2514,15 +2310,15 @@
   },
   {
    "cinema": "Pop Up Arlecchino",
-   "titolo": "JUMANJI: OPEN WORLD",
-   "regia": "Jake Kasdan",
+   "titolo": "ROCKY SONO IO",
+   "regia": "Peter Farrelly",
    "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/142543",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/142543/0cca639e-24ae-423c-b292-1b366de14a59#theater-init",
+   "scheda": "https://popupcinema.18tickets.it/film/144489",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/144489/2b882a28-d773-46d2-865f-2d2211c3bf49#theater-init",
    "inizio": "2027-01-04T16:50+01:00",
-   "genere": "Avventura, Commedia, Fantasy",
-   "durata": 121,
-   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
+   "genere": "Storia, Dramma",
+   "durata": 128,
+   "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -2621,18 +2417,6 @@
    "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
   },
   {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "ROCKY SONO IO - ORIGINAL VERSION",
-   "regia": "Peter Farrelly",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/144490",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/144490/60ebc9da-5102-4fb1-80f9-6e1d7b66b7f3#theater-init",
-   "inizio": "2027-01-04T19:15+01:00",
-   "genere": "Storia, Dramma",
-   "durata": 128,
-   "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
-  },
-  {
    "cinema": "Pop Up Jolly 4K",
    "titolo": "THE DEBUT - LA GRANDE OCCASIONE",
    "regia": "Jesse Eisenberg",
@@ -2643,6 +2427,18 @@
    "genere": "Commedia, Musica, Dramma",
    "durata": 105,
    "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "JUMANJI: OPEN WORLD",
+   "regia": "Jake Kasdan",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142543",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/142543/86859ccd-d196-485b-bfc0-a746ffeb473e#theater-init",
+   "inizio": "2027-01-04T19:20+01:00",
+   "genere": "Avventura, Commedia, Fantasy",
+   "durata": 121,
+   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
   },
   {
    "cinema": "Europa",
@@ -2766,11 +2562,11 @@
   },
   {
    "cinema": "Pop Up Arlecchino",
-   "titolo": "ROCKY SONO IO",
+   "titolo": "ROCKY SONO IO - ORIGINAL VERSION",
    "regia": "Peter Farrelly",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/144489",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/144489/95ecff95-f3fd-401e-a05c-72f6a9cbe9fa#theater-init",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/144490",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/144490/2fe1bb35-1d2d-4a49-abf2-4022cc246cc7#theater-init",
    "inizio": "2027-01-04T21:45+01:00",
    "genere": "Storia, Dramma",
    "durata": 128,
