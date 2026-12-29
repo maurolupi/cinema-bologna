@@ -1,297 +1,9 @@
 {
- "aggiornato": "2026-12-28T16:57+01:00",
- "da": "2026-12-28",
- "a": "2027-01-03",
+ "aggiornato": "2026-12-29T06:58+01:00",
+ "da": "2026-12-29",
+ "a": "2027-01-04",
  "errori": [],
  "spettacoli": [
-  {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "JUMANJI: OPEN WORLD",
-   "regia": "Jake Kasdan",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/142543",
-   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/142543/46e6bb10-fdb8-46f0-99c6-765e3e7005c7#theater-init",
-   "inizio": "2026-12-28T17:00+01:00",
-   "genere": "Avventura, Commedia, Fantasy",
-   "durata": 121,
-   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Wild Horse Nine",
-   "regia": "Martin Mc Donagh",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/wild-horse-nine/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/885399#sala",
-   "inizio": "2026-12-28T17:10+01:00",
-   "genere": "Commedia",
-   "durata": 117,
-   "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Un talento per il crimine",
-   "regia": "Anton Corbijn",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/885366#sala",
-   "inizio": "2026-12-28T17:15+01:00",
-   "genere": "Thriller",
-   "durata": 106,
-   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Succederà questa notte",
-   "regia": "Nanni Moretti",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885271#sala",
-   "inizio": "2026-12-28T17:20+01:00",
-   "genere": "Commedia",
-   "durata": 103,
-   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
-  },
-  {
-   "cinema": "Europa",
-   "titolo": "Salute!",
-   "regia": "Riccardo Milani",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
-   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/885481#sala",
-   "inizio": "2026-12-28T17:30+01:00",
-   "genere": "Commedia",
-   "durata": 97,
-   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
-  },
-  {
-   "cinema": "Modernissimo",
-   "titolo": "LA BALLATA DEL RE DELLE API",
-   "regia": "Andrew Patterson",
-   "vos": false,
-   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/112284",
-   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/112284/daf28cbc-2724-4bdf-8bbe-fe8e2df134d1#theater-init",
-   "inizio": "2026-12-28T17:45+01:00",
-   "genere": "Thriller, Dramma, Crime",
-   "durata": 130,
-   "trama": "Nel cuore delle zone più remote dell'Oklahoma rurale, il carismatico e talentuoso musicista Amziah King guida una strampalata band di bluegrass e gestisce la principale azienda produttrice di miele della zona."
-  },
-  {
-   "cinema": "Pop Up Jolly 4K",
-   "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
-   "regia": "Denis Villeneuve",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/138946",
-   "biglietti": "https://jolly.popupcinema.18tickets.it/film/138946/2acc6f6e-39c4-46e1-9bf6-d6656d3a5483#theater-init",
-   "inizio": "2026-12-28T18:00+01:00",
-   "genere": "Avventura, Fantascienza",
-   "durata": 140,
-   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
-  },
-  {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "AVENGERS: DOOMSDAY",
-   "regia": "Joe Russo, Anthony Russo",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/117165",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/117165/d55b5e1a-0a9f-4a2d-aeb6-a207bf4d4c77#theater-init",
-   "inizio": "2026-12-28T18:00+01:00",
-   "genere": "Avventura, Fantascienza, Azione",
-   "durata": 165,
-   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Dune - Parte III",
-   "regia": "Denis Villeneuve",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/885298#sala",
-   "inizio": "2026-12-28T18:15+01:00",
-   "genere": "Fantascienza",
-   "durata": 150,
-   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Un talento per il crimine",
-   "regia": "Anton Corbijn",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/885367#sala",
-   "inizio": "2026-12-28T19:20+01:00",
-   "genere": "Thriller",
-   "durata": 106,
-   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Succederà questa notte",
-   "regia": "Nanni Moretti",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885272#sala",
-   "inizio": "2026-12-28T19:25+01:00",
-   "genere": "Commedia",
-   "durata": 103,
-   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
-  },
-  {
-   "cinema": "Europa",
-   "titolo": "Salute!",
-   "regia": "Riccardo Milani",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
-   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/885482#sala",
-   "inizio": "2026-12-28T19:30+01:00",
-   "genere": "Commedia",
-   "durata": 97,
-   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Il caso Marie-Claire",
-   "regia": "Lauriane Escaffre, Yvonnick Muller",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/il-caso-marie-claire-v-o/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/il-caso-marie-claire-v-o-_2026-6388479e-2998-4fc8-ac57-edabeea429fb/885391#sala",
-   "inizio": "2026-12-28T19:30+01:00",
-   "genere": "Drammatico",
-   "durata": 102,
-   "trama": "Novembre 1972. Al tribunale di Bobigny, un processo fuori dal comune scuote l’intera Francia. Marie-Claire Chevalier, 16 anni, è accusata di aver abortito illegalmente."
-  },
-  {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "LA BALLATA DEL RE DELLE API - ORIGINAL VERSION",
-   "regia": "Andrew Patterson",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/131125",
-   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/131125/f76cf40c-377f-44d1-acab-f8bc97964ca9#theater-init",
-   "inizio": "2026-12-28T19:30+01:00",
-   "genere": "Thriller, Dramma, Crime",
-   "durata": 130,
-   "trama": "Nel cuore delle zone più remote dell'Oklahoma rurale, il carismatico e talentuoso musicista Amziah King guida una strampalata band di bluegrass e gestisce la principale azienda produttrice di miele della zona."
-  },
-  {
-   "cinema": "Modernissimo",
-   "titolo": "IL CAIMANO",
-   "regia": "Nanni Moretti",
-   "vos": false,
-   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/112287",
-   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/112287/4b73254e-0dd0-4389-a45a-5db75c1ce3f8#theater-init",
-   "inizio": "2026-12-28T20:15+01:00",
-   "genere": "Commedia, Dramma",
-   "durata": 112,
-   "trama": "Paolo Bonomo è un produttore di B-Movies che sta attraversando un momento particolarmente difficile: sta per separarsi da sua moglie Paola e la sua casa di produzione sta per fallire."
-  },
-  {
-   "cinema": "Pop Up Jolly 4K",
-   "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
-   "regia": "Denis Villeneuve",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/138946",
-   "biglietti": "https://jolly.popupcinema.18tickets.it/film/138946/7185bfd2-2d29-48f6-962f-e6bd13133ce0#theater-init",
-   "inizio": "2026-12-28T21:00+01:00",
-   "genere": "Avventura, Fantascienza",
-   "durata": 140,
-   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Dune - Parte III",
-   "regia": "Denis Villeneuve",
-   "vos": true,
-   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre-v-o/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-c1868e3e-44b6-4cef-9dd5-6e387c85302e/885326#sala",
-   "inizio": "2026-12-28T21:15+01:00",
-   "genere": "Fantascienza",
-   "durata": 150,
-   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
-  },
-  {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
-   "regia": "Joe Russo, Anthony Russo",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/117198",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/1ed0c2d4-9e9c-4da3-aba3-1bb0d134489e#theater-init",
-   "inizio": "2026-12-28T21:15+01:00",
-   "genere": "Avventura, Fantascienza, Azione",
-   "durata": 165,
-   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Un talento per il crimine",
-   "regia": "Anton Corbijn",
-   "vos": true,
-   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026-1af83ff8-675e-418e-a090-06b1ba1965fa/885378#sala",
-   "inizio": "2026-12-28T21:25+01:00",
-   "genere": "Thriller",
-   "durata": 106,
-   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
-  },
-  {
-   "cinema": "Europa",
-   "titolo": "Salute!",
-   "regia": "Riccardo Milani",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
-   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/885483#sala",
-   "inizio": "2026-12-28T21:30+01:00",
-   "genere": "Commedia",
-   "durata": 97,
-   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Succederà questa notte",
-   "regia": "Nanni Moretti",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/885273#sala",
-   "inizio": "2026-12-28T21:30+01:00",
-   "genere": "Commedia",
-   "durata": 103,
-   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Wild Horse Nine",
-   "regia": "Martin Mc Donagh",
-   "vos": true,
-   "scheda": "https://www.circuitocinemabologna.it/film/wild-horse-nine-v-o/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/wild-horse-nine_2026-e31f5ef5-fb22-4912-8834-4f256667200a/885405#sala",
-   "inizio": "2026-12-28T21:30+01:00",
-   "genere": "Commedia",
-   "durata": 117,
-   "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
-  },
-  {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "CLUB KID - ORIGINAL VERSION",
-   "regia": "Jordan Firstman",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/134392",
-   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/134392/361298f6-771e-41bd-bf3a-af71eed5b596#theater-init",
-   "inizio": "2026-12-28T22:05+01:00",
-   "genere": "Commedia, Dramma",
-   "durata": 126,
-   "trama": "Diretto da Jordan Firstman"
-  },
-  {
-   "cinema": "Modernissimo",
-   "titolo": "BLUE JASMINE",
-   "regia": "Woody Allen",
-   "vos": false,
-   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/8572",
-   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/8572/cbe9861e-033d-41d4-923a-df8399fa6633#theater-init",
-   "inizio": "2026-12-28T22:15+01:00",
-   "genere": "Dramma",
-   "durata": 96,
-   "trama": "“Woody Allen ha preso a prestito la struttura di Un tram che si chiama desiderio di Tennessee Wiliams, nella forma d’una brillante variante contemporanea."
-  },
   {
    "cinema": "Pop Up Medica 4K",
    "titolo": "ERNEST E CELESTINE - L'AVVENTURA DELLE 7 NOTE",
@@ -797,30 +509,6 @@
    "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
   },
   {
-   "cinema": "Odeon",
-   "titolo": "Un talento per il crimine",
-   "regia": "Anton Corbijn",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/885371#sala",
-   "inizio": "2026-12-30T15:10+01:00",
-   "genere": "Thriller",
-   "durata": 106,
-   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Dune - Parte III",
-   "regia": "Denis Villeneuve",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/885303#sala",
-   "inizio": "2026-12-30T15:15+01:00",
-   "genere": "Fantascienza",
-   "durata": 150,
-   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
-  },
-  {
    "cinema": "Europa",
    "titolo": "Salute!",
    "regia": "Riccardo Milani",
@@ -843,6 +531,18 @@
    "genere": "Commedia",
    "durata": 117,
    "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Dune - Parte III",
+   "regia": "Denis Villeneuve",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/889085#sala",
+   "inizio": "2026-12-30T15:45+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
   },
   {
    "cinema": "Modernissimo",
@@ -869,6 +569,18 @@
    "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
+   "cinema": "Odeon",
+   "titolo": "Un talento per il crimine",
+   "regia": "Anton Corbijn",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/889161#sala",
+   "inizio": "2026-12-30T16:15+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
+  },
+  {
    "cinema": "Pop Up Arlecchino",
    "titolo": "JUMANJI: OPEN WORLD",
    "regia": "Jake Kasdan",
@@ -879,18 +591,6 @@
    "genere": "Avventura, Commedia, Fantasy",
    "durata": 121,
    "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Un talento per il crimine",
-   "regia": "Anton Corbijn",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/885372#sala",
-   "inizio": "2026-12-30T17:15+01:00",
-   "genere": "Thriller",
-   "durata": 106,
-   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
   },
   {
    "cinema": "Europa",
@@ -915,6 +615,18 @@
    "genere": "Commedia",
    "durata": 95,
    "trama": "Giovanni gira un film su una sezione PCI durante l’invasione sovietica dell’Ungheria del 1956. Intanto pensa al passato e al futuro."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Dune - Parte III",
+   "regia": "Denis Villeneuve",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/889107#sala",
+   "inizio": "2026-12-30T18:00+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -942,18 +654,6 @@
   },
   {
    "cinema": "Odeon",
-   "titolo": "Dune - Parte III",
-   "regia": "Denis Villeneuve",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/885304#sala",
-   "inizio": "2026-12-30T18:15+01:00",
-   "genere": "Fantascienza",
-   "durata": 150,
-   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
-  },
-  {
-   "cinema": "Odeon",
    "titolo": "Succederà questa notte",
    "regia": "Nanni Moretti",
    "vos": false,
@@ -970,11 +670,23 @@
    "regia": "Anton Corbijn",
    "vos": false,
    "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/885373#sala",
-   "inizio": "2026-12-30T19:20+01:00",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/889162#sala",
+   "inizio": "2026-12-30T18:30+01:00",
    "genere": "Thriller",
    "durata": 106,
    "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Wild Horse Nine",
+   "regia": "Martin Mc Donagh",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/wild-horse-nine/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/889049#sala",
+   "inizio": "2026-12-30T18:45+01:00",
+   "genere": "Commedia",
+   "durata": 117,
+   "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
   },
   {
    "cinema": "Europa",
@@ -1025,6 +737,30 @@
    "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
+   "cinema": "Odeon",
+   "titolo": "Un talento per il crimine",
+   "regia": "Anton Corbijn",
+   "vos": true,
+   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026-1af83ff8-675e-418e-a090-06b1ba1965fa/889158#sala",
+   "inizio": "2026-12-30T20:45+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Dune - Parte III",
+   "regia": "Denis Villeneuve",
+   "vos": true,
+   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre-v-o/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-c1868e3e-44b6-4cef-9dd5-6e387c85302e/885328#sala",
+   "inizio": "2026-12-30T21:00+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
+  },
+  {
    "cinema": "Pop Up Jolly 4K",
    "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
    "regia": "Denis Villeneuve",
@@ -1038,15 +774,15 @@
   },
   {
    "cinema": "Odeon",
-   "titolo": "Dune - Parte III",
-   "regia": "Denis Villeneuve",
+   "titolo": "Wild Horse Nine",
+   "regia": "Martin Mc Donagh",
    "vos": true,
-   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre-v-o/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-c1868e3e-44b6-4cef-9dd5-6e387c85302e/885328#sala",
+   "scheda": "https://www.circuitocinemabologna.it/film/wild-horse-nine-v-o/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/wild-horse-nine_2026-e31f5ef5-fb22-4912-8834-4f256667200a/889058#sala",
    "inizio": "2026-12-30T21:15+01:00",
-   "genere": "Fantascienza",
-   "durata": 150,
-   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
+   "genere": "Commedia",
+   "durata": 117,
+   "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
   },
   {
    "cinema": "Pop Up Medica 4K",
@@ -1061,18 +797,6 @@
    "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
   },
   {
-   "cinema": "Odeon",
-   "titolo": "Un talento per il crimine",
-   "regia": "Anton Corbijn",
-   "vos": true,
-   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026-1af83ff8-675e-418e-a090-06b1ba1965fa/885380#sala",
-   "inizio": "2026-12-30T21:25+01:00",
-   "genere": "Thriller",
-   "durata": 106,
-   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
-  },
-  {
    "cinema": "Europa",
    "titolo": "Salute!",
    "regia": "Riccardo Milani",
@@ -1083,18 +807,6 @@
    "genere": "Commedia",
    "durata": 97,
    "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Wild Horse Nine",
-   "regia": "Martin Mc Donagh",
-   "vos": true,
-   "scheda": "https://www.circuitocinemabologna.it/film/wild-horse-nine-v-o/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/wild-horse-nine_2026-e31f5ef5-fb22-4912-8834-4f256667200a/885407#sala",
-   "inizio": "2026-12-30T21:30+01:00",
-   "genere": "Commedia",
-   "durata": 117,
-   "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
   },
   {
    "cinema": "Modernissimo",
@@ -1157,6 +869,18 @@
    "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
   },
   {
+   "cinema": "Pop Up Medica 4K",
+   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
+   "regia": "Joe Russo, Anthony Russo",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/117198",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/fd647471-20af-400f-81b3-6d72922506f6#theater-init",
+   "inizio": "2026-12-31T15:00+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
+  },
+  {
    "cinema": "Europa",
    "titolo": "Salute!",
    "regia": "Riccardo Milani",
@@ -1169,6 +893,30 @@
    "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
   },
   {
+   "cinema": "Odeon",
+   "titolo": "Wild Horse Nine",
+   "regia": "Martin Mc Donagh",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/wild-horse-nine/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/889217#sala",
+   "inizio": "2026-12-31T15:30+01:00",
+   "genere": "Commedia",
+   "durata": 117,
+   "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Dune - Parte III",
+   "regia": "Denis Villeneuve",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/889244#sala",
+   "inizio": "2026-12-31T15:45+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
+  },
+  {
    "cinema": "Modernissimo",
    "titolo": "HEXE",
    "regia": "Jason Hand, ฝน วีระสุนทร",
@@ -1179,6 +927,42 @@
    "genere": "Animazione, Avventura, Famiglia, Fantasy",
    "durata": 103,
    "trama": "Billie Doe, un'adolescente impulsiva e non convenzionale, scopre di avere abilità magiche che la portano dalla periferia a Hexe, un regno di streghe."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/889209#sala",
+   "inizio": "2026-12-31T16:15+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Un talento per il crimine",
+   "regia": "Anton Corbijn",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/889252#sala",
+   "inizio": "2026-12-31T16:15+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "JUMANJI: OPEN WORLD",
+   "regia": "Jake Kasdan",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142543",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/142543/f47e761a-89c7-44ba-8804-22668539c499#theater-init",
+   "inizio": "2026-12-31T16:15+01:00",
+   "genere": "Avventura, Commedia, Fantasy",
+   "durata": 121,
+   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
   },
   {
    "cinema": "Europa",
@@ -1205,6 +989,18 @@
    "trama": "Polifonico racconto morale, riflessione su ebraismo, colpa e memoria nel crepuscolo americano del Novecento."
   },
   {
+   "cinema": "Odeon",
+   "titolo": "Dune - Parte III",
+   "regia": "Denis Villeneuve",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/889241#sala",
+   "inizio": "2026-12-31T18:00+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
+  },
+  {
    "cinema": "Pop Up Jolly 4K",
    "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
    "regia": "Denis Villeneuve",
@@ -1215,6 +1011,66 @@
    "genere": "Avventura, Fantascienza",
    "durata": 140,
    "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
+  },
+  {
+   "cinema": "Pop Up Medica 4K",
+   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
+   "regia": "Joe Russo, Anthony Russo",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/117198",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/b8e8c5a5-b83f-4d2f-a7be-fa5c5f92262d#theater-init",
+   "inizio": "2026-12-31T18:00+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/889212#sala",
+   "inizio": "2026-12-31T18:30+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Un talento per il crimine",
+   "regia": "Anton Corbijn",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/889250#sala",
+   "inizio": "2026-12-31T18:30+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Wild Horse Nine",
+   "regia": "Martin Mc Donagh",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/wild-horse-nine/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/889222#sala",
+   "inizio": "2026-12-31T18:45+01:00",
+   "genere": "Commedia",
+   "durata": 117,
+   "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "ROCKY SONO IO",
+   "regia": "Peter Farrelly",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/144489",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/144489/962f3687-f95d-4284-83a1-b895944ee824#theater-init",
+   "inizio": "2026-12-31T18:45+01:00",
+   "genere": "Storia, Dramma",
+   "durata": 128,
+   "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
   },
   {
    "cinema": "Europa",
@@ -1242,6 +1098,18 @@
   },
   {
    "cinema": "Odeon",
+   "titolo": "La Bola Negra",
+   "regia": "Javier Ambrossi, Javier Calvo",
+   "vos": true,
+   "scheda": "https://www.circuitocinemabologna.it/film/la-bola-negra/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/la-bola-negra_2026/888832#sala",
+   "inizio": "2026-12-31T20:45+01:00",
+   "genere": "Drammatico",
+   "durata": 160,
+   "trama": "Tre uomini, tre epoche, tre vite diversamente legate al destino immaginario del seguito di un romanzo incompiuto di Federico García Lorca, fucilato nell'agosto del '36 al debutto della guerra di Spagna."
+  },
+  {
+   "cinema": "Odeon",
    "titolo": "Cambiare l'acqua ai fiori",
    "regia": "Jean Pierre Jeunet",
    "vos": true,
@@ -1263,6 +1131,30 @@
    "genere": "Drammatico",
    "durata": 111,
    "trama": "Storia vera, intensa e profondamente toccante di Ian Charleson, uno dei più grandi attori della sua generazione."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "ROCKY SONO IO - ORIGINAL VERSION",
+   "regia": "Peter Farrelly",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/144490",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/144490/19c13640-7d8e-4949-a357-f75c365eeecc#theater-init",
+   "inizio": "2026-12-31T21:15+01:00",
+   "genere": "Storia, Dramma",
+   "durata": 128,
+   "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
+  },
+  {
+   "cinema": "Pop Up Medica 4K",
+   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
+   "regia": "Joe Russo, Anthony Russo",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/117198",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/0d963a2b-3f80-4b3b-bf3d-acfd9422add5#theater-init",
+   "inizio": "2026-12-31T21:15+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
   },
   {
    "cinema": "Europa",
@@ -1313,6 +1205,30 @@
    "trama": "Evelyn Wang (Michelle Yeoh) gestisce una piccola lavanderia a gettoni, ha una figlia adolescente che non capisce più, un padre rintronato e un matrimonio alla frutta."
   },
   {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "JUMANJI: OPEN WORLD",
+   "regia": "Jake Kasdan",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142543",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/142543/c0f634ab-6615-43ae-875c-848918efe314#theater-init",
+   "inizio": "2027-01-01T10:30+01:00",
+   "genere": "Avventura, Commedia, Fantasy",
+   "durata": 121,
+   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
+   "regia": "Denis Villeneuve",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/138946",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/138946/ab4f9b8d-532b-46d6-8c91-b1e5cf55ab9d#theater-init",
+   "inizio": "2027-01-01T10:30+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
+  },
+  {
    "cinema": "Pop Up Jolly 4K",
    "titolo": "THE DEBUT - LA GRANDE OCCASIONE - ORIGINAL VERSION",
    "regia": "Jesse Eisenberg",
@@ -1325,6 +1241,18 @@
    "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
   },
   {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "JUMANJI: OPEN WORLD",
+   "regia": "Jake Kasdan",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142543",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/142543/b9a5f355-724a-419a-811d-713bfa835fba#theater-init",
+   "inizio": "2027-01-01T14:30+01:00",
+   "genere": "Avventura, Commedia, Fantasy",
+   "durata": 121,
+   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
+  },
+  {
    "cinema": "Pop Up Jolly 4K",
    "titolo": "THE DEBUT - LA GRANDE OCCASIONE - ORIGINAL VERSION",
    "regia": "Jesse Eisenberg",
@@ -1335,6 +1263,18 @@
    "genere": "Commedia, Musica, Dramma",
    "durata": 106,
    "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
+  },
+  {
+   "cinema": "Pop Up Medica 4K",
+   "titolo": "AVENGERS: DOOMSDAY",
+   "regia": "Joe Russo, Anthony Russo",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/117165",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/117165/c7eb8a47-63d8-46f9-9527-03fcd5f10ad3#theater-init",
+   "inizio": "2027-01-01T15:00+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
   },
   {
    "cinema": "Europa",
@@ -1362,6 +1302,30 @@
   },
   {
    "cinema": "Odeon",
+   "titolo": "Wild Horse Nine",
+   "regia": "Martin Mc Donagh",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/wild-horse-nine/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/889035#sala",
+   "inizio": "2027-01-01T15:30+01:00",
+   "genere": "Commedia",
+   "durata": 117,
+   "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Dune - Parte III",
+   "regia": "Denis Villeneuve",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/889099#sala",
+   "inizio": "2027-01-01T15:45+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
+  },
+  {
+   "cinema": "Odeon",
    "titolo": "Succederà questa notte",
    "regia": "Nanni Moretti",
    "vos": false,
@@ -1371,6 +1335,30 @@
    "genere": "Commedia",
    "durata": 103,
    "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Un talento per il crimine",
+   "regia": "Anton Corbijn",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/889197#sala",
+   "inizio": "2027-01-01T16:15+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "JUMANJI: OPEN WORLD",
+   "regia": "Jake Kasdan",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142543",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/142543/24ae8752-fd7e-47fa-a8b8-fd12a12d8fa8#theater-init",
+   "inizio": "2027-01-01T16:50+01:00",
+   "genere": "Avventura, Commedia, Fantasy",
+   "durata": 121,
+   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -1410,6 +1398,30 @@
   },
   {
    "cinema": "Odeon",
+   "titolo": "Dune - Parte III",
+   "regia": "Denis Villeneuve",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/889108#sala",
+   "inizio": "2027-01-01T18:00+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
+  },
+  {
+   "cinema": "Pop Up Medica 4K",
+   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
+   "regia": "Joe Russo, Anthony Russo",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/117198",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/117198/6b17c8dc-7f3f-42f8-843a-db7b6fe3c465#theater-init",
+   "inizio": "2027-01-01T18:00+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
+  },
+  {
+   "cinema": "Odeon",
    "titolo": "Succederà questa notte",
    "regia": "Nanni Moretti",
    "vos": false,
@@ -1419,6 +1431,42 @@
    "genere": "Commedia",
    "durata": 103,
    "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Un talento per il crimine",
+   "regia": "Anton Corbijn",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/889198#sala",
+   "inizio": "2027-01-01T18:30+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Wild Horse Nine",
+   "regia": "Martin Mc Donagh",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/wild-horse-nine/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/889413#sala",
+   "inizio": "2027-01-01T18:45+01:00",
+   "genere": "Commedia",
+   "durata": 117,
+   "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "ROCKY SONO IO",
+   "regia": "Peter Farrelly",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/144489",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/144489/44e8320e-94fe-425d-82b5-7b4cbb5f7be2#theater-init",
+   "inizio": "2027-01-01T19:15+01:00",
+   "genere": "Storia, Dramma",
+   "durata": 128,
+   "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -1469,6 +1517,54 @@
    "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
+   "cinema": "Odeon",
+   "titolo": "Un talento per il crimine",
+   "regia": "Anton Corbijn",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/889417#sala",
+   "inizio": "2027-01-01T20:45+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Dune - Parte III",
+   "regia": "Denis Villeneuve",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/889118#sala",
+   "inizio": "2027-01-01T21:00+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Wild Horse Nine",
+   "regia": "Martin Mc Donagh",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/wild-horse-nine/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/889050#sala",
+   "inizio": "2027-01-01T21:15+01:00",
+   "genere": "Commedia",
+   "durata": 117,
+   "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
+   "regia": "Denis Villeneuve",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/138946",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/138946/bfe6c696-9cbb-41b8-bedf-3a9801a503c3#theater-init",
+   "inizio": "2027-01-01T21:15+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
+  },
+  {
    "cinema": "Europa",
    "titolo": "Salute!",
    "regia": "Riccardo Milani",
@@ -1505,6 +1601,18 @@
    "trama": "Una coppia di ingenui fidanzatini finisce nel castello dello bizzarro scienziato Dr. Frank-N-Furter. È l’inizio di un viaggio tra musica, sesso e follia in un cult che sovverte ogni regola con ironia e travolgente libertà."
   },
   {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "ROCKY SONO IO - ORIGINAL VERSION",
+   "regia": "Peter Farrelly",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/144490",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/144490/00d901c4-5748-4f1c-8d29-81d53b40b7d9#theater-init",
+   "inizio": "2027-01-01T21:45+01:00",
+   "genere": "Storia, Dramma",
+   "durata": 128,
+   "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
+  },
+  {
    "cinema": "Modernissimo",
    "titolo": "IO E ANNIE (ANNIE HALL)",
    "regia": "Woody Allen",
@@ -1515,6 +1623,30 @@
    "genere": "Commedia, Romance, Dramma",
    "durata": 94,
    "trama": "“Il film è il risultato di tutto ciò che nella mia vita e nel cinema rappresenta Diane Keaton”."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "ROCKY SONO IO - ORIGINAL VERSION",
+   "regia": "Peter Farrelly",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/144490",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/144490/762fcf65-0f53-45c3-a343-16b54bc0269a#theater-init",
+   "inizio": "2027-01-02T10:30+01:00",
+   "genere": "Storia, Dramma",
+   "durata": 128,
+   "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
+   "regia": "Denis Villeneuve",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/138946",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/138946/11b08a7f-1f9b-4cc6-b75a-2e852044aa5d#theater-init",
+   "inizio": "2027-01-02T10:30+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -1529,6 +1661,18 @@
    "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
   },
   {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "JUMANJI: OPEN WORLD",
+   "regia": "Jake Kasdan",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142543",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/142543/4b53017b-4ad2-4d5f-917a-267904565d64#theater-init",
+   "inizio": "2027-01-02T14:30+01:00",
+   "genere": "Avventura, Commedia, Fantasy",
+   "durata": 121,
+   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
+  },
+  {
    "cinema": "Pop Up Jolly 4K",
    "titolo": "THE DEBUT - LA GRANDE OCCASIONE",
    "regia": "Jesse Eisenberg",
@@ -1541,6 +1685,18 @@
    "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
   },
   {
+   "cinema": "Pop Up Medica 4K",
+   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
+   "regia": "Joe Russo, Anthony Russo",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/117198",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/117198/48cf522f-a0d1-4117-865a-1a58849d145d#theater-init",
+   "inizio": "2027-01-02T15:00+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
+  },
+  {
    "cinema": "Europa",
    "titolo": "Salute!",
    "regia": "Riccardo Milani",
@@ -1551,6 +1707,30 @@
    "genere": "Commedia",
    "durata": 97,
    "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Wild Horse Nine",
+   "regia": "Martin Mc Donagh",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/wild-horse-nine/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/889036#sala",
+   "inizio": "2027-01-02T15:30+01:00",
+   "genere": "Commedia",
+   "durata": 117,
+   "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Dune - Parte III",
+   "regia": "Denis Villeneuve",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/889100#sala",
+   "inizio": "2027-01-02T15:45+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
   },
   {
    "cinema": "Modernissimo",
@@ -1575,6 +1755,30 @@
    "genere": "Commedia",
    "durata": 103,
    "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Un talento per il crimine",
+   "regia": "Anton Corbijn",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/889199#sala",
+   "inizio": "2027-01-02T16:15+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "JUMANJI: OPEN WORLD",
+   "regia": "Jake Kasdan",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142543",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/142543/0ecdba16-b767-4452-ac12-82a43e496f9e#theater-init",
+   "inizio": "2027-01-02T16:50+01:00",
+   "genere": "Avventura, Commedia, Fantasy",
+   "durata": 121,
+   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -1614,6 +1818,30 @@
   },
   {
    "cinema": "Odeon",
+   "titolo": "Dune - Parte III",
+   "regia": "Denis Villeneuve",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/889109#sala",
+   "inizio": "2027-01-02T18:00+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
+   "regia": "Denis Villeneuve",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/138946",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/138946/9a7f2c72-dcf6-418a-81f5-09d4c1a39c04#theater-init",
+   "inizio": "2027-01-02T18:00+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
+  },
+  {
+   "cinema": "Odeon",
    "titolo": "Succederà questa notte",
    "regia": "Nanni Moretti",
    "vos": false,
@@ -1623,6 +1851,42 @@
    "genere": "Commedia",
    "durata": 103,
    "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Un talento per il crimine",
+   "regia": "Anton Corbijn",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/889200#sala",
+   "inizio": "2027-01-02T18:30+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Wild Horse Nine",
+   "regia": "Martin Mc Donagh",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/wild-horse-nine/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/889414#sala",
+   "inizio": "2027-01-02T18:45+01:00",
+   "genere": "Commedia",
+   "durata": 117,
+   "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "ROCKY SONO IO - ORIGINAL VERSION",
+   "regia": "Peter Farrelly",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/144490",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/144490/da4db4a6-a58a-426b-b993-2e16fd97ca44#theater-init",
+   "inizio": "2027-01-02T19:15+01:00",
+   "genere": "Storia, Dramma",
+   "durata": 128,
+   "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -1673,6 +1937,54 @@
    "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
+   "cinema": "Odeon",
+   "titolo": "Un talento per il crimine",
+   "regia": "Anton Corbijn",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/889418#sala",
+   "inizio": "2027-01-02T20:45+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Dune - Parte III",
+   "regia": "Denis Villeneuve",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/889119#sala",
+   "inizio": "2027-01-02T21:00+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Wild Horse Nine",
+   "regia": "Martin Mc Donagh",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/wild-horse-nine/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/889051#sala",
+   "inizio": "2027-01-02T21:15+01:00",
+   "genere": "Commedia",
+   "durata": 117,
+   "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
+  },
+  {
+   "cinema": "Pop Up Medica 4K",
+   "titolo": "AVENGERS: DOOMSDAY",
+   "regia": "Joe Russo, Anthony Russo",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/117165",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/117165/160b8c69-3bc9-46aa-8405-9896eef76f81#theater-init",
+   "inizio": "2027-01-02T21:15+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
+  },
+  {
    "cinema": "Europa",
    "titolo": "Salute!",
    "regia": "Riccardo Milani",
@@ -1709,6 +2021,18 @@
    "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
   },
   {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "ROCKY SONO IO",
+   "regia": "Peter Farrelly",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/144489",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/144489/f4fe5fc6-ecdb-433d-8488-38d177a59c93#theater-init",
+   "inizio": "2027-01-02T21:45+01:00",
+   "genere": "Storia, Dramma",
+   "durata": 128,
+   "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
+  },
+  {
    "cinema": "Modernissimo",
    "titolo": "LA DOLCE VITA (RIED.)",
    "regia": "Federico Fellini",
@@ -1719,6 +2043,30 @@
    "genere": "Commedia, Dramma",
    "durata": 180,
    "trama": "Restaurato da Cineteca di Bologna in associazione con The Film Foundation, CSC – Cineteca Nazionale, Pathé, Fondation Jérôme Seydoux-Pathé, Mediaset e Medusa Film, Paramount Pictures e Cinecittà Luce."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "JUMANJI: OPEN WORLD",
+   "regia": "Jake Kasdan",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142543",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/142543/3008f199-bf86-45cc-b0de-ed341cadc720#theater-init",
+   "inizio": "2027-01-03T10:30+01:00",
+   "genere": "Avventura, Commedia, Fantasy",
+   "durata": 121,
+   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
+   "regia": "Denis Villeneuve",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/138946",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/138946/52eb4a01-59e7-4449-b2cc-9d18dc399b1c#theater-init",
+   "inizio": "2027-01-03T10:30+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -1733,6 +2081,18 @@
    "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
   },
   {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "JUMANJI: OPEN WORLD",
+   "regia": "Jake Kasdan",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142543",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/142543/72def63f-ee44-4a90-ab36-733e4c57fc6f#theater-init",
+   "inizio": "2027-01-03T14:30+01:00",
+   "genere": "Avventura, Commedia, Fantasy",
+   "durata": 121,
+   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
+  },
+  {
    "cinema": "Pop Up Jolly 4K",
    "titolo": "THE DEBUT - LA GRANDE OCCASIONE - ORIGINAL VERSION",
    "regia": "Jesse Eisenberg",
@@ -1745,6 +2105,18 @@
    "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
   },
   {
+   "cinema": "Pop Up Medica 4K",
+   "titolo": "AVENGERS: DOOMSDAY",
+   "regia": "Joe Russo, Anthony Russo",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/117165",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/117165/16d617cc-7533-4bf2-9e6b-da33cca823b8#theater-init",
+   "inizio": "2027-01-03T15:00+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
+  },
+  {
    "cinema": "Europa",
    "titolo": "Salute!",
    "regia": "Riccardo Milani",
@@ -1755,6 +2127,30 @@
    "genere": "Commedia",
    "durata": 97,
    "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Wild Horse Nine",
+   "regia": "Martin Mc Donagh",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/wild-horse-nine/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/889037#sala",
+   "inizio": "2027-01-03T15:30+01:00",
+   "genere": "Commedia",
+   "durata": 117,
+   "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Dune - Parte III",
+   "regia": "Denis Villeneuve",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/889101#sala",
+   "inizio": "2027-01-03T15:45+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
   },
   {
    "cinema": "Modernissimo",
@@ -1779,6 +2175,30 @@
    "genere": "Commedia",
    "durata": 103,
    "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Un talento per il crimine",
+   "regia": "Anton Corbijn",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/889201#sala",
+   "inizio": "2027-01-03T16:15+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "JUMANJI: OPEN WORLD",
+   "regia": "Jake Kasdan",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142543",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/142543/856f3894-6b16-4227-8f85-3b3320a6b29a#theater-init",
+   "inizio": "2027-01-03T16:50+01:00",
+   "genere": "Avventura, Commedia, Fantasy",
+   "durata": 121,
+   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -1818,6 +2238,30 @@
   },
   {
    "cinema": "Odeon",
+   "titolo": "Dune - Parte III",
+   "regia": "Denis Villeneuve",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/889110#sala",
+   "inizio": "2027-01-03T18:00+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
+   "regia": "Denis Villeneuve",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/138946",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/138946/653ccc88-98a7-40ce-88e7-cf3b1b34f36b#theater-init",
+   "inizio": "2027-01-03T18:00+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
+  },
+  {
+   "cinema": "Odeon",
    "titolo": "Succederà questa notte",
    "regia": "Nanni Moretti",
    "vos": false,
@@ -1827,6 +2271,42 @@
    "genere": "Commedia",
    "durata": 103,
    "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Un talento per il crimine",
+   "regia": "Anton Corbijn",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/889202#sala",
+   "inizio": "2027-01-03T18:30+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Wild Horse Nine",
+   "regia": "Martin Mc Donagh",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/wild-horse-nine/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/889415#sala",
+   "inizio": "2027-01-03T18:45+01:00",
+   "genere": "Commedia",
+   "durata": 117,
+   "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "ROCKY SONO IO",
+   "regia": "Peter Farrelly",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/144489",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/144489/3ea136bc-2879-4da9-92e1-d6e40fb1c4d3#theater-init",
+   "inizio": "2027-01-03T19:15+01:00",
+   "genere": "Storia, Dramma",
+   "durata": 128,
+   "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
   },
   {
    "cinema": "Pop Up Jolly 4K",
@@ -1877,6 +2357,30 @@
    "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
   },
   {
+   "cinema": "Odeon",
+   "titolo": "Un talento per il crimine",
+   "regia": "Anton Corbijn",
+   "vos": true,
+   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026-1af83ff8-675e-418e-a090-06b1ba1965fa/889159#sala",
+   "inizio": "2027-01-03T20:45+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Dune - Parte III",
+   "regia": "Denis Villeneuve",
+   "vos": true,
+   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre-v-o/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-c1868e3e-44b6-4cef-9dd5-6e387c85302e/889156#sala",
+   "inizio": "2027-01-03T21:00+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
+  },
+  {
    "cinema": "Modernissimo",
    "titolo": "ROCKY (RIED.)",
    "regia": "John G. Avildsen",
@@ -1887,6 +2391,30 @@
    "genere": "Dramma",
    "durata": 119,
    "trama": "“In cameretta, seduti davanti al televisore, guardavamo un sacco di film. Negli anni Ottanta hanno cominciato a emergere i nostri gusti."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Wild Horse Nine",
+   "regia": "Martin Mc Donagh",
+   "vos": true,
+   "scheda": "https://www.circuitocinemabologna.it/film/wild-horse-nine-v-o/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/wild-horse-nine_2026-e31f5ef5-fb22-4912-8834-4f256667200a/889069#sala",
+   "inizio": "2027-01-03T21:15+01:00",
+   "genere": "Commedia",
+   "durata": 117,
+   "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
+  },
+  {
+   "cinema": "Pop Up Medica 4K",
+   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
+   "regia": "Joe Russo, Anthony Russo",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/117198",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/117198/65084459-8833-471e-8e65-f5771108c4ec#theater-init",
+   "inizio": "2027-01-03T21:15+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
   },
   {
    "cinema": "Europa",
@@ -1911,6 +2439,390 @@
    "genere": "Commedia, Musica, Dramma",
    "durata": 106,
    "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "ROCKY SONO IO - ORIGINAL VERSION",
+   "regia": "Peter Farrelly",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/144490",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/144490/7fa76df5-c337-42a0-a9f9-b491bc25ac00#theater-init",
+   "inizio": "2027-01-03T21:45+01:00",
+   "genere": "Storia, Dramma",
+   "durata": 128,
+   "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "JUMANJI: OPEN WORLD",
+   "regia": "Jake Kasdan",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142543",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/142543/78de234b-1db6-4d02-b6d5-0f23d68807d3#theater-init",
+   "inizio": "2027-01-04T14:30+01:00",
+   "genere": "Avventura, Commedia, Fantasy",
+   "durata": 121,
+   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "THE DEBUT - LA GRANDE OCCASIONE",
+   "regia": "Jesse Eisenberg",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142542",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/142542/5aaaa0ff-6f7e-4ffa-a4cf-6ce082f0589e#theater-init",
+   "inizio": "2027-01-04T14:45+01:00",
+   "genere": "Commedia, Musica, Dramma",
+   "durata": 105,
+   "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
+  },
+  {
+   "cinema": "Pop Up Medica 4K",
+   "titolo": "AVENGERS: DOOMSDAY",
+   "regia": "Joe Russo, Anthony Russo",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/117165",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/117165/2a28fc0a-8643-487f-a8bd-1de15acc5e7c#theater-init",
+   "inizio": "2027-01-04T15:00+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
+  },
+  {
+   "cinema": "Europa",
+   "titolo": "Salute!",
+   "regia": "Riccardo Milani",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
+   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/888953#sala",
+   "inizio": "2027-01-04T15:30+01:00",
+   "genere": "Commedia",
+   "durata": 97,
+   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Wild Horse Nine",
+   "regia": "Martin Mc Donagh",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/wild-horse-nine/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/889038#sala",
+   "inizio": "2027-01-04T15:30+01:00",
+   "genere": "Commedia",
+   "durata": 117,
+   "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
+  },
+  {
+   "cinema": "Modernissimo",
+   "titolo": "LUCI DEL VARIETÀ",
+   "regia": "Federico Fellini, Alberto Lattuada",
+   "vos": false,
+   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/15727",
+   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/15727/d2174267-f65a-41bd-b033-906645bc5a9d#theater-init",
+   "inizio": "2027-01-04T15:45+01:00",
+   "genere": "Commedia, Romance, Dramma",
+   "durata": 90,
+   "trama": "Fellini esordisce alla regia firmando con Lattuada un ritratto del mondo dell’avanspettacolo (nello stesso 1950 di Vita da cani)."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Dune - Parte III",
+   "regia": "Denis Villeneuve",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/889102#sala",
+   "inizio": "2027-01-04T15:45+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/888880#sala",
+   "inizio": "2027-01-04T16:15+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Un talento per il crimine",
+   "regia": "Anton Corbijn",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/889203#sala",
+   "inizio": "2027-01-04T16:15+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "JUMANJI: OPEN WORLD",
+   "regia": "Jake Kasdan",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142543",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/142543/0cca639e-24ae-423c-b292-1b366de14a59#theater-init",
+   "inizio": "2027-01-04T16:50+01:00",
+   "genere": "Avventura, Commedia, Fantasy",
+   "durata": 121,
+   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "THE DEBUT - LA GRANDE OCCASIONE - ORIGINAL VERSION",
+   "regia": "Jesse Eisenberg",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/144259",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/144259/744a4db1-c8b3-4e76-952a-6c356d711222#theater-init",
+   "inizio": "2027-01-04T17:00+01:00",
+   "genere": "Commedia, Musica, Dramma",
+   "durata": 106,
+   "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
+  },
+  {
+   "cinema": "Europa",
+   "titolo": "Salute!",
+   "regia": "Riccardo Milani",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
+   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/888954#sala",
+   "inizio": "2027-01-04T17:30+01:00",
+   "genere": "Commedia",
+   "durata": 97,
+   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
+  },
+  {
+   "cinema": "Modernissimo",
+   "titolo": "MUSTANG",
+   "regia": "Kasia Smutniak",
+   "vos": false,
+   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/101952",
+   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/101952/c5ecff92-7ba4-4da0-bf53-8afe0524dd1b#theater-init",
+   "inizio": "2027-01-04T17:45+01:00",
+   "genere": "Documentario",
+   "durata": 105,
+   "trama": "Mustang è un racconto intimo e inedito che nasce dal primo viaggio compiuto nel 2003 insieme a Pietro Taricone nella remota regione del Mustang e racconta oltre vent'anni di vita."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Dune - Parte III",
+   "regia": "Denis Villeneuve",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/889111#sala",
+   "inizio": "2027-01-04T18:00+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
+  },
+  {
+   "cinema": "Pop Up Medica 4K",
+   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
+   "regia": "Joe Russo, Anthony Russo",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/117198",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/117198/5b8f082a-09c3-4be2-9568-926ed2feee90#theater-init",
+   "inizio": "2027-01-04T18:00+01:00",
+   "genere": "Avventura, Fantascienza, Azione",
+   "durata": 165,
+   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/888881#sala",
+   "inizio": "2027-01-04T18:30+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Un talento per il crimine",
+   "regia": "Anton Corbijn",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/889204#sala",
+   "inizio": "2027-01-04T18:30+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Wild Horse Nine",
+   "regia": "Martin Mc Donagh",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/wild-horse-nine/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/889416#sala",
+   "inizio": "2027-01-04T18:45+01:00",
+   "genere": "Commedia",
+   "durata": 117,
+   "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "ROCKY SONO IO - ORIGINAL VERSION",
+   "regia": "Peter Farrelly",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/144490",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/144490/60ebc9da-5102-4fb1-80f9-6e1d7b66b7f3#theater-init",
+   "inizio": "2027-01-04T19:15+01:00",
+   "genere": "Storia, Dramma",
+   "durata": 128,
+   "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "THE DEBUT - LA GRANDE OCCASIONE",
+   "regia": "Jesse Eisenberg",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142542",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/142542/353d83d5-f206-4c39-8668-6ddecd8cc095#theater-init",
+   "inizio": "2027-01-04T19:15+01:00",
+   "genere": "Commedia, Musica, Dramma",
+   "durata": 105,
+   "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
+  },
+  {
+   "cinema": "Europa",
+   "titolo": "Salute!",
+   "regia": "Riccardo Milani",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
+   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/888955#sala",
+   "inizio": "2027-01-04T19:30+01:00",
+   "genere": "Commedia",
+   "durata": 97,
+   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
+  },
+  {
+   "cinema": "Modernissimo",
+   "titolo": "NOMADLAND",
+   "regia": "Chloé Zhao",
+   "vos": false,
+   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/7267",
+   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/7267/dfc594fd-c201-4456-9497-8444745ef71b#theater-init",
+   "inizio": "2027-01-04T19:45+01:00",
+   "genere": "Western, Dramma",
+   "durata": 103,
+   "trama": "Vedova e senza lavoro, Fern lascia il Nevada in cerca di una vita al di fuori della società convenzionale."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Succederà questa notte",
+   "regia": "Nanni Moretti",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/888882#sala",
+   "inizio": "2027-01-04T20:45+01:00",
+   "genere": "Commedia",
+   "durata": 103,
+   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Un talento per il crimine",
+   "regia": "Anton Corbijn",
+   "vos": true,
+   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder-v-o/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026-1af83ff8-675e-418e-a090-06b1ba1965fa/889160#sala",
+   "inizio": "2027-01-04T20:45+01:00",
+   "genere": "Thriller",
+   "durata": 106,
+   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Dune - Parte III",
+   "regia": "Denis Villeneuve",
+   "vos": true,
+   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre-v-o/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-c1868e3e-44b6-4cef-9dd5-6e387c85302e/889157#sala",
+   "inizio": "2027-01-04T21:00+01:00",
+   "genere": "Fantascienza",
+   "durata": 150,
+   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "Wild Horse Nine",
+   "regia": "Martin Mc Donagh",
+   "vos": true,
+   "scheda": "https://www.circuitocinemabologna.it/film/wild-horse-nine-v-o/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/wild-horse-nine_2026-e31f5ef5-fb22-4912-8834-4f256667200a/889070#sala",
+   "inizio": "2027-01-04T21:15+01:00",
+   "genere": "Commedia",
+   "durata": 117,
+   "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
+   "regia": "Denis Villeneuve",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/138946",
+   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/138946/8064dc3e-17be-402d-9900-ad558277921a#theater-init",
+   "inizio": "2027-01-04T21:15+01:00",
+   "genere": "Avventura, Fantascienza",
+   "durata": 140,
+   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
+  },
+  {
+   "cinema": "Europa",
+   "titolo": "Salute!",
+   "regia": "Riccardo Milani",
+   "vos": false,
+   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
+   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/888956#sala",
+   "inizio": "2027-01-04T21:30+01:00",
+   "genere": "Commedia",
+   "durata": 97,
+   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
+  },
+  {
+   "cinema": "Pop Up Jolly 4K",
+   "titolo": "THE DEBUT - LA GRANDE OCCASIONE - ORIGINAL VERSION",
+   "regia": "Jesse Eisenberg",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/144259",
+   "biglietti": "https://jolly.popupcinema.18tickets.it/film/144259/e48fc64e-8d4c-43a3-aa88-0809843c37eb#theater-init",
+   "inizio": "2027-01-04T21:30+01:00",
+   "genere": "Commedia, Musica, Dramma",
+   "durata": 106,
+   "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
+  },
+  {
+   "cinema": "Modernissimo",
+   "titolo": "L'ODIO (LA HAINE)",
+   "regia": "Mathieu Kassovitz",
+   "vos": false,
+   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/15260",
+   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/15260/fb714d2b-43f5-486f-9182-6617bf7e0b3f#theater-init",
+   "inizio": "2027-01-04T21:45+01:00",
+   "genere": "Dramma",
+   "durata": 97,
+   "trama": "“Nella banlieue, tre ragazzi vivono una giornata di tensione dopo il pestaggio di un amico da parte della polizia."
+  },
+  {
+   "cinema": "Pop Up Arlecchino",
+   "titolo": "ROCKY SONO IO",
+   "regia": "Peter Farrelly",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/144489",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/144489/95ecff95-f3fd-401e-a05c-72f6a9cbe9fa#theater-init",
+   "inizio": "2027-01-04T21:45+01:00",
+   "genere": "Storia, Dramma",
+   "durata": 128,
+   "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
   }
  ]
 }
