@@ -1,45 +1,9 @@
 {
- "aggiornato": "2026-12-29T06:58+01:00",
+ "aggiornato": "2026-12-29T11:59+01:00",
  "da": "2026-12-29",
  "a": "2027-01-04",
  "errori": [],
  "spettacoli": [
-  {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "ERNEST E CELESTINE - L'AVVENTURA DELLE 7 NOTE",
-   "regia": "Jean Christophe Roger, Julien Chheng",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/16820",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/16820/1e06babc-1867-48be-81c9-5b2ad7394d7b#theater-init",
-   "inizio": "2026-12-29T10:00+01:00",
-   "genere": "Animazione, Famiglia",
-   "durata": 75,
-   "trama": "Dopo la candidatura agli Oscar® Ernest e Celestine sono tornati per una nuova entusiasmante avventura: la loro amicizia unica e il loro amore per la musica li porteranno a scoprire mondi fantastici, in una storia poetica e commovente che affascinerà grandi e piccini."
-  },
-  {
-   "cinema": "Modernissimo",
-   "titolo": "QUASI AMICI (INTOUCHABLES)",
-   "regia": "éric Toledano, Olivier Nakache",
-   "vos": false,
-   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/112288",
-   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/112288/28b12622-0ceb-44f8-bd92-32ede1d5cdc3#theater-init",
-   "inizio": "2026-12-29T10:30+01:00",
-   "genere": "Commedia, Dramma",
-   "durata": 107,
-   "trama": "La vita derelitta di Driss, tra carcere, ricerca di sussidi statali e un rapporto non facile con la famiglia, subisce un'impennata quando, a sorpresa, il miliardario paraplegico Philippe lo sceglie come proprio aiutante personale."
-  },
-  {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "LA BALLATA DEL RE DELLE API - ORIGINAL VERSION",
-   "regia": "Andrew Patterson",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/131125",
-   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/131125/86db675c-6c0f-4377-8222-998b6fd4f00d#theater-init",
-   "inizio": "2026-12-29T10:30+01:00",
-   "genere": "Thriller, Dramma, Crime",
-   "durata": 130,
-   "trama": "Nel cuore delle zone più remote dell'Oklahoma rurale, il carismatico e talentuoso musicista Amziah King guida una strampalata band di bluegrass e gestisce la principale azienda produttrice di miele della zona."
-  },
   {
    "cinema": "Pop Up Medica 4K",
    "titolo": "LA QUERCIA E I SUOI ABITANTI (LA CHENE)",
@@ -1191,18 +1155,6 @@
    "genere": "Storia, Dramma",
    "durata": 128,
    "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
-  },
-  {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "EVERYTHING EVERYWHERE ALL AT ONCE - ORIGINAL VERSION",
-   "regia": "Daniel Scheinert, Daniel Kwan",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/15737",
-   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/15737/dacb77a4-9c2d-4cf0-9a67-4d5eb1698aa7#theater-init",
-   "inizio": "2026-12-31T23:59+01:00",
-   "genere": "Avventura, Fantascienza, Azione",
-   "durata": 139,
-   "trama": "Evelyn Wang (Michelle Yeoh) gestisce una piccola lavanderia a gettoni, ha una figlia adolescente che non capisce più, un padre rintronato e un matrimonio alla frutta."
   },
   {
    "cinema": "Pop Up Arlecchino",
