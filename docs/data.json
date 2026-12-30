@@ -1,33 +1,9 @@
 {
- "aggiornato": "2026-12-30T06:06+01:00",
+ "aggiornato": "2026-12-30T11:55+01:00",
  "da": "2026-12-30",
  "a": "2027-01-05",
  "errori": [],
  "spettacoli": [
-  {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "ERNEST E CELESTINE - L'AVVENTURA DELLE 7 NOTE",
-   "regia": "Jean Christophe Roger, Julien Chheng",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/16820",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/16820/149b3e72-095a-49c9-9d82-17eaf16e8f4f#theater-init",
-   "inizio": "2026-12-30T10:00+01:00",
-   "genere": "Animazione, Famiglia",
-   "durata": 75,
-   "trama": "Dopo la candidatura agli Oscar® Ernest e Celestine sono tornati per una nuova entusiasmante avventura: la loro amicizia unica e il loro amore per la musica li porteranno a scoprire mondi fantastici, in una storia poetica e commovente che affascinerà grandi e piccini."
-  },
-  {
-   "cinema": "Pop Up Jolly 4K",
-   "titolo": "THE DEBUT - LA GRANDE OCCASIONE - ORIGINAL VERSION",
-   "regia": "Jesse Eisenberg",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/142608",
-   "biglietti": "https://jolly.popupcinema.18tickets.it/film/142608/f198211c-e1eb-4e18-b370-202a385fb2bd#theater-init",
-   "inizio": "2026-12-30T10:30+01:00",
-   "genere": "Commedia, Musica, Dramma",
-   "durata": 106,
-   "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
-  },
   {
    "cinema": "Pop Up Medica 4K",
    "titolo": "LA QUERCIA E I SUOI ABITANTI (LA CHENE)",
@@ -389,7 +365,7 @@
    "trama": "La vicenda è ambientata in Francia agli inizi del XVII secolo: ristabilita la pace dopo le guerre di religione, il cardinale Richelieu, per consolidare il potere regio, invia il barone di Laubardemont a Loudun, nel Poitou, con l'incarico di abbatterne le fortificazioni."
   },
   {
-   "cinema": "Pop Up Jolly 4K",
+   "cinema": "Pop Up Arlecchino",
    "titolo": "THE DEBUT - LA GRANDE OCCASIONE - ORIGINAL VERSION",
    "regia": "Jesse Eisenberg",
    "vos": true,
@@ -651,6 +627,18 @@
    "genere": "Avventura, Fantascienza, Azione",
    "durata": 165,
    "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
+  },
+  {
+   "cinema": "Odeon",
+   "titolo": "La Bola Negra",
+   "regia": "Javier Ambrossi, Javier Calvo",
+   "vos": true,
+   "scheda": "https://www.circuitocinemabologna.it/film/la-bola-negra/",
+   "biglietti": "https://odeon.ccb.18tickets.it/film/la-bola-negra_2026/890811#sala",
+   "inizio": "2026-12-31T20:45+01:00",
+   "genere": "Drammatico",
+   "durata": 160,
+   "trama": "Tre uomini, tre epoche, tre vite diversamente legate al destino immaginario del seguito di un romanzo incompiuto di Federico García Lorca, fucilato nell'agosto del '36 al debutto della guerra di Spagna."
   },
   {
    "cinema": "Odeon",
