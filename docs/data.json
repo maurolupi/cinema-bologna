@@ -1,263 +1,11 @@
 {
- "aggiornato": "2026-12-31T16:56+01:00",
- "da": "2026-12-31",
- "a": "2027-01-06",
+ "aggiornato": "2027-01-01T06:09+01:00",
+ "da": "2027-01-01",
+ "a": "2027-01-07",
  "errori": [],
  "spettacoli": [
   {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "JUMANJI: OPEN WORLD",
-   "regia": "Jake Kasdan",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/142543",
-   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/142543/f47e761a-89c7-44ba-8804-22668539c499#theater-init",
-   "inizio": "2026-12-31T16:15+01:00",
-   "genere": "Avventura, Commedia, Fantasy",
-   "durata": 121,
-   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
-  },
-  {
-   "cinema": "Europa",
-   "titolo": "Salute!",
-   "regia": "Riccardo Milani",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
-   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/888938#sala",
-   "inizio": "2026-12-31T17:30+01:00",
-   "genere": "Commedia",
-   "durata": 97,
-   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
-  },
-  {
    "cinema": "Pop Up Medica 4K",
-   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
-   "regia": "Joe Russo, Anthony Russo",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/117198",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/523cb604-6add-4170-bc30-2a0fdceba7e4#theater-init",
-   "inizio": "2026-12-31T17:30+01:00",
-   "genere": "Avventura, Fantascienza, Azione",
-   "durata": 165,
-   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
-  },
-  {
-   "cinema": "Modernissimo",
-   "titolo": "CRIMINI E MISFATTI (CRIMES AND MISDEMEANORS)",
-   "regia": "Woody Allen",
-   "vos": false,
-   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/8562",
-   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/8562/c885c3e9-20f4-44b4-bf39-bd914c750b7b#theater-init",
-   "inizio": "2026-12-31T18:00+01:00",
-   "genere": "Commedia, Dramma",
-   "durata": 106,
-   "trama": "Polifonico racconto morale, riflessione su ebraismo, colpa e memoria nel crepuscolo americano del Novecento."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Dune - Parte III",
-   "regia": "Denis Villeneuve",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/dune-parte-tre/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/dune-parte-tre_2026-08f69b34-72c3-4c46-a5e8-89aa3bd0654f/889241#sala",
-   "inizio": "2026-12-31T18:00+01:00",
-   "genere": "Fantascienza",
-   "durata": 150,
-   "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
-  },
-  {
-   "cinema": "Pop Up Jolly 4K",
-   "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
-   "regia": "Denis Villeneuve",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/138946",
-   "biglietti": "https://jolly.popupcinema.18tickets.it/film/138946/e542fd83-7f5e-4c6e-852d-494ecd0d62fd#theater-init",
-   "inizio": "2026-12-31T18:00+01:00",
-   "genere": "Avventura, Fantascienza",
-   "durata": 140,
-   "trama": "Paul Atreides è diventato Imperatore dell’universo. Ma il suo dominio è minacciato dai numerosi nemici e pur avendo previsto questo futuro, Paul lo considera il meno distruttivo possibile per l’umanità."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Succederà questa notte",
-   "regia": "Nanni Moretti",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/succedera-questa-notte-2/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/succedera-questa-notte_2026-98c0288a-c8ac-4ed3-bffe-f68a4bf0f444/889212#sala",
-   "inizio": "2026-12-31T18:30+01:00",
-   "genere": "Commedia",
-   "durata": 103,
-   "trama": "Leggendo i racconti di Eshkol Nevo quello che mi ha colpito subito è stata la precisione con cui sono descritte le relazioni e la profondità dei sentimenti."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Un talento per il crimine",
-   "regia": "Anton Corbijn",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/un-talento-per-il-crimine-a-talent-for-murder/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/un-talento-per-il-crimine-a-talent-for-murder-_2026/889250#sala",
-   "inizio": "2026-12-31T18:30+01:00",
-   "genere": "Thriller",
-   "durata": 106,
-   "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Wild Horse Nine",
-   "regia": "Martin Mc Donagh",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/wild-horse-nine/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/wild-horse-nine_2026/889222#sala",
-   "inizio": "2026-12-31T18:45+01:00",
-   "genere": "Commedia",
-   "durata": 117,
-   "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
-  },
-  {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "ROCKY SONO IO",
-   "regia": "Peter Farrelly",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/144489",
-   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/144489/962f3687-f95d-4284-83a1-b895944ee824#theater-init",
-   "inizio": "2026-12-31T18:45+01:00",
-   "genere": "Storia, Dramma",
-   "durata": 128,
-   "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
-  },
-  {
-   "cinema": "Europa",
-   "titolo": "Salute!",
-   "regia": "Riccardo Milani",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
-   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/888939#sala",
-   "inizio": "2026-12-31T19:30+01:00",
-   "genere": "Commedia",
-   "durata": 97,
-   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
-  },
-  {
-   "cinema": "Modernissimo",
-   "titolo": "L'ESSERE AMATO (EL SER QUERIDO)",
-   "regia": "Rodrigo Sorogoyen",
-   "vos": false,
-   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/112294",
-   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/112294/0fe2ed09-2ae5-4964-8011-8805a4300689#theater-init",
-   "inizio": "2026-12-31T20:00+01:00",
-   "genere": "Dramma",
-   "durata": 135,
-   "trama": "L'acclamato regista Esteban Martínez è una vera e propria leggenda, noto tanto per i suoi capolavori quanto per il suo difficile passato segnato da violenza ed eccessi."
-  },
-  {
-   "cinema": "Pop Up Medica 4K",
-   "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
-   "regia": "Joe Russo, Anthony Russo",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/117198",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/117198/e9c0f1bd-2a6b-42ad-8fc0-b15148b97c63#theater-init",
-   "inizio": "2026-12-31T20:30+01:00",
-   "genere": "Avventura, Fantascienza, Azione",
-   "durata": 165,
-   "trama": "Gli universi si scontrano e la Saga del Multiverso inizia il suo capitolo finale."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "La Bola Negra",
-   "regia": "Javier Ambrossi, Javier Calvo",
-   "vos": true,
-   "scheda": "https://www.circuitocinemabologna.it/film/la-bola-negra/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/la-bola-negra_2026/890811#sala",
-   "inizio": "2026-12-31T20:45+01:00",
-   "genere": "Drammatico",
-   "durata": 160,
-   "trama": "Tre uomini, tre epoche, tre vite diversamente legate al destino immaginario del seguito di un romanzo incompiuto di Federico García Lorca, fucilato nell'agosto del '36 al debutto della guerra di Spagna."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "La Bola Negra",
-   "regia": "Javier Ambrossi, Javier Calvo",
-   "vos": true,
-   "scheda": "https://www.circuitocinemabologna.it/film/la-bola-negra/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/la-bola-negra_2026/888832#sala",
-   "inizio": "2026-12-31T20:45+01:00",
-   "genere": "Drammatico",
-   "durata": 160,
-   "trama": "Tre uomini, tre epoche, tre vite diversamente legate al destino immaginario del seguito di un romanzo incompiuto di Federico García Lorca, fucilato nell'agosto del '36 al debutto della guerra di Spagna."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Cambiare l'acqua ai fiori",
-   "regia": "Jean Pierre Jeunet",
-   "vos": true,
-   "scheda": "https://www.circuitocinemabologna.it/film/cambiare-lacqua-ai-fiori/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/cambiare-l-acqua-ai-fiori_2026/884607#sala",
-   "inizio": "2026-12-31T21:00+01:00",
-   "genere": "Drammatico",
-   "durata": 137,
-   "trama": "Violette Toussaint è la custode di un piccolo cimitero della Borgogna. Nella sua casa, passanti e frequentatori abituali vengono a lasciare un segreto e portarsi via un po’ di calore."
-  },
-  {
-   "cinema": "Odeon",
-   "titolo": "Elsinore",
-   "regia": "Simon Stone",
-   "vos": true,
-   "scheda": "https://www.circuitocinemabologna.it/film/elsinore/",
-   "biglietti": "https://odeon.ccb.18tickets.it/film/elsinore_2026/888831#sala",
-   "inizio": "2026-12-31T21:15+01:00",
-   "genere": "Drammatico",
-   "durata": 111,
-   "trama": "Storia vera, intensa e profondamente toccante di Ian Charleson, uno dei più grandi attori della sua generazione."
-  },
-  {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "ROCKY SONO IO - ORIGINAL VERSION",
-   "regia": "Peter Farrelly",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/144490",
-   "biglietti": "https://arlecchino.popupcinema.18tickets.it/film/144490/19c13640-7d8e-4949-a357-f75c365eeecc#theater-init",
-   "inizio": "2026-12-31T21:15+01:00",
-   "genere": "Storia, Dramma",
-   "durata": 128,
-   "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
-  },
-  {
-   "cinema": "Europa",
-   "titolo": "Salute!",
-   "regia": "Riccardo Milani",
-   "vos": false,
-   "scheda": "https://www.circuitocinemabologna.it/film/salute/",
-   "biglietti": "https://europa.ccb.18tickets.it/film/salute_2026/888940#sala",
-   "inizio": "2026-12-31T21:30+01:00",
-   "genere": "Commedia",
-   "durata": 97,
-   "trama": "Un chirurgo estetico che passa più tempo sui social che in corsia. Una primaria che si fa in quattro per i suoi pazienti e non molla mai. Un incidente con un camion che trasporta zampogne."
-  },
-  {
-   "cinema": "Pop Up Jolly 4K",
-   "titolo": "THE DEBUT - LA GRANDE OCCASIONE - ORIGINAL VERSION",
-   "regia": "Jesse Eisenberg",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/142707",
-   "biglietti": "https://jolly.popupcinema.18tickets.it/film/142707/4a0e9c5e-2638-489f-ade0-31d55a167610#theater-init",
-   "inizio": "2026-12-31T21:30+01:00",
-   "genere": "Commedia, Musica, Dramma",
-   "durata": 106,
-   "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
-  },
-  {
-   "cinema": "Modernissimo",
-   "titolo": "ROCKY SONO IO",
-   "regia": "Peter Farrelly",
-   "vos": false,
-   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/112295",
-   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/112295/4e71df87-d80b-4ff2-9e46-858949b113e0#theater-init",
-   "inizio": "2026-12-31T23:00+01:00",
-   "genere": "Storia, Dramma",
-   "durata": 128,
-   "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
-  },
-  {
-   "cinema": "Pop Up Arlecchino",
    "titolo": "JUMANJI: OPEN WORLD",
    "regia": "Jake Kasdan",
    "vos": false,
@@ -365,7 +113,7 @@
    "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
   },
   {
-   "cinema": "Pop Up Arlecchino",
+   "cinema": "Pop Up Medica 4K",
    "titolo": "JUMANJI: OPEN WORLD",
    "regia": "Jake Kasdan",
    "vos": false,
@@ -425,7 +173,7 @@
    "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
   },
   {
-   "cinema": "Pop Up Medica 4K",
+   "cinema": "Pop Up Arlecchino",
    "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
    "regia": "Joe Russo, Anthony Russo",
    "vos": true,
@@ -473,18 +221,6 @@
    "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
   },
   {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "ROCKY SONO IO",
-   "regia": "Peter Farrelly",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/144489",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/144489/44e8320e-94fe-425d-82b5-7b4cbb5f7be2#theater-init",
-   "inizio": "2027-01-01T19:15+01:00",
-   "genere": "Storia, Dramma",
-   "durata": 128,
-   "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
-  },
-  {
    "cinema": "Pop Up Jolly 4K",
    "titolo": "THE DEBUT - LA GRANDE OCCASIONE - ORIGINAL VERSION",
    "regia": "Jesse Eisenberg",
@@ -495,6 +231,18 @@
    "genere": "Commedia, Musica, Dramma",
    "durata": 106,
    "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
+  },
+  {
+   "cinema": "Pop Up Medica 4K",
+   "titolo": "ROCKY SONO IO",
+   "regia": "Peter Farrelly",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/144489",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/144489/44e8320e-94fe-425d-82b5-7b4cbb5f7be2#theater-init",
+   "inizio": "2027-01-01T19:15+01:00",
+   "genere": "Storia, Dramma",
+   "durata": 128,
+   "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
   },
   {
    "cinema": "Europa",
@@ -569,7 +317,7 @@
    "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
   },
   {
-   "cinema": "Pop Up Jolly 4K",
+   "cinema": "Pop Up Arlecchino",
    "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
    "regia": "Denis Villeneuve",
    "vos": true,
@@ -617,7 +365,7 @@
    "trama": "Una coppia di ingenui fidanzatini finisce nel castello dello bizzarro scienziato Dr. Frank-N-Furter. È l’inizio di un viaggio tra musica, sesso e follia in un cult che sovverte ogni regola con ironia e travolgente libertà."
   },
   {
-   "cinema": "Pop Up Arlecchino",
+   "cinema": "Pop Up Medica 4K",
    "titolo": "ROCKY SONO IO - ORIGINAL VERSION",
    "regia": "Peter Farrelly",
    "vos": true,
@@ -653,7 +401,7 @@
    "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
   },
   {
-   "cinema": "Pop Up Arlecchino",
+   "cinema": "Pop Up Medica 4K",
    "titolo": "JUMANJI: OPEN WORLD",
    "regia": "Jake Kasdan",
    "vos": false,
@@ -677,7 +425,7 @@
    "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
   },
   {
-   "cinema": "Pop Up Medica 4K",
+   "cinema": "Pop Up Arlecchino",
    "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
    "regia": "Joe Russo, Anthony Russo",
    "vos": true,
@@ -761,7 +509,7 @@
    "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
   },
   {
-   "cinema": "Pop Up Arlecchino",
+   "cinema": "Pop Up Medica 4K",
    "titolo": "JUMANJI: OPEN WORLD",
    "regia": "Jake Kasdan",
    "vos": false,
@@ -821,7 +569,7 @@
    "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
   },
   {
-   "cinema": "Pop Up Jolly 4K",
+   "cinema": "Pop Up Arlecchino",
    "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
    "regia": "Denis Villeneuve",
    "vos": true,
@@ -869,18 +617,6 @@
    "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
   },
   {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "ROCKY SONO IO - ORIGINAL VERSION",
-   "regia": "Peter Farrelly",
-   "vos": true,
-   "scheda": "https://popupcinema.18tickets.it/film/144490",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/144490/da4db4a6-a58a-426b-b993-2e16fd97ca44#theater-init",
-   "inizio": "2027-01-02T19:15+01:00",
-   "genere": "Storia, Dramma",
-   "durata": 128,
-   "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
-  },
-  {
    "cinema": "Pop Up Jolly 4K",
    "titolo": "THE DEBUT - LA GRANDE OCCASIONE",
    "regia": "Jesse Eisenberg",
@@ -891,6 +627,18 @@
    "genere": "Commedia, Musica, Dramma",
    "durata": 105,
    "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
+  },
+  {
+   "cinema": "Pop Up Medica 4K",
+   "titolo": "ROCKY SONO IO - ORIGINAL VERSION",
+   "regia": "Peter Farrelly",
+   "vos": true,
+   "scheda": "https://popupcinema.18tickets.it/film/144490",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/144490/da4db4a6-a58a-426b-b993-2e16fd97ca44#theater-init",
+   "inizio": "2027-01-02T19:15+01:00",
+   "genere": "Storia, Dramma",
+   "durata": 128,
+   "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
   },
   {
    "cinema": "Europa",
@@ -1013,7 +761,7 @@
    "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
   },
   {
-   "cinema": "Pop Up Arlecchino",
+   "cinema": "Pop Up Medica 4K",
    "titolo": "ROCKY SONO IO",
    "regia": "Peter Farrelly",
    "vos": false,
@@ -1037,18 +785,6 @@
    "trama": "Restaurato da Cineteca di Bologna in associazione con The Film Foundation, CSC – Cineteca Nazionale, Pathé, Fondation Jérôme Seydoux-Pathé, Mediaset e Medusa Film, Paramount Pictures e Cinecittà Luce."
   },
   {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "JUMANJI: OPEN WORLD",
-   "regia": "Jake Kasdan",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/142543",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/142543/3008f199-bf86-45cc-b0de-ed341cadc720#theater-init",
-   "inizio": "2027-01-03T10:30+01:00",
-   "genere": "Avventura, Commedia, Fantasy",
-   "durata": 121,
-   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
-  },
-  {
    "cinema": "Pop Up Jolly 4K",
    "titolo": "THE DEBUT - LA GRANDE OCCASIONE - ORIGINAL VERSION",
    "regia": "Jesse Eisenberg",
@@ -1061,7 +797,19 @@
    "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
   },
   {
-   "cinema": "Pop Up Arlecchino",
+   "cinema": "Pop Up Medica 4K",
+   "titolo": "JUMANJI: OPEN WORLD",
+   "regia": "Jake Kasdan",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/142543",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/142543/3008f199-bf86-45cc-b0de-ed341cadc720#theater-init",
+   "inizio": "2027-01-03T10:30+01:00",
+   "genere": "Avventura, Commedia, Fantasy",
+   "durata": 121,
+   "trama": "DOPO ESSERE SOPRAVVISSUTI ALLE GIUNGLE DI JUMANJI, I PROTAGONISTI AFFRONTANO UNA MINACCIA ANCORA PIÙ GRANDE: IL GIOCO RIESCE A LIBERARSI DALLA CONSOLE."
+  },
+  {
+   "cinema": "Pop Up Medica 4K",
    "titolo": "JUMANJI: OPEN WORLD",
    "regia": "Jake Kasdan",
    "vos": false,
@@ -1169,7 +917,7 @@
    "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
   },
   {
-   "cinema": "Pop Up Arlecchino",
+   "cinema": "Pop Up Medica 4K",
    "titolo": "JUMANJI: OPEN WORLD",
    "regia": "Jake Kasdan",
    "vos": false,
@@ -1229,7 +977,7 @@
    "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
   },
   {
-   "cinema": "Pop Up Jolly 4K",
+   "cinema": "Pop Up Arlecchino",
    "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
    "regia": "Denis Villeneuve",
    "vos": true,
@@ -1277,18 +1025,6 @@
    "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
   },
   {
-   "cinema": "Pop Up Arlecchino",
-   "titolo": "ROCKY SONO IO",
-   "regia": "Peter Farrelly",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/144489",
-   "biglietti": "https://medica.popupcinema.18tickets.it/film/144489/3ea136bc-2879-4da9-92e1-d6e40fb1c4d3#theater-init",
-   "inizio": "2027-01-03T19:15+01:00",
-   "genere": "Storia, Dramma",
-   "durata": 128,
-   "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
-  },
-  {
    "cinema": "Pop Up Jolly 4K",
    "titolo": "THE DEBUT - LA GRANDE OCCASIONE",
    "regia": "Jesse Eisenberg",
@@ -1299,6 +1035,18 @@
    "genere": "Commedia, Musica, Dramma",
    "durata": 105,
    "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
+  },
+  {
+   "cinema": "Pop Up Medica 4K",
+   "titolo": "ROCKY SONO IO",
+   "regia": "Peter Farrelly",
+   "vos": false,
+   "scheda": "https://popupcinema.18tickets.it/film/144489",
+   "biglietti": "https://medica.popupcinema.18tickets.it/film/144489/3ea136bc-2879-4da9-92e1-d6e40fb1c4d3#theater-init",
+   "inizio": "2027-01-03T19:15+01:00",
+   "genere": "Storia, Dramma",
+   "durata": 128,
+   "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
   },
   {
    "cinema": "Europa",
@@ -1385,7 +1133,7 @@
    "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
   },
   {
-   "cinema": "Pop Up Medica 4K",
+   "cinema": "Pop Up Arlecchino",
    "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
    "regia": "Joe Russo, Anthony Russo",
    "vos": true,
@@ -1421,7 +1169,7 @@
    "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
   },
   {
-   "cinema": "Pop Up Arlecchino",
+   "cinema": "Pop Up Medica 4K",
    "titolo": "ROCKY SONO IO - ORIGINAL VERSION",
    "regia": "Peter Farrelly",
    "vos": true,
@@ -1433,7 +1181,7 @@
    "trama": "La vera e appassionante storia di un attore sconosciuto, Sylvester Stallone, convinto di non essere destinato solo a scrivere Rocky, ma a interpretare Rocky Balboa."
   },
   {
-   "cinema": "Pop Up Arlecchino",
+   "cinema": "Pop Up Medica 4K",
    "titolo": "JUMANJI: OPEN WORLD",
    "regia": "Jake Kasdan",
    "vos": false,
@@ -1541,7 +1289,7 @@
    "trama": "Un misterioso giovane collaboratore di una casa editrice newyorkese viene mandato in Svizzera per convincere la celebre scrittrice Patricia Highsmith a scrivere un ultimo capitolo della saga di Mr. Ripley."
   },
   {
-   "cinema": "Pop Up Arlecchino",
+   "cinema": "Pop Up Medica 4K",
    "titolo": "ROCKY SONO IO",
    "regia": "Peter Farrelly",
    "vos": false,
@@ -1601,7 +1349,7 @@
    "trama": "Quasi due decenni dopo che ha preso il controllo dell’Impero, Paul Atreides ora un Imperatore spietato che deve affrontare le conseguenze del suo regno mentre vecchi alleati fanno ritorno, terrificanti nuove minacce emergono e il tradimento si annida in ogni ombra."
   },
   {
-   "cinema": "Pop Up Medica 4K",
+   "cinema": "Pop Up Arlecchino",
    "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
    "regia": "Joe Russo, Anthony Russo",
    "vos": true,
@@ -1661,7 +1409,7 @@
    "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
   },
   {
-   "cinema": "Pop Up Arlecchino",
+   "cinema": "Pop Up Medica 4K",
    "titolo": "JUMANJI: OPEN WORLD",
    "regia": "Jake Kasdan",
    "vos": false,
@@ -1745,7 +1493,7 @@
    "trama": "Poco prima del golpe cileno del 1973, gli agenti della CIA Chris e Lee vengono inviati da Santiago all'Isola di Pasqua dal loro capo ufficio, MJ."
   },
   {
-   "cinema": "Pop Up Jolly 4K",
+   "cinema": "Pop Up Arlecchino",
    "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
    "regia": "Denis Villeneuve",
    "vos": true,
@@ -1793,7 +1541,7 @@
    "trama": "“Nella banlieue, tre ragazzi vivono una giornata di tensione dopo il pestaggio di un amico da parte della polizia."
   },
   {
-   "cinema": "Pop Up Arlecchino",
+   "cinema": "Pop Up Medica 4K",
    "titolo": "ROCKY SONO IO - ORIGINAL VERSION",
    "regia": "Peter Farrelly",
    "vos": true,
@@ -1817,7 +1565,7 @@
    "trama": "Je so’ pazzo è un ritratto intenso di Pino Daniele, un’anima ribelle nata nei vicoli di Napoli, che ha rivoluzionato la musica italiana fondendo blues, jazz e tradizione partenopea."
   },
   {
-   "cinema": "Pop Up Arlecchino",
+   "cinema": "Pop Up Medica 4K",
    "titolo": "JUMANJI: OPEN WORLD",
    "regia": "Jake Kasdan",
    "vos": false,
@@ -1865,7 +1613,7 @@
    "trama": "Quattro trentenni di una città di mare vivono nell’eterna attesa di diventare adulti. Li segue con ammirazione il più giovane Moraldo."
   },
   {
-   "cinema": "Pop Up Arlecchino",
+   "cinema": "Pop Up Medica 4K",
    "titolo": "ROCKY SONO IO - ORIGINAL VERSION",
    "regia": "Peter Farrelly",
    "vos": true,
@@ -1901,7 +1649,7 @@
    "trama": "Alfie ha un lavoro in un garage della periferia londinese, ma soprattutto ha una passione: le donne. Una delle sue amiche, Gilda, rimane incinta e decide di sposarsi."
   },
   {
-   "cinema": "Pop Up Jolly 4K",
+   "cinema": "Pop Up Arlecchino",
    "titolo": "DUNE - PARTE TRE - ORIGINAL VERSION",
    "regia": "Denis Villeneuve",
    "vos": true,
@@ -1925,7 +1673,7 @@
    "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
   },
   {
-   "cinema": "Pop Up Arlecchino",
+   "cinema": "Pop Up Medica 4K",
    "titolo": "JUMANJI: OPEN WORLD",
    "regia": "Jake Kasdan",
    "vos": false,
@@ -1949,7 +1697,7 @@
    "trama": "Antonio, fuggito molti anni fa da Napoli, ha costruito a Milano una famiglia e una carriera di successo, lontano da sua madre Angela, una donna esagerata nel bene e nel male, irresistibile, antica e ostile come poche, che lo ha…"
   },
   {
-   "cinema": "Pop Up Medica 4K",
+   "cinema": "Pop Up Arlecchino",
    "titolo": "AVENGERS: DOOMSDAY - ORIGINAL VERSION",
    "regia": "Joe Russo, Anthony Russo",
    "vos": true,
@@ -1985,7 +1733,7 @@
    "trama": "Sono passati mesi e l’omicidio di sua figlia è rimasto irrisolto, così Mildred Hayes decide di smuovere le autorità, commissionando tre manifesti alle porte della sua città, ognuno dei quali grida un messaggio provocatorio e…"
   },
   {
-   "cinema": "Pop Up Arlecchino",
+   "cinema": "Pop Up Medica 4K",
    "titolo": "ROCKY SONO IO",
    "regia": "Peter Farrelly",
    "vos": false,
@@ -2139,6 +1887,54 @@
    "genere": "Commedia, Musica, Dramma",
    "durata": 106,
    "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
+  },
+  {
+   "cinema": "Modernissimo",
+   "titolo": "UNA CANTA, L'ALTRA NO",
+   "regia": "Agnès Varda",
+   "vos": false,
+   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/43475",
+   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/43475/264c0995-a8c0-4a46-a5c6-28777b5e525f#theater-init",
+   "inizio": "2027-01-07T16:00+01:00",
+   "genere": "Dramma, Musica",
+   "durata": 122,
+   "trama": "“La sorellanza! Ed essere femministe. E gioiose, anche quando si è arrabbiate! Questo è il messaggio del film."
+  },
+  {
+   "cinema": "Modernissimo",
+   "titolo": "LA CORAZZATA POTEMKIN (BRONENOSEC POTEMKIN)",
+   "regia": "Sergej Ejzenstejn",
+   "vos": false,
+   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/16521",
+   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/16521/efa0ef55-9408-401e-8594-555073dd871e#theater-init",
+   "inizio": "2027-01-07T18:15+01:00",
+   "genere": "Guerra, Storia, Dramma",
+   "durata": 68,
+   "trama": "È il film più famoso della storia del cinema e uno dei meno visti. Un film che nella Russia del 1925 celebrava la rivolta dei marinai e della città di Odessa avvenuta nel 1905."
+  },
+  {
+   "cinema": "Modernissimo",
+   "titolo": "VIENI AVANTI, CRETINO",
+   "regia": "Luciano Salce",
+   "vos": false,
+   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/117725",
+   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/117725/7930d88f-18a7-4104-a201-f6de592c33f3#theater-init",
+   "inizio": "2027-01-07T19:30+01:00",
+   "genere": "Commedia",
+   "durata": 98,
+   "trama": "Un ex galeotto è alle prese con i problemi di reinserimento nella società."
+  },
+  {
+   "cinema": "Modernissimo",
+   "titolo": "L'ESSERE AMATO (EL SER QUERIDO)",
+   "regia": "Rodrigo Sorogoyen",
+   "vos": false,
+   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/112294",
+   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/112294/0786e64a-9252-4259-84f2-d9aedd33b534#theater-init",
+   "inizio": "2027-01-07T21:30+01:00",
+   "genere": "Dramma",
+   "durata": 135,
+   "trama": "L'acclamato regista Esteban Martínez è una vera e propria leggenda, noto tanto per i suoi capolavori quanto per il suo difficile passato segnato da violenza ed eccessi."
   }
  ]
 }
