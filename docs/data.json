@@ -1,33 +1,9 @@
 {
- "aggiornato": "2027-01-02T05:55+01:00",
+ "aggiornato": "2027-01-02T11:44+01:00",
  "da": "2027-01-02",
  "a": "2027-01-08",
  "errori": [],
  "spettacoli": [
-  {
-   "cinema": "Modernissimo",
-   "titolo": "IO E ANNIE (ANNIE HALL)",
-   "regia": "Woody Allen",
-   "vos": false,
-   "scheda": "https://modernissimo.cinetecabologna.18tickets.it/film/8556",
-   "biglietti": "https://modernissimo.cinetecabologna.18tickets.it/film/8556/6cbc0acc-c4d0-4dee-85f5-72f9ce0f167a#theater-init",
-   "inizio": "2027-01-02T10:30+01:00",
-   "genere": "Commedia, Romance, Dramma",
-   "durata": 94,
-   "trama": "“Il film è il risultato di tutto ciò che nella mia vita e nel cinema rappresenta Diane Keaton”."
-  },
-  {
-   "cinema": "Pop Up Jolly 4K",
-   "titolo": "THE DEBUT - LA GRANDE OCCASIONE",
-   "regia": "Jesse Eisenberg",
-   "vos": false,
-   "scheda": "https://popupcinema.18tickets.it/film/142542",
-   "biglietti": "https://jolly.popupcinema.18tickets.it/film/142542/d663027b-b278-4435-b8ed-9118d394e433#theater-init",
-   "inizio": "2027-01-02T10:30+01:00",
-   "genere": "Commedia, Musica, Dramma",
-   "durata": 105,
-   "trama": "Mona Friedman è una donna timida e riservata, abituata a una vita tranquilla. Tutto cambia quando viene scelta per entrare in una compagnia teatrale amatoriale."
-  },
   {
    "cinema": "Pop Up Medica 4K",
    "titolo": "JUMANJI: OPEN WORLD",
